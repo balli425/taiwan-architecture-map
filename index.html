@@ -82,9 +82,9 @@ function setCounty(name){
 }
 function countyStyle(f){
  const sel=f.properties.name===selectedCounty;
- const fills=['#dbeafe','#fef3c7'];
+ const fills=['#93c5fd','#fcd34d'];
  const fi=[...f.properties.name].reduce((a,c)=>a+c.charCodeAt(0),0)%2;
- return {color: sel?'#b45309':'#334155', weight: sel?3:2, fillColor: sel?'#f59e0b':fills[fi], fillOpacity: sel?0.35:0.14};
+ return {color: sel?'#b45309':'#334155', weight: sel?3:2, fillColor: sel?'#f59e0b':fills[fi], fillOpacity: sel?0.4:0.3};
 }
 function updateCountyLabels(){
  if(!countyLayer) return;
