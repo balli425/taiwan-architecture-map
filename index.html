@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>台灣建築地圖｜185座</title>
-<link rel="stylesheet" href="leaflet/leaflet.css">
-<script src="leaflet/leaflet.js"></script>
+<title>CTA-台灣建築地圖</title>
+<link rel="stylesheet" href="leaflet/leaflet.css?v=20261211">
+<script src="leaflet/leaflet.js?v=20261211"></script>
 <style>
 *{box-sizing:border-box} html,body{margin:0;height:100%;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;color:#222}
 #gate{position:fixed;inset:0;background:#1f3a2d;color:#fff;display:flex;align-items:center;justify-content:center;z-index:9999;padding:20px}
@@ -21,7 +21,7 @@
 .searchbox input{flex:1;border:0;outline:none;font-size:16px;padding:8px 4px;min-width:80px}
 .topbtns{pointer-events:none;display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
 .topbtns>*{pointer-events:auto}
-.topbtns select{border:0;outline:none;font-size:14px;background:#fff;border-radius:24px;box-shadow:0 2px 8px rgba(0,0,0,.25);padding:11px 12px;cursor:pointer}
+.topbtns select{border:0;outline:none;font-size:14px;color:#222;background:#fff;border-radius:24px;box-shadow:0 2px 8px rgba(0,0,0,.25);padding:11px 12px;cursor:pointer;max-width:170px;text-overflow:ellipsis}
 .btn{pointer-events:auto;background:#fff;border:0;border-radius:24px;box-shadow:0 2px 8px rgba(0,0,0,.25);padding:11px 16px;font-size:15px;cursor:pointer;white-space:nowrap}
 .county-label{background:transparent;border:0;box-shadow:none;color:#1e3a5f;font-size:11px;font-weight:700;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 6px #fff;white-space:nowrap}
 .county-label:before{display:none}
@@ -43,15 +43,15 @@
 .leaflet-popup-content .btns{display:flex;gap:8px;margin-top:10px}
 .leaflet-popup-content .btns a{flex:1;text-align:center;background:#1f3a2d;color:#fff;text-decoration:none;padding:9px 6px;border-radius:8px;font-size:14px}
 .leaflet-popup-content .btns a.alt{background:#e8b64c;color:#222}
-@media(max-width:640px){.searchbox b{display:none} #panel{top:120px}}
+@media(max-width:640px){.searchbox b{display:none} #panel{top:auto;bottom:0;left:0;right:0;width:100%;max-width:none;max-height:46vh;border-radius:16px 16px 0 0} .leaflet-top{top:118px}}
 </style>
 </head>
 <body>
-<div id="gate"><div class="box"><h1>台灣建築地圖</h1><p>請輸入入口密碼</p><input id="pw" type="password" placeholder="入口密碼" autocomplete="off"><div class="err" id="err"></div><button onclick="unlock()">進入地圖</button></div></div>
+<div id="gate"><div class="box"><h1>CTA-台灣建築地圖</h1><p>請輸入入口密碼</p><input id="pw" type="password" placeholder="入口密碼" autocomplete="off"><div class="err" id="err"></div><button onclick="unlock()">進入地圖</button></div></div>
 <div id="app">
 <div id="map"></div>
 <div class="topbar">
-<div class="searchbox"><b>台灣建築地圖</b><input id="q" placeholder="搜尋建築、建築師、地址…"></div>
+<div class="searchbox"><b>CTA-台灣建築地圖</b><input id="q" placeholder="搜尋建築、建築師、地址…"></div>
 <div class="topbtns"><select id="county"><option value="">全部縣市</option></select>
 <select id="architect"><option value="">全部建築師</option></select>
 <button class="btn" id="listBtn" onclick="togglePanel()">清單 185</button>
@@ -88,17 +88,21 @@ function updateCountyLabels(){
  countyLayer.eachLayer(function(l){ const t=l.getTooltip(); if(!t) return; if(show){ l.openTooltip(); } else { l.closeTooltip(); } });
 }
 const colors={"美術館":"#7c3aed","劇場":"#dc2626","圖書館":"#2563eb","車站":"#059669","市場":"#d97706","教會":"#0e7490","文化中心":"#9333ea","辦公":"#475569","住宅":"#9a3412","體育館":"#b45309","其他":"#4b5563"};
+function mapFailed(msg){
+ var m=document.getElementById('map');
+ m.innerHTML='<div style="padding:100px 20px;text-align:center;font-size:17px;line-height:1.8">'+msg+'<br><button onclick="location.href=location.pathname+\'?v=\'+Date.now()" style="margin-top:16px;padding:12px 22px;font-size:17px;border-radius:8px;border:0;background:#1f3a2d;color:#fff;cursor:pointer">重新載入地圖</button></div>';
+}
 function init(){
  if(map) return;
- if(typeof L==='undefined'){
-   var m=document.getElementById('map');
-   m.innerHTML='<div style="padding:100px 20px;text-align:center;font-size:17px">地圖程式載入失敗，正在改用備用來源重新載入…</div>';
+ if(typeof L==='undefined'||typeof L.map!=='function'){
+   mapFailed('地圖程式載入失敗，正在改用備用來源重新載入…');
    var s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';
-   s.onload=function(){ if(typeof L!=='undefined'){ m.innerHTML=''; init(); } };
-   s.onerror=function(){ m.innerHTML='<div style="padding:100px 20px;text-align:center;font-size:17px">地圖程式載入失敗，請關掉重開一次。</div>'; };
+   s.onload=function(){ if(typeof L!=='undefined'&&typeof L.map==='function'){ document.getElementById('map').innerHTML=''; init(); } else { mapFailed('地圖程式載入失敗，請點下面重新載入。'); } };
+   s.onerror=function(){ mapFailed('地圖程式載入失敗，請點下面重新載入。'); };
    document.head.appendChild(s); return;
  }
- map=L.map('map',{zoomControl:false}).setView([23.7,121.0],7); L.control.zoom({position:'bottomright'}).addTo(map);
+ try{
+ map=L.map('map',{zoomControl:false}).setView([23.7,121.0],7); L.control.zoom({position: window.innerWidth>640?'bottomright':'topright'}).addTo(map);
  setTimeout(function(){map.invalidateSize();},100);
  setTimeout(function(){map.invalidateSize();},500);
  setTimeout(function(){map.invalidateSize();},1200);
@@ -121,7 +125,8 @@ function init(){
  }).catch(function(){});
  ['q'].forEach(id=>document.getElementById(id).addEventListener('input',render));
  render();
- if(window.innerWidth>640){document.getElementById('panel').classList.add('open');}
+ document.getElementById('panel').classList.add('open');
+ }catch(e){ map=null; mapFailed('地圖初始化失敗，請點下面重新載入。'); }
 }
 function filtered(){
  let list=[...DATA];
