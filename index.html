@@ -16,7 +16,14 @@
 #app{display:none;height:100vh;width:100%}
 #map{position:fixed;inset:0;height:100vh;width:100vw;z-index:1;background:#cfe0e8}
 .topbar{position:fixed;top:12px;left:12px;right:12px;z-index:1000;display:flex;flex-direction:column;gap:8px;align-items:stretch;pointer-events:none}
-.searchbox{pointer-events:auto;background:#fff;border-radius:24px;box-shadow:0 2px 8px rgba(0,0,0,.25);display:flex;align-items:center;padding:6px 8px 6px 16px;gap:8px}
+.searchbox{position:relative;pointer-events:auto;background:#fff;border-radius:24px;box-shadow:0 2px 8px rgba(0,0,0,.25);display:flex;align-items:center;padding:6px 8px 6px 16px;gap:8px}
+#suggest{position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.3);z-index:2000;max-height:320px;overflow:auto;display:none}
+#suggest.open{display:block}
+.sg{padding:10px 14px;cursor:pointer;border-top:1px solid #eee}
+.sg:first-child{border-top:0}
+.sg:hover,.sg.active{background:#fff7e0}
+.sg b{font-size:15px}
+.sg span{display:block;color:#888;font-size:12px;margin-top:2px}
 .searchbox b{white-space:nowrap;font-size:16px}
 .searchbox input{flex:1;border:0;outline:none;font-size:16px;padding:8px 4px;min-width:80px}
 .topbtns{pointer-events:none;display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
@@ -55,7 +62,7 @@
 <div id="app">
 <div id="map"></div>
 <div class="topbar">
-<div class="searchbox"><b>CTA-台灣建築地圖</b><input id="q" placeholder="搜尋建築、建築師、地址…"></div>
+<div class="searchbox"><b>CTA-台灣建築地圖</b><input id="q" placeholder="搜尋建築、建築師、地址…" autocomplete="off"><div id="suggest"></div></div>
 <div class="topbtns"><select id="county"><option value="">全部縣市</option></select>
 <select id="architect"><option value="">全部建築師</option></select>
 <select id="category"><option value="">全部分類</option></select>
@@ -136,7 +143,17 @@ function init(){
    map.on('zoomend',updateCountyLabels);
    updateCountyLabels();
  }).catch(function(){});
- ['q'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+ ['q'].forEach(id=>document.getElementById(id).addEventListener('input',function(){render();showSuggest();}));
+ document.getElementById('q').addEventListener('keydown',function(e){
+  const box=document.getElementById('suggest');
+  if(e.key==='Escape'){ box.classList.remove('open'); return; }
+  if((e.key==='ArrowDown'||e.key==='ArrowUp')&&sgList.length){
+   e.preventDefault();
+   sgIdx=e.key==='ArrowDown'?(sgIdx+1)%sgList.length:(sgIdx-1+sgList.length)%sgList.length;
+   box.querySelectorAll('.sg').forEach((el,i)=>el.classList.toggle('active',i===sgIdx));
+  } else if(e.key==='Enter'&&sgIdx>=0&&sgList[sgIdx]){ e.preventDefault(); pickSuggest(sgList[sgIdx]); }
+ });
+ document.addEventListener('click',function(e){ if(!e.target.closest('.searchbox')) document.getElementById('suggest').classList.remove('open'); });
  render();
  document.getElementById('panel').classList.add('open');
  }catch(e){ map=null; mapFailed('地圖初始化失敗（'+(e&&e.message?e.message:'')+'），請點下面重新載入。'); }
@@ -178,6 +195,33 @@ function render(){
   box.appendChild(div);
  });
  if(!fitted&&markers.length){const g=L.featureGroup(markers); map.fitBounds(g.getBounds().pad(0.15)); setTimeout(function(){map.invalidateSize();},100); fitted=true;}
+}
+let sgList=[], sgIdx=-1;
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function showSuggest(){
+ const box=document.getElementById('suggest');
+ const q=document.getElementById('q').value.trim();
+ if(!q){ box.classList.remove('open'); box.innerHTML=''; sgList=[]; sgIdx=-1; return; }
+ const nameHit=[], otherHit=[];
+ DATA.forEach(d=>{ if(!(d.name+d.architect+d.address+d.county).includes(q)) return; (d.name.includes(q)?nameHit:otherHit).push(d); });
+ sgList=nameHit.concat(otherHit).slice(0,8); sgIdx=-1;
+ if(!sgList.length){ box.classList.remove('open'); box.innerHTML=''; return; }
+ box.innerHTML='';
+ sgList.forEach(d=>{
+  const div=document.createElement('div'); div.className='sg';
+  div.innerHTML='<b>'+esc(d.name)+'</b><span>'+d.county+'・'+(d.category||'其他')+'・'+(d.type||'')+'｜'+d.year+' 年</span>';
+  div.addEventListener('pointerdown',function(e){ e.preventDefault(); pickSuggest(d); });
+  box.appendChild(div);
+ });
+ box.classList.add('open');
+}
+function pickSuggest(d){
+ document.getElementById('q').value=d.name;
+ document.getElementById('suggest').classList.remove('open'); sgList=[]; sgIdx=-1;
+ render();
+ const first=document.querySelector('#list .item');
+ if(first) first.click();
+ document.getElementById('panel').classList.add('open');
 }
 </script>
 </body></html>
