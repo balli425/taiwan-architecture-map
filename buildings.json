@@ -3,6 +3,9 @@
     {
       "address": "高雄市（巷底私宅，鄰學校運動場，確切地址未公開，待確認）",
       "architect": "Supra-Simplicities（超簡建築，主創 韓國 Han Kuo）",
+      "architects": [
+        "超簡建築"
+      ],
       "category": "住宅建築",
       "county": "高雄市",
       "id": 1,
@@ -21,6 +24,9 @@
     {
       "address": "雲林縣（平原半城市化邊緣私宅，確切地址未公開，待確認）",
       "architect": "CANs architecture studio（主創 蔡昇良）",
+      "architects": [
+        "CANs architecture studio"
+      ],
       "category": "住宅建築",
       "county": "雲林縣",
       "id": 2,
@@ -39,6 +45,9 @@
     {
       "address": "彰化縣社頭鄉清水村山腳路一段486號（彰化縣清水國小）",
       "architect": "YUNGCHEI.plus｜張哲溢建築師事務所",
+      "architects": [
+        "張哲溢建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "彰化縣",
       "id": 3,
@@ -57,6 +66,11 @@
     {
       "address": "台北市松山區敦化北路120巷8號",
       "architect": "Oyler Wu Collaborative（外觀設計）；王克誠建築師事務所／印記聯合建築師事務所（在地執行）",
+      "architects": [
+        "Oyler Wu Collaborative",
+        "王克誠建築師事務所",
+        "印記聯合建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "台北市",
       "id": 4,
@@ -75,6 +89,9 @@
     {
       "address": "雲林縣斗南鎮小東市地重劃區（近國道1號斗南交流道，確切門牌待確認）",
       "architect": "石昭永建築師（Joe Shih Architects）",
+      "architects": [
+        "石昭永建築師事務所"
+      ],
       "category": "公共設施",
       "county": "雲林縣",
       "id": 5,
@@ -93,6 +110,9 @@
     {
       "address": "新竹縣竹北市自強三路155號",
       "architect": "關惠尤建築師事務所（室內設計：李磊哲）",
+      "architects": [
+        "關惠尤建築師事務所"
+      ],
       "category": "文化展演",
       "county": "新竹縣",
       "id": 6,
@@ -112,6 +132,9 @@
     {
       "address": "新北市淡水區－八里區淡水河口（台61線）",
       "architect": "Zaha Hadid Architects",
+      "architects": [
+        "Zaha Hadid Architects"
+      ],
       "category": "交通地標",
       "county": "新北市",
       "id": 7,
@@ -130,6 +153,11 @@
     {
       "address": "高雄市鹽埕區中正四路與大勇路口（鹽埕市民廣場）",
       "architect": "任宥騰＋戴銘志＋楊于萱（一起設計 Atelier Let's＋德司丹聖＋居夏設計）",
+      "architects": [
+        "一起設計",
+        "德司丹聖",
+        "居夏設計"
+      ],
       "award": "ADA新銳建築獎 2026 第八屆 新銳獎",
       "category": "景觀休憩",
       "county": "高雄市",
@@ -150,6 +178,9 @@
     {
       "address": "宜蘭縣員山鄉員山村復興路20號",
       "architect": "楊宗維建築師事務所",
+      "architects": [
+        "楊宗維建築師事務所"
+      ],
       "category": "文化展演",
       "county": "宜蘭縣",
       "id": 9,
@@ -169,6 +200,9 @@
     {
       "address": "宜蘭縣宜蘭市嵐峰路一段3號",
       "architect": "待確認",
+      "architects": [
+        "待確認"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 10,
@@ -188,6 +222,9 @@
     {
       "address": "宜蘭縣宜蘭市建蘭北路213號",
       "architect": "築匠建築師事務所",
+      "architects": [
+        "築匠建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 11,
@@ -207,6 +244,9 @@
     {
       "address": "宜蘭縣宜蘭市縣政十一街96號、98號",
       "architect": "向登群建築師事務所",
+      "architects": [
+        "向登群建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 12,
@@ -226,6 +266,9 @@
     {
       "address": "台東縣卑南鄉溫泉村龍泉路290號（知本國家森林遊樂區花見百草園）",
       "architect": "柯慕一（＋卡大地布部落工藝者）",
+      "architects": [
+        "村夢遊牧"
+      ],
       "award": "ADA新銳建築獎 2026 第八屆 新銳獎",
       "category": "文化展演",
       "county": "台東縣",
@@ -246,6 +289,10 @@
     {
       "address": "台南市中西區（市中心，確切門牌未公開）",
       "architect": "龍霈（Metrics Architecture Studio，協同 許朝傑）",
+      "architects": [
+        "Metrics Architecture Studio",
+        "許朝傑"
+      ],
       "award": "ADA新銳建築獎 2026 第八屆 新銳獎",
       "category": "住宅建築",
       "county": "台南市",
@@ -266,6 +313,9 @@
     {
       "address": "台南市中西區信義街13-17號",
       "architect": "A.S.Studio",
+      "architects": [
+        "A.S.Studio"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 15,
@@ -284,6 +334,10 @@
     {
       "address": "台中市西屯區中科路2201號",
       "architect": "SANAA（妹島和世、西澤立衛）＋劉培森建築師事務所",
+      "architects": [
+        "SANAA",
+        "劉培森建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台中市",
       "id": 16,
@@ -303,6 +357,9 @@
     {
       "address": "台南市中西區信義街46巷15號",
       "architect": "陳韻愉（原型建築）",
+      "architects": [
+        "原型建築"
+      ],
       "award": "ADA新銳建築獎 2026 第八屆 新銳獎",
       "category": "住宅建築",
       "county": "台南市",
@@ -323,6 +380,9 @@
     {
       "address": "新北市林口區檔案館路1號",
       "architect": "九典聯合建築師事務所（郭英釗）",
+      "architects": [
+        "九典聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "新北市",
       "id": 18,
@@ -342,6 +402,9 @@
     {
       "address": "台北市信義區市民大道五段50號",
       "architect": "台北鐵道工場（1935年建，原建築）；修復再利用：陳順惠建築師事務所等（無單一當代設計建築師）",
+      "architects": [
+        "陳順惠建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台北市",
       "id": 19,
@@ -361,6 +424,11 @@
     {
       "address": "台北市中正區南海路49號",
       "architect": "曾泊銘建築師事務所＋張義震建築師事務所＋嶼山工房",
+      "architects": [
+        "曾泊銘建築師事務所",
+        "張義震建築師事務所",
+        "嶼山工房"
+      ],
       "award": "台灣建築獎",
       "award_result": "入圍",
       "award_year": 2025,
@@ -383,6 +451,9 @@
     {
       "address": "雲林縣斗南鎮莊敬街",
       "architect": "查少峪",
+      "architects": [
+        "查少峪"
+      ],
       "award": "ADA新銳建築獎 2026 第八屆 新銳獎",
       "category": "住宅建築",
       "county": "雲林縣",
@@ -403,6 +474,9 @@
     {
       "address": "新竹縣竹北市嘉豐九路51號",
       "architect": "和築建築師事務所（陳建宏）",
+      "architects": [
+        "和築建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "新竹縣",
       "id": 22,
@@ -421,6 +495,9 @@
     {
       "address": "嘉義縣義竹鄉義竹村84號",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "category": "文化展演",
       "county": "嘉義縣",
       "id": 23,
@@ -439,6 +516,9 @@
     {
       "address": "台東縣卑南鄉溫泉村龍泉路290號（知本國家森林遊樂區）",
       "architect": "張瀞今",
+      "architects": [
+        "張瀞今"
+      ],
       "award": "ADA新銳建築獎 2026 第八屆 新銳獎",
       "category": "文化展演",
       "county": "台東縣",
@@ -459,6 +539,9 @@
     {
       "address": "台南市北區小東路（北門路二段交叉口，台南公園對面）",
       "architect": "仲觀聯合建築師事務所（林洲民）",
+      "architects": [
+        "仲觀聯合建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "台南市",
       "id": 25,
@@ -478,6 +561,10 @@
     {
       "address": "新竹市香山區富禮街16號",
       "architect": "胡靖元＋周冠宇＋魏嘉亨（工二建築 × 周冠宇建築師事務所）",
+      "architects": [
+        "工二建築",
+        "周冠宇建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2026 第八屆 特別獎",
       "category": "教育校園",
       "county": "新竹市",
@@ -498,6 +585,10 @@
     {
       "address": "屏東縣恆春鎮東門路1巷6號",
       "architect": "王銘顯建築師事務所＋團紀彥建築設計事務所",
+      "architects": [
+        "王銘顯建築師事務所",
+        "團紀彥建築設計事務所"
+      ],
       "category": "文化展演",
       "county": "屏東縣",
       "id": 27,
@@ -517,6 +608,10 @@
     {
       "address": "台東縣東河鄉金樽132-2號",
       "architect": "林友寒（Behet Bondzio Lin）＋江賢二",
+      "architects": [
+        "Behet Bondzio Lin Architekten",
+        "江賢二"
+      ],
       "category": "文化展演",
       "county": "台東縣",
       "id": 28,
@@ -536,6 +631,9 @@
     {
       "address": "台中市西區（綠園道旁，確切門牌未公開）",
       "architect": "張育睿（合風蒼飛設計）",
+      "architects": [
+        "合風蒼飛設計"
+      ],
       "award": "ADA新銳建築獎 2026 第八屆 新銳獎",
       "category": "文化展演",
       "county": "台中市",
@@ -556,6 +654,9 @@
     {
       "address": "雲林縣古坑鄉麻園村平和25號",
       "architect": "大藏聯合建築師事務所（甘銘源、李綠枝）",
+      "architects": [
+        "大藏聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2026 入圍",
       "category": "教育校園",
       "county": "雲林縣",
@@ -576,6 +677,11 @@
     {
       "address": "台中市西屯區黎明路三段1000號",
       "architect": "日本株式會社佐藤綜合計畫（AXS SATOW INC.）＋大壯聯合建築師事務所＋何鴻志建築師事務所",
+      "architects": [
+        "日本株式會社佐藤綜合計畫",
+        "大壯聯合建築師事務所",
+        "何鴻志建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台中市",
       "id": 31,
@@ -595,6 +701,9 @@
     {
       "address": "台南市安南區環館路505號",
       "architect": "金石聯合建築師事務所（金光裕）",
+      "architects": [
+        "金石聯合建築師事務所"
+      ],
       "category": "公共設施",
       "county": "台南市",
       "id": 32,
@@ -614,6 +723,9 @@
     {
       "address": "高雄市苓雅區中正一路99號",
       "architect": "邱文傑建築師事務所",
+      "architects": [
+        "邱文傑建築師事務所"
+      ],
       "category": "公共設施",
       "county": "高雄市",
       "id": 33,
@@ -632,6 +744,9 @@
     {
       "address": "台中市東勢區圓樓街88號",
       "architect": "戴育澤建築師事務所",
+      "architects": [
+        "戴育澤建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台中市",
       "id": 34,
@@ -650,6 +765,10 @@
     {
       "address": "台中市西屯區凱旋路199號",
       "architect": "隈研吾建築都市設計事務所、楊龍士建築師事務所",
+      "architects": [
+        "隈研吾建築都市設計事務所",
+        "楊龍士建築師事務所"
+      ],
       "award": "臺中都市空間設計大獎",
       "category": "教育校園",
       "county": "台中市",
@@ -669,6 +788,9 @@
     {
       "address": "宜蘭縣羅東鎮復興路三段579號",
       "architect": "楊宗維建築師事務所",
+      "architects": [
+        "楊宗維建築師事務所"
+      ],
       "category": "教育校園",
       "county": "宜蘭縣",
       "id": 36,
@@ -688,6 +810,9 @@
     {
       "address": "屏東縣屏東市大溪路335之10號",
       "architect": "楊宗維建築師事務所",
+      "architects": [
+        "楊宗維建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "屏東縣",
       "id": 37,
@@ -707,6 +832,9 @@
     {
       "address": "宜蘭縣羅東鎮中山路一段2號",
       "architect": "黃德倫建築師事務所",
+      "architects": [
+        "黃德倫建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 38,
@@ -726,6 +854,9 @@
     {
       "address": "宜蘭縣五結鄉大興路107巷46弄11號",
       "architect": "待確認",
+      "architects": [
+        "待確認"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 39,
@@ -745,6 +876,9 @@
     {
       "address": "宜蘭縣宜蘭市宜科南路7號（宜蘭科學園區內）",
       "architect": "待確認",
+      "architects": [
+        "待確認"
+      ],
       "category": "商業辦公",
       "county": "宜蘭縣",
       "id": 40,
@@ -764,6 +898,9 @@
     {
       "address": "宜蘭縣頭城鎮濱海路七段65號",
       "architect": "欣聯合建築師事務所（林欣億）",
+      "architects": [
+        "欣聯合建築師事務所"
+      ],
       "category": "教育校園",
       "county": "宜蘭縣",
       "id": 41,
@@ -783,6 +920,9 @@
     {
       "address": "高雄市茄萣區文化路97號",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "category": "文化展演",
       "county": "高雄市",
       "id": 42,
@@ -802,6 +942,9 @@
     {
       "address": "台南市南區金華路二段249號",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "category": "商業辦公",
       "county": "台南市",
       "id": 43,
@@ -821,6 +964,9 @@
     {
       "address": "台北市中山區民權東路一段2號",
       "architect": "潘冀聯合建築師事務所",
+      "architects": [
+        "潘冀聯合建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "佳作",
       "award_year": 2025,
@@ -843,6 +989,10 @@
     {
       "address": "屏東縣（確切地點未公開）",
       "architect": "莊子儀＋劉可（之物建築 × 詹秀芬建築師事務所）",
+      "architects": [
+        "之物建築",
+        "詹秀芬建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 新銳獎",
       "category": "住宅建築",
       "county": "屏東縣",
@@ -863,6 +1013,9 @@
     {
       "address": "台中市沙鹿區向上路七段127號",
       "architect": "大將作聯合建築師事務所",
+      "architects": [
+        "大將作聯合建築師事務所"
+      ],
       "category": "公共設施",
       "county": "台中市",
       "id": 46,
@@ -882,6 +1035,10 @@
     {
       "address": "台中市和平區東關路一段200之8號（八仙山國家森林遊樂區）",
       "architect": "葉育鑫＋林潔珊",
+      "architects": [
+        "葉育鑫",
+        "林潔珊"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 新銳獎",
       "category": "景觀休憩",
       "county": "台中市",
@@ -902,6 +1059,9 @@
     {
       "address": "台中市和平區東關路一段200之8號（八仙山國家森林遊樂區內）",
       "architect": "Protoplain Architects（葉育鑫）",
+      "architects": [
+        "Protoplain Architects"
+      ],
       "category": "景觀休憩",
       "county": "台中市",
       "id": 48,
@@ -920,6 +1080,9 @@
     {
       "address": "台中市西區館前路79號",
       "architect": "隈研吾",
+      "architects": [
+        "隈研吾"
+      ],
       "category": "文化展演",
       "county": "台中市",
       "id": 49,
@@ -939,6 +1102,9 @@
     {
       "address": "連江縣南竿鄉仁愛村19號",
       "architect": "常式建築師事務所",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "佳作",
       "award_year": 2024,
@@ -961,6 +1127,9 @@
     {
       "address": "花蓮縣秀林鄉和平村（台泥DAKA園區／台泥和平廠）",
       "architect": "Kohn Pedersen Fox (KPF)",
+      "architects": [
+        "Kohn Pedersen Fox (KPF)"
+      ],
       "award": "A&D International Design Award 2021",
       "category": "景觀休憩",
       "county": "花蓮縣",
@@ -980,6 +1149,9 @@
     {
       "address": "台北市大安區羅斯福路四段1號（台大校園，椰林大道側）",
       "architect": "竹間聯合建築師事務所（簡學義）",
+      "architects": [
+        "竹間聯合建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "首獎",
       "award_year": 2024,
@@ -1002,6 +1174,10 @@
     {
       "address": "南投縣仁愛鄉大安路1號",
       "architect": "黃明威建築師事務所＋擊壤設計營造",
+      "architects": [
+        "黃明威建築師事務所",
+        "擊壤設計營造"
+      ],
       "award": "台灣建築獎",
       "award_result": "佳作",
       "award_year": 2024,
@@ -1024,6 +1200,9 @@
     {
       "address": "台南市歸仁區高鐵大道與中正南路二段交叉口",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "category": "商業辦公",
       "county": "台南市",
       "id": 54,
@@ -1042,6 +1221,9 @@
     {
       "address": "基隆市仁愛區港西街5號",
       "architect": "資料待確認（台鐵基隆車站舊站體改建）",
+      "architects": [
+        "待確認"
+      ],
       "category": "交通地標",
       "county": "基隆市",
       "id": 55,
@@ -1061,6 +1243,10 @@
     {
       "address": "基隆市中正區信一路181號",
       "architect": "吳明杰建築師事務所＋禾磊建築（主持人梁豫漳）",
+      "architects": [
+        "吳明杰建築師事務所",
+        "禾磊建築"
+      ],
       "category": "文化展演",
       "county": "基隆市",
       "id": 56,
@@ -1080,6 +1266,10 @@
     {
       "address": "台北市信義區松高路79號",
       "architect": "Renzo Piano Building Workshop（倫佐・皮亞諾）＋姚仁喜｜大元建築工場",
+      "architects": [
+        "Renzo Piano Building Workshop",
+        "大元建築工場"
+      ],
       "category": "文化展演",
       "county": "台北市",
       "id": 57,
@@ -1099,6 +1289,9 @@
     {
       "address": "屏東縣東港鎮船頭路9號",
       "architect": "趙建銘建築師事務所",
+      "architects": [
+        "趙建銘建築師事務所"
+      ],
       "category": "文化展演",
       "county": "屏東縣",
       "id": 58,
@@ -1118,6 +1311,10 @@
     {
       "address": "台中市潭子區（確切門牌未公開）",
       "architect": "張育睿（合風蒼飛設計＋張育睿建築師事務所）",
+      "architects": [
+        "合風蒼飛設計",
+        "張育睿建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 新銳獎",
       "category": "住宅建築",
       "county": "台中市",
@@ -1138,6 +1335,9 @@
     {
       "address": "雲林縣斗南鎮文昌路150號（斗南國小西北側校地）",
       "architect": "吳建志賴人碩聯合建築師事務所",
+      "architects": [
+        "吳建志賴人碩聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2026 入圍",
       "category": "教育校園",
       "county": "雲林縣",
@@ -1157,6 +1357,9 @@
     {
       "address": "新竹市東區公道五路三段（X基地，台肥段23、26地號）",
       "architect": "九典聯合建築師事務所",
+      "architects": [
+        "九典聯合建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "入圍",
       "award_year": 2025,
@@ -1179,6 +1382,9 @@
     {
       "address": "台中市西屯區台灣大道四段1727號（東海大學校園內，男生宿舍區西北側）",
       "architect": "原典建築師事務所",
+      "architects": [
+        "原典建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "入圍",
       "award_year": 2025,
@@ -1201,6 +1407,9 @@
     {
       "address": "台中市西區館前路73號",
       "architect": "隈研吾建築都市設計事務所",
+      "architects": [
+        "隈研吾建築都市設計事務所"
+      ],
       "category": "宗教紀念",
       "county": "台中市",
       "id": 63,
@@ -1220,6 +1429,10 @@
     {
       "address": "桃園市中壢區高鐵南路二段90號",
       "architect": "山本理顯＋石昭永建築師事務所",
+      "architects": [
+        "山本理顯",
+        "石昭永建築師事務所"
+      ],
       "category": "文化展演",
       "county": "桃園市",
       "id": 64,
@@ -1239,6 +1452,9 @@
     {
       "address": "新竹市東區大學路300號（陽明交通大學光復校區落羽松湖畔）",
       "architect": "郭恩愷（森林木人建築工作室）",
+      "architects": [
+        "森林木人建築工作室"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 首獎",
       "category": "交通地標",
       "county": "新竹市",
@@ -1259,6 +1475,10 @@
     {
       "address": "苗栗縣公館鄉南河村（南河國小）",
       "architect": "胡文謙＋金佩璇",
+      "architects": [
+        "胡文謙",
+        "金佩璇"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 新銳獎",
       "category": "教育校園",
       "county": "苗栗縣",
@@ -1279,6 +1499,9 @@
     {
       "address": "台北市中正區館前路22號",
       "architect": "Tszwai So（Spheron Architects）",
+      "architects": [
+        "Spheron Architects"
+      ],
       "category": "商業辦公",
       "county": "台北市",
       "id": 67,
@@ -1297,6 +1520,9 @@
     {
       "address": "新竹市東區光復路二段101號（清華大學南大校區，載物路）",
       "architect": "田中央聯合建築師事務所（黃聲遠）",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "新竹市",
       "id": 68,
@@ -1316,6 +1542,9 @@
     {
       "address": "新竹市東區光復路二段101號（清華大學校內，相思湖畔）",
       "architect": "田中央聯合建築師事務所（黃聲遠）",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2026 入圍",
       "category": "文化展演",
       "county": "新竹市",
@@ -1336,6 +1565,9 @@
     {
       "address": "台中市潭子區潭子街3段81號",
       "architect": "軸組聯合建築師事務所",
+      "architects": [
+        "軸組聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2026 入圍",
       "category": "文化展演",
       "county": "台中市",
@@ -1356,6 +1588,10 @@
     {
       "address": "雲林縣古坑鄉草嶺村石壁",
       "architect": "大藏規劃設計有限公司、常民居構築工程有限公司",
+      "architects": [
+        "大藏規劃設計有限公司",
+        "常民居構築工程有限公司"
+      ],
       "award": "台灣建築獎",
       "award_result": "入圍",
       "award_year": 2024,
@@ -1378,6 +1614,10 @@
     {
       "address": "花蓮縣花蓮市中正路622巷6號",
       "architect": "詹益忠建築師事務所（修復）＋行遠國際（景觀）",
+      "architects": [
+        "詹益忠建築師事務所",
+        "行遠國際"
+      ],
       "category": "文化展演",
       "county": "花蓮縣",
       "id": 72,
@@ -1397,6 +1637,9 @@
     {
       "address": "苗栗縣苗栗市英才路130號",
       "architect": "邱文傑建築師事務所",
+      "architects": [
+        "邱文傑建築師事務所"
+      ],
       "award": "公共工程金質獎 2023 第23屆 建築類佳作",
       "category": "文化展演",
       "county": "苗栗縣",
@@ -1417,6 +1660,9 @@
     {
       "address": "新竹市東區大學路1001號（陽明交通大學光復校區）",
       "architect": "曾令理＋謝禎原（偶然設計，施工 竹籟文創）",
+      "architects": [
+        "偶然設計"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 新銳獎",
       "category": "景觀休憩",
       "county": "新竹市",
@@ -1437,6 +1683,9 @@
     {
       "address": "高雄市前鎮區林森四路268號",
       "architect": "待確認",
+      "architects": [
+        "待確認"
+      ],
       "category": "商業辦公",
       "county": "高雄市",
       "id": 75,
@@ -1456,6 +1705,9 @@
     {
       "address": "宜蘭縣壯圍鄉大福路二段336巷",
       "architect": "黃德倫建築師事務所",
+      "architects": [
+        "黃德倫建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 76,
@@ -1475,6 +1727,9 @@
     {
       "address": "台中市西區英才路（公益路口）",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "award": "倫敦設計獎 2024、美國建築大師獎（AMP）2024 入選",
       "category": "商業辦公",
       "county": "台中市",
@@ -1495,6 +1750,9 @@
     {
       "address": "台北市中山區樂群三路200號",
       "architect": "Behet Bondzio Lin Architekten（林友寒）",
+      "architects": [
+        "Behet Bondzio Lin Architekten"
+      ],
       "category": "商業辦公",
       "county": "台北市",
       "id": 78,
@@ -1514,6 +1772,9 @@
     {
       "address": "台中市東區進德路700號",
       "architect": "大壯聯合建築師事務所（TMA Architects & Associates）",
+      "architects": [
+        "大壯聯合建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "台中市",
       "id": 79,
@@ -1533,6 +1794,9 @@
     {
       "address": "台北市中正區羅斯福路一段8號",
       "architect": "九典聯合建築師事務所（郭英釗、張清華）",
+      "architects": [
+        "九典聯合建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "台北市",
       "id": 80,
@@ -1552,6 +1816,10 @@
     {
       "address": "台中市烏日區三榮路一段127號",
       "architect": "合寬建築師事務所＋廖嘉舜建築師事務所",
+      "architects": [
+        "合寬建築師事務所",
+        "廖嘉舜建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "入圍",
       "award_year": 2024,
@@ -1574,6 +1842,10 @@
     {
       "address": "台北市信義區忠孝東路四段515號",
       "architect": "Populous＋瀚亞建築師事務所（Archasia）",
+      "architects": [
+        "Populous",
+        "瀚亞建築師事務所"
+      ],
       "category": "公共設施",
       "county": "台北市",
       "id": 82,
@@ -1593,6 +1865,9 @@
     {
       "address": "台東縣台東市博物館路1號",
       "architect": "陳哲生（原建築 Michael Graves＋沈祖海，2002年開館）",
+      "architects": [
+        "陳哲生"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 新銳獎",
       "category": "文化展演",
       "county": "台東縣",
@@ -1613,6 +1888,10 @@
     {
       "address": "基隆市中正區義二路128號",
       "architect": "邱文傑建築師事務所＋A×B建築工作室",
+      "architects": [
+        "邱文傑建築師事務所",
+        "A×B建築工作室"
+      ],
       "award": "台灣建築獎",
       "award_year": 2025,
       "category": "景觀休憩",
@@ -1634,6 +1913,9 @@
     {
       "address": "宜蘭縣宜蘭市校舍路190號",
       "architect": "田中央聯合建築師事務所",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "佳作",
       "award_year": 2025,
@@ -1656,6 +1938,9 @@
     {
       "address": "高雄市楠梓區（原日軍第六燃料廠宿舍，確切門牌未公開）",
       "architect": "林雨玄（有風雨建築師事務所／Cabinet YFY）",
+      "architects": [
+        "有風雨建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 特別獎",
       "category": "住宅建築",
       "county": "高雄市",
@@ -1676,6 +1961,9 @@
     {
       "address": "嘉義縣太保市故宮大道888號",
       "architect": "廖偉立（立建築師事務所）",
+      "architects": [
+        "立建築師事務所"
+      ],
       "category": "交通地標",
       "county": "嘉義縣",
       "id": 87,
@@ -1695,6 +1983,9 @@
     {
       "address": "新北市泰山區全興路212號5樓",
       "architect": "徐忠瑋建築師事務所",
+      "architects": [
+        "徐忠瑋建築師事務所"
+      ],
       "category": "文化展演",
       "county": "新北市",
       "id": 88,
@@ -1714,6 +2005,9 @@
     {
       "address": "新北市鶯歌區館前路300號",
       "architect": "姚仁喜｜大元建築工場",
+      "architects": [
+        "大元建築工場"
+      ],
       "category": "文化展演",
       "county": "新北市",
       "id": 89,
@@ -1733,6 +2027,9 @@
     {
       "address": "新北市新店區中興路三段70號",
       "architect": "王承熹建築師事務所（誠品生活新店室內：蕭博文）",
+      "architects": [
+        "王承熹建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "新北市",
       "id": 90,
@@ -1752,6 +2049,10 @@
     {
       "address": "新竹市北區新港三路3號（南寮漁港）",
       "architect": "曾泊銘建築師事務所＋嶼山工房",
+      "architects": [
+        "曾泊銘建築師事務所",
+        "嶼山工房"
+      ],
       "award": "台灣建築獎",
       "award_result": "佳作",
       "award_year": 2023,
@@ -1774,6 +2075,9 @@
     {
       "address": "雲林縣古坑鄉棋盤村興東53號",
       "architect": "立建築師事務所（廖偉立）",
+      "architects": [
+        "立建築師事務所"
+      ],
       "category": "文化展演",
       "county": "雲林縣",
       "id": 92,
@@ -1793,6 +2097,9 @@
     {
       "address": "新北市三峽區竹崙路119-1號",
       "architect": "DIVOOE ZEIN Architects（自然洋行）",
+      "architects": [
+        "自然洋行"
+      ],
       "award": "Dezeen Awards 2024 健康福祉室內設計年度大獎",
       "category": "文化展演",
       "county": "新北市",
@@ -1813,6 +2120,9 @@
     {
       "address": "宜蘭縣礁溪鄉公園路100巷28號",
       "architect": "鄭復綱建築師事務所",
+      "architects": [
+        "鄭復綱建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "宜蘭縣",
       "id": 94,
@@ -1832,6 +2142,9 @@
     {
       "address": "新竹市東區竹蓮街21號",
       "architect": "林柏陽建築師事務所（境衍設計）",
+      "architects": [
+        "境衍設計事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "入圍",
       "award_year": 2025,
@@ -1854,6 +2167,11 @@
     {
       "address": "彰化縣員林市條和六街52號",
       "architect": "呂昆益建築師事務所＋劉克峰＋691點創創設計",
+      "architects": [
+        "呂昆益建築師事務所",
+        "劉克峰",
+        "691點創創設計"
+      ],
       "award": "台灣建築獎 2023（第45屆）佳作",
       "category": "商業辦公",
       "county": "彰化縣",
@@ -1874,6 +2192,9 @@
     {
       "address": "台中市太平區環中東路三段376號",
       "architect": "戴育澤建築師事務所",
+      "architects": [
+        "戴育澤建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "佳作",
       "award_year": 2025,
@@ -1896,6 +2217,9 @@
     {
       "address": "台南市柳營區建國路1號（柳營車站前）",
       "architect": "丁尺建築師事務所（黃卓仁）",
+      "architects": [
+        "丁尺建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "台南市",
       "id": 98,
@@ -1915,6 +2239,10 @@
     {
       "address": "高雄市苓雅區海邊路5號",
       "architect": "RUR Architecture DPC（Reiser+Umemoto）＋宗邁建築師事務所",
+      "architects": [
+        "Reiser+Umemoto",
+        "宗邁建築師事務所"
+      ],
       "category": "交通地標",
       "county": "高雄市",
       "id": 99,
@@ -1934,6 +2262,9 @@
     {
       "address": "高雄市鼓山區濱海一路95號",
       "architect": "趙建銘建築師事務所",
+      "architects": [
+        "趙建銘建築師事務所"
+      ],
       "award": "A' Design Award 2024 銀獎",
       "category": "商業辦公",
       "county": "高雄市",
@@ -1954,6 +2285,9 @@
     {
       "address": "宜蘭縣冬山鄉義成路三段111號",
       "architect": "楊宗維建築師事務所",
+      "architects": [
+        "楊宗維建築師事務所"
+      ],
       "award": "公共工程金質獎",
       "award_result": "佳作（第23屆）",
       "award_year": 2023,
@@ -1976,6 +2310,9 @@
     {
       "address": "宜蘭縣三星鄉萬富村上將路五段186號",
       "architect": "楊宗維建築師事務所",
+      "architects": [
+        "楊宗維建築師事務所"
+      ],
       "category": "教育校園",
       "county": "宜蘭縣",
       "id": 102,
@@ -1995,6 +2332,9 @@
     {
       "address": "宜蘭縣頭城鎮濱海路三段（梗枋漁港內，確切門牌待確認）",
       "architect": "欣聯合建築師事務所（林欣億）",
+      "architects": [
+        "欣聯合建築師事務所"
+      ],
       "award": "農業部112年優良建設工程優等獎",
       "award_result": "優等獎",
       "award_year": 2023,
@@ -2017,6 +2357,10 @@
     {
       "address": "台中市中區市府路73號",
       "architect": "李預萍＋高思豪",
+      "architects": [
+        "李預萍",
+        "高思豪"
+      ],
       "award": "ADA新銳建築獎 2026 第八屆 首獎",
       "category": "文化展演",
       "county": "台中市",
@@ -2037,6 +2381,10 @@
     {
       "address": "新北市瑞芳區魚寮路1號（三貂嶺車站）",
       "architect": "mICHELE & mIQUEL＋dA VISION DESIGN",
+      "architects": [
+        "MICHELE&MIQUEL",
+        "達觀規劃設計顧問有限公司"
+      ],
       "category": "景觀休憩",
       "county": "新北市",
       "id": 105,
@@ -2056,6 +2404,11 @@
     {
       "address": "新北市雙溪區牡丹街（牡丹車站出發）",
       "architect": "吳忠勳（達觀規劃設計顧問 dA VISION DESIGN）＋法國 MICHELE&MIQUEL（Michèle Orliac、Miquel Batlle）＋藍傑鴻（Jérôme Lanche）",
+      "architects": [
+        "達觀規劃設計顧問有限公司",
+        "MICHELE&MIQUEL",
+        "藍傑鴻"
+      ],
       "category": "景觀休憩",
       "county": "新北市",
       "id": 106,
@@ -2075,6 +2428,10 @@
     {
       "address": "基隆市中山區中山一路189巷135號（前太平國小／太平青鳥）",
       "architect": "姚仲涵＋曾睿彬",
+      "architects": [
+        "姚仲涵",
+        "曾睿彬"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 佳作",
       "category": "文化展演",
       "county": "基隆市",
@@ -2095,6 +2452,9 @@
     {
       "address": "高雄市鼓山區馬卡道路329號",
       "architect": "劉培森建築師事務所",
+      "architects": [
+        "劉培森建築師事務所"
+      ],
       "category": "文化展演",
       "county": "高雄市",
       "id": 108,
@@ -2114,6 +2474,9 @@
     {
       "address": "台南市中西區中正路38號",
       "architect": "藤本壯介",
+      "architects": [
+        "藤本壯介"
+      ],
       "category": "商業辦公",
       "county": "台南市",
       "id": 109,
@@ -2133,6 +2496,9 @@
     {
       "address": "台北市中正區南海路53號（台北植物園內）",
       "architect": "蘇子睿（田中央聯合建築師事務所）",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 佳作",
       "category": "文化展演",
       "county": "台北市",
@@ -2153,6 +2519,9 @@
     {
       "address": "台北市北投區學園路1號（北藝大校園軸線端點）",
       "architect": "郭旭原聯合建築師事務所",
+      "architects": [
+        "郭旭原建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "首獎",
       "award_year": 2023,
@@ -2175,6 +2544,9 @@
     {
       "address": "台北市士林區劍潭路1號",
       "architect": "OMA（Rem Koolhaas、David Gianotten）",
+      "architects": [
+        "OMA"
+      ],
       "category": "文化展演",
       "county": "台北市",
       "id": 112,
@@ -2194,6 +2566,9 @@
     {
       "address": "新北市土城區金城路二段247之1號",
       "architect": "築匠建築師事務所（姜智勻）",
+      "architects": [
+        "築匠建築師事務所"
+      ],
       "category": "公共設施",
       "county": "新北市",
       "id": 113,
@@ -2213,6 +2588,10 @@
     {
       "address": "高雄市鼓山區萬壽路350號",
       "architect": "邱文傑建築師事務所＋AxB建築工作室",
+      "architects": [
+        "邱文傑建築師事務所",
+        "A×B建築工作室"
+      ],
       "award": "台灣建築獎",
       "award_result": "首獎",
       "award_year": 2023,
@@ -2235,6 +2614,10 @@
     {
       "address": "台北市信義區松高路77號",
       "architect": "Renzo Piano＋姚仁喜｜大元建築工場",
+      "architects": [
+        "Renzo Piano Building Workshop",
+        "大元建築工場"
+      ],
       "category": "商業辦公",
       "county": "台北市",
       "id": 115,
@@ -2254,6 +2637,9 @@
     {
       "address": "屏東縣屏東市菸廠路1號",
       "architect": "玉騰建築師事務所（洪仰政）修復",
+      "architects": [
+        "玉騰建築師事務所"
+      ],
       "category": "文化展演",
       "county": "屏東縣",
       "id": 116,
@@ -2273,6 +2659,10 @@
     {
       "address": "台南市新化區建國街40號",
       "architect": "MVRDV＋LLJ Architects",
+      "architects": [
+        "MVRDV",
+        "LLJ Architects"
+      ],
       "category": "商業辦公",
       "county": "台南市",
       "id": 117,
@@ -2292,6 +2682,9 @@
     {
       "address": "新竹市香山區那魯灣街57號",
       "architect": "林柏陽建築師事務所",
+      "architects": [
+        "境衍設計事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "建築新人獎",
       "award_year": 2024,
@@ -2314,6 +2707,10 @@
     {
       "address": "桃園市桃園區南平路303號",
       "architect": "郭自強建築師事務所＋株式會社梓設計國際團隊",
+      "architects": [
+        "郭自強建築師事務所",
+        "株式會社梓設計"
+      ],
       "category": "文化展演",
       "county": "桃園市",
       "id": 119,
@@ -2333,6 +2730,9 @@
     {
       "address": "連江縣南竿鄉梅石村（梅石營區，無門牌）",
       "architect": "立建築師事務所（廖偉立）",
+      "architects": [
+        "立建築師事務所"
+      ],
       "award": "台灣建築獎 2022 第四十四屆 入圍",
       "category": "文化展演",
       "county": "連江縣",
@@ -2353,6 +2753,9 @@
     {
       "address": "台南市安平區漁光路89巷68號",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "award": "2023倫敦設計獎建築商空類金獎、亞洲設計獎建築商空類金獎",
       "category": "商業辦公",
       "county": "台南市",
@@ -2373,6 +2776,9 @@
     {
       "address": "台南市官田區大崎里大崎66號（台南藝術大學校園內，音像大樓旁）",
       "architect": "姚仁喜｜大元建築工場",
+      "architects": [
+        "大元建築工場"
+      ],
       "award": "2022 Architizer A+ Awards 決選",
       "category": "宗教紀念",
       "county": "台南市",
@@ -2393,6 +2799,10 @@
     {
       "address": "台中市后里區（私宅，地址不公開）",
       "architect": "十分建築×王喆建築師事務所",
+      "architects": [
+        "十分建築",
+        "王喆建築師事務所"
+      ],
       "award": "ArchDaily 2025年度最佳建築",
       "category": "住宅建築",
       "county": "台中市",
@@ -2413,6 +2823,9 @@
     {
       "address": "宜蘭縣礁溪鄉礁溪路四段135號",
       "architect": "田中央聯合建築師事務所",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "佳作",
       "award_year": 2024,
@@ -2435,6 +2848,9 @@
     {
       "address": "新竹縣五峰鄉永泰林場（近山上人家森林農場，五峰鄉大隘村23鄰468-5號）",
       "architect": "郭恩愷",
+      "architects": [
+        "森林木人建築工作室"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 特別獎",
       "category": "教育校園",
       "county": "新竹縣",
@@ -2455,6 +2871,9 @@
     {
       "address": "花蓮縣富里鄉豐南村吉哈拉艾部落",
       "architect": "柯慕一（村夢遊牧 Echo Cradle）",
+      "architects": [
+        "村夢遊牧"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 新銳獎",
       "category": "文化展演",
       "county": "花蓮縣",
@@ -2475,6 +2894,10 @@
     {
       "address": "高雄市前金區五福三路122號",
       "architect": "吳博智＋楊哲勳",
+      "architects": [
+        "吳博智",
+        "楊哲勳"
+      ],
       "award": "ADA新銳建築獎 2024 第七屆 新銳獎",
       "category": "教育校園",
       "county": "高雄市",
@@ -2495,6 +2918,9 @@
     {
       "address": "新竹市東區千甲路385-3號",
       "architect": "楊宗維建築師事務所",
+      "architects": [
+        "楊宗維建築師事務所"
+      ],
       "category": "公共設施",
       "county": "新竹市",
       "id": 128,
@@ -2514,6 +2940,9 @@
     {
       "address": "宜蘭縣壯圍鄉永美路二段106巷51號",
       "architect": "黃德倫建築師事務所",
+      "architects": [
+        "黃德倫建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 129,
@@ -2533,6 +2962,9 @@
     {
       "address": "宜蘭縣冬山鄉永鎮路768號旁",
       "architect": "黃德倫建築師事務所",
+      "architects": [
+        "黃德倫建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 130,
@@ -2552,6 +2984,9 @@
     {
       "address": "宜蘭縣五結鄉復興一路207巷",
       "architect": "待確認",
+      "architects": [
+        "待確認"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 131,
@@ -2571,6 +3006,10 @@
     {
       "address": "桃園市平鎮區復旦路二段 66 號",
       "architect": "達觀規劃設計顧問有限公司＋張涵瑋建築師事務所",
+      "architects": [
+        "達觀規劃設計顧問有限公司",
+        "張涵瑋建築師事務所"
+      ],
       "award": "台灣建築獎 2022 第四十四屆 入圍",
       "category": "宗教紀念",
       "county": "桃園市",
@@ -2591,6 +3030,9 @@
     {
       "address": "屏東市台糖街66號（屏東縣民公園，復興路1號出入口）",
       "architect": "陳乃中（衍生工程顧問有限公司）",
+      "architects": [
+        "衍生工程顧問有限公司"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 佳作",
       "category": "景觀休憩",
       "county": "屏東縣",
@@ -2611,6 +3053,10 @@
     {
       "address": "台南市永康區康橋大道255號",
       "architect": "Mecanoo＋MAYU architects",
+      "architects": [
+        "Mecanoo",
+        "張瑪龍陳玉霖聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 134,
@@ -2630,6 +3076,9 @@
     {
       "address": "台南市東區崇德四街 100 號",
       "architect": "立建築師事務所（廖偉立）",
+      "architects": [
+        "立建築師事務所"
+      ],
       "award": "台灣建築獎 2022 第四十四屆 佳作",
       "category": "宗教紀念",
       "county": "台南市",
@@ -2650,6 +3099,10 @@
     {
       "address": "嘉義市東區維新路134巷24號",
       "architect": "陳冠帆＋陳韻愉",
+      "architects": [
+        "陳冠帆",
+        "陳韻愉"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 首獎",
       "category": "文化展演",
       "county": "嘉義市",
@@ -2670,6 +3123,9 @@
     {
       "address": "台北市大安區金華街187號",
       "architect": "潘冀聯合建築師事務所（蘇重威主持）",
+      "architects": [
+        "潘冀聯合建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "入圍",
       "award_year": 2024,
@@ -2692,6 +3148,9 @@
     {
       "address": "新北市土城區員和段（莊園街一帶）",
       "architect": "陳章安聯合建築師事務所",
+      "architects": [
+        "陳章安聯合建築師事務所"
+      ],
       "award": "台灣建築獎",
       "award_result": "入圍",
       "award_year": 2024,
@@ -2714,6 +3173,9 @@
     {
       "address": "新竹市東區公園路295號",
       "architect": "胡靖元（工二建築）",
+      "architects": [
+        "工二建築"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 佳作",
       "category": "公共設施",
       "county": "新竹市",
@@ -2734,6 +3196,9 @@
     {
       "address": "新竹縣竹東鎮中山路85號",
       "architect": "築匠建築師事務所（姜智勻）",
+      "architects": [
+        "築匠建築師事務所"
+      ],
       "category": "教育校園",
       "county": "新竹縣",
       "id": 140,
@@ -2753,6 +3218,9 @@
     {
       "address": "基隆市中正區望海巷漁港",
       "architect": "宋鎮邁",
+      "architects": [
+        "宋鎮邁"
+      ],
       "award": "2021國家卓越建設獎規劃設計類金質獎",
       "category": "交通地標",
       "county": "基隆市",
@@ -2773,6 +3241,9 @@
     {
       "address": "桃園市大園區大仁路100號",
       "architect": "潘天壹建築師事務所",
+      "architects": [
+        "潘天壹建築師事務所"
+      ],
       "category": "文化展演",
       "county": "桃園市",
       "id": 142,
@@ -2792,6 +3263,10 @@
     {
       "address": "桃園市新屋區新港路85號",
       "architect": "戴小芹建築師事務所＋萬有為建築師事務所",
+      "architects": [
+        "戴小芹建築師事務所",
+        "萬有為建築師事務所"
+      ],
       "award": "美國建築大師獎 2022 優勝獎",
       "category": "文化展演",
       "county": "桃園市",
@@ -2812,6 +3287,11 @@
     {
       "address": "新北市淡水區崁頂五路155號",
       "architect": "林友寒（Behet Bondzio Lin）＋清水建築工坊、十彥建築師事務所",
+      "architects": [
+        "Behet Bondzio Lin Architekten",
+        "清水建築工坊",
+        "十彥建築師事務所"
+      ],
       "category": "宗教紀念",
       "county": "新北市",
       "id": 144,
@@ -2831,6 +3311,10 @@
     {
       "address": "屏東縣車城鄉海口路1-12號（看海美術館／海口港沙灘）",
       "architect": "王識源＋盛郁庭",
+      "architects": [
+        "王識源",
+        "盛郁庭"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 佳作",
       "category": "文化展演",
       "county": "屏東縣",
@@ -2851,6 +3335,10 @@
     {
       "address": "苗栗縣苗栗市為公路1號",
       "architect": "九典聯合建築師事務所＋宋苾璇建築師事務所",
+      "architects": [
+        "九典聯合建築師事務所",
+        "宋苾璇建築師事務所"
+      ],
       "award": "2022建築園冶獎公共建築景觀類",
       "category": "交通地標",
       "county": "苗栗縣",
@@ -2871,6 +3359,9 @@
     {
       "address": "新竹市北區北大路（北大公園內）",
       "architect": "范承宗",
+      "architects": [
+        "范承宗"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 佳作",
       "category": "景觀休憩",
       "county": "新竹市",
@@ -2891,6 +3382,9 @@
     {
       "address": "高雄市鹽埕區真愛路1號",
       "architect": "Manuel Álvarez-Monteserín 團隊",
+      "architects": [
+        "Manuel Álvarez-Monteserín"
+      ],
       "category": "文化展演",
       "county": "高雄市",
       "id": 148,
@@ -2910,6 +3404,10 @@
     {
       "address": "高雄市大樹區（詳細地址待確認）",
       "architect": "張哲毓＋林天永",
+      "architects": [
+        "張哲毓",
+        "林天永"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 佳作",
       "category": "商業辦公",
       "county": "高雄市",
@@ -2930,6 +3428,9 @@
     {
       "address": "宜蘭縣宜蘭市黎明二路（振興段725地號，確切門牌待確認）",
       "architect": "楊宗維建築師事務所",
+      "architects": [
+        "楊宗維建築師事務所"
+      ],
       "award": "臺北設計獎",
       "award_result": "優選",
       "award_year": 2022,
@@ -2952,6 +3453,9 @@
     {
       "address": "宜蘭縣五結鄉中正路二段6-8號",
       "architect": "楊宗維建築師事務所",
+      "architects": [
+        "楊宗維建築師事務所"
+      ],
       "award": "金點設計獎",
       "award_result": "年度最佳設計獎",
       "award_year": 2021,
@@ -2974,6 +3478,9 @@
     {
       "address": "宜蘭縣壯圍鄉永美路三段106巷6-1號",
       "architect": "李兆峯建築師",
+      "architects": [
+        "李兆峯"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 152,
@@ -2993,6 +3500,9 @@
     {
       "address": "宜蘭縣員山鄉永和村27號（員山福園）",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "宗教紀念",
       "county": "宜蘭縣",
       "id": 153,
@@ -3012,6 +3522,9 @@
     {
       "address": "屏東市（4米巷弄內私人住宅，詳細地址未公開）",
       "architect": "林佩蓉（大林工作室）",
+      "architects": [
+        "大林工作室"
+      ],
       "award": "ADA新銳建築獎 2020 第五屆 首獎",
       "category": "住宅建築",
       "county": "屏東縣",
@@ -3032,6 +3545,9 @@
     {
       "address": "新北市三重區五華街369號",
       "architect": "築匠建築師事務所（姜智勻）",
+      "architects": [
+        "築匠建築師事務所"
+      ],
       "category": "公共設施",
       "county": "新北市",
       "id": 155,
@@ -3051,6 +3567,9 @@
     {
       "address": "桃園市中壢區中大路300號（國立中央大學正門）",
       "architect": "築匠建築師事務所（姜智勻）",
+      "architects": [
+        "築匠建築師事務所"
+      ],
       "category": "教育校園",
       "county": "桃園市",
       "id": 156,
@@ -3070,6 +3589,11 @@
     {
       "address": "台中市東區進德路",
       "architect": "Mecanoo＋上典景觀＋謝文泰建築師事務所",
+      "architects": [
+        "Mecanoo",
+        "上典景觀",
+        "謝文泰建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "台中市",
       "id": 157,
@@ -3089,6 +3613,9 @@
     {
       "address": "台北市南港區市民大道八段99號",
       "architect": "Reiser+Umemoto",
+      "architects": [
+        "Reiser+Umemoto"
+      ],
       "category": "文化展演",
       "county": "台北市",
       "id": 158,
@@ -3108,6 +3635,13 @@
     {
       "address": "彰化縣大村鄉學府路 77 號",
       "architect": "Álvaro Siza + Carlos Castanheira + 黃明威建築師事務所＋何侯設計＋廖嘉舜建築師事務所",
+      "architects": [
+        "Álvaro Siza",
+        "Carlos Castanheira",
+        "黃明威建築師事務所",
+        "何侯設計",
+        "廖嘉舜建築師事務所"
+      ],
       "award": "台灣建築獎 2021 第四十三屆 評審團獎",
       "category": "商業辦公",
       "county": "彰化縣",
@@ -3128,6 +3662,10 @@
     {
       "address": "嘉義市西區廣寧街101號",
       "architect": "王銘顯建築師事務所＋擊壤設計 黃明威建築師事務所",
+      "architects": [
+        "王銘顯建築師事務所",
+        "黃明威建築師事務所"
+      ],
       "category": "文化展演",
       "county": "嘉義市",
       "id": 160,
@@ -3147,6 +3685,11 @@
     {
       "address": "台北市大同區延平北路一段 2 號",
       "architect": "許伯元建築師事務所＋張義震建築師事務所＋十一事務所股份有限公司",
+      "architects": [
+        "許伯元建築師事務所",
+        "張義震建築師事務所",
+        "十一事務所股份有限公司"
+      ],
       "award": "台灣建築獎 2020 第四十二屆 入圍",
       "category": "文化展演",
       "county": "台北市",
@@ -3167,6 +3710,9 @@
     {
       "address": "高雄市鹽埕區大義街（駁二大義站旁）",
       "architect": "臺灣港務公司",
+      "architects": [
+        "臺灣港務公司"
+      ],
       "category": "交通地標",
       "county": "高雄市",
       "id": 162,
@@ -3186,6 +3732,9 @@
     {
       "address": "屏東縣屏東市大連路69號",
       "architect": "張瑪龍陳玉霖聯合建築師事務所（MAYU）",
+      "architects": [
+        "張瑪龍陳玉霖聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "屏東縣",
       "id": 163,
@@ -3205,6 +3754,9 @@
     {
       "address": "台北市士林區至誠路一段 305 巷 3 弄 10 號",
       "architect": "邱文傑建築師事務所",
+      "architects": [
+        "邱文傑建築師事務所"
+      ],
       "award": "台灣建築獎 2020 第四十二屆 佳作",
       "category": "住宅建築",
       "county": "台北市",
@@ -3225,6 +3777,9 @@
     {
       "address": "台中市烏日區大同九街73號",
       "architect": "待確認",
+      "architects": [
+        "待確認"
+      ],
       "category": "商業辦公",
       "county": "台中市",
       "id": 165,
@@ -3244,6 +3799,11 @@
     {
       "address": "台南市中西區中正路343-20號",
       "architect": "MVRDV＋都市里人規劃設計有限公司＋李麗如建築師事務所",
+      "architects": [
+        "MVRDV",
+        "都市里人規劃設計有限公司",
+        "李麗如建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "台南市",
       "id": 166,
@@ -3263,6 +3823,9 @@
     {
       "address": "台北市中正區中山南路 3 號",
       "architect": "張哲夫建築師事務所",
+      "architects": [
+        "張哲夫建築師事務所"
+      ],
       "award": "台灣建築獎 2021 第四十三屆 佳作",
       "category": "宗教紀念",
       "county": "台北市",
@@ -3283,6 +3846,9 @@
     {
       "address": "待確認（青年租屋空間，公開資料未載明地址）",
       "architect": "許峻韶",
+      "architects": [
+        "許峻韶"
+      ],
       "award": "ADA新銳建築獎 2020 第五屆 佳作",
       "category": "住宅建築",
       "county": "待確認",
@@ -3303,6 +3869,9 @@
     {
       "address": "台北市南港區東新街170之1號（南港公園內）",
       "architect": "蘇弘",
+      "architects": [
+        "蘇弘"
+      ],
       "award": "ADA新銳建築獎 2020 第五屆 佳作",
       "category": "景觀休憩",
       "county": "台北市",
@@ -3323,6 +3892,9 @@
     {
       "address": "雲林縣虎尾鎮立仁街40號",
       "architect": "吳承軒＋沈弘軒＋魏子鈞（究境建築）",
+      "architects": [
+        "究境建築"
+      ],
       "award": "ADA新銳建築獎 2020 第五屆 特別獎",
       "category": "教育校園",
       "county": "雲林縣",
@@ -3343,6 +3915,11 @@
     {
       "address": "台中市西屯區中科路2966號",
       "architect": "Catherine Mosbach＋Philippe Rahm Architects（劉培森建築師事務所監造）",
+      "architects": [
+        "Catherine Mosbach",
+        "Philippe Rahm Architects",
+        "劉培森建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "台中市",
       "id": 171,
@@ -3362,6 +3939,9 @@
     {
       "address": "台中市太平區育賢路 277 號",
       "architect": "竹間聯合建築師事務所",
+      "architects": [
+        "竹間聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2020 第四十二屆 佳作",
       "category": "住宅建築",
       "county": "台中市",
@@ -3382,6 +3962,10 @@
     {
       "address": "新北市林口區東湖路1號",
       "architect": "周榮敬（禾重建築設計＋侯銘賢建築師事務所）",
+      "architects": [
+        "禾重建築設計",
+        "侯銘賢建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2020 第五屆 佳作",
       "category": "教育校園",
       "county": "新北市",
@@ -3402,6 +3986,9 @@
     {
       "address": "屏東縣枋山鄉枋山路6號（加祿國小枋山分校）",
       "architect": "黃卓仁（丁尺建築師事務所）",
+      "architects": [
+        "丁尺建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2020 第五屆 佳作",
       "category": "教育校園",
       "county": "屏東縣",
@@ -3422,6 +4009,9 @@
     {
       "address": "宜蘭縣壯圍鄉大福路二段150巷17弄10-6號",
       "architect": "待確認",
+      "architects": [
+        "待確認"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 175,
@@ -3441,6 +4031,9 @@
     {
       "address": "花蓮縣光復鄉大農大富平地森林園區（台9線）",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "award": "109年度優良農業建設工程評選",
       "award_result": "優等工程",
       "award_year": 2020,
@@ -3463,6 +4056,9 @@
     {
       "address": "台南市安平區漁光島（近漁光里活動中心）",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "award": "倫敦設計獎 2020 建築設計住宅類金獎",
       "category": "住宅建築",
       "county": "台南市",
@@ -3483,6 +4079,9 @@
     {
       "address": "宜蘭縣五結鄉利工二路100號（利澤焚化廠內）",
       "architect": "劉黃謝堯（田中央聯合建築師事務所）",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2022 第六屆 佳作",
       "category": "公共設施",
       "county": "宜蘭縣",
@@ -3503,6 +4102,10 @@
     {
       "address": "台南市中西區忠義路二段1號",
       "architect": "坂茂＋石昭永建築師事務所",
+      "architects": [
+        "坂茂建築設計",
+        "石昭永建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 179,
@@ -3522,6 +4125,9 @@
     {
       "address": "台南市安南區安吉路一段207號",
       "architect": "葉世宗建築師事務所（S.T. YEH Architects）",
+      "architects": [
+        "葉世宗建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 180,
@@ -3541,6 +4147,9 @@
     {
       "address": "宜蘭縣礁溪鄉礁溪路四段 122 號",
       "architect": "立建築師事務所（廖偉立）",
+      "architects": [
+        "立建築師事務所"
+      ],
       "award": "台灣建築獎 2020 第四十二屆 入圍",
       "category": "宗教紀念",
       "county": "宜蘭縣",
@@ -3561,6 +4170,10 @@
     {
       "address": "台南市山上區山上里山上16號",
       "architect": "原設計：W. K. Burton＋濱野彌四郎（1912–1922），2019年修復開館",
+      "architects": [
+        "W. K. Burton",
+        "濱野彌四郎"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 182,
@@ -3580,6 +4193,9 @@
     {
       "address": "台南市左鎮區榮和里61-1號",
       "architect": "廖偉立建築師事務所",
+      "architects": [
+        "立建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 183,
@@ -3599,6 +4215,9 @@
     {
       "address": "台中市西屯區東大路一段 999 號",
       "architect": "潘冀聯合建築師事務所",
+      "architects": [
+        "潘冀聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2022 第四十四屆 佳作",
       "category": "商業辦公",
       "county": "台中市",
@@ -3619,6 +4238,9 @@
     {
       "address": "台北市中正區忠孝東路一段 162 號",
       "architect": "李文勝建築師事務所",
+      "architects": [
+        "李文勝建築師事務所"
+      ],
       "award": "台灣建築獎 2022 第四十四屆 入圍",
       "category": "住宅建築",
       "county": "台北市",
@@ -3639,6 +4261,9 @@
     {
       "address": "新竹市東區金城一路69號",
       "architect": "曾泊銘",
+      "architects": [
+        "曾泊銘建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2020 第五屆 佳作",
       "category": "文化展演",
       "county": "新竹市",
@@ -3659,6 +4284,9 @@
     {
       "address": "新竹市東區食品路66號",
       "architect": "邱文傑建築師事務所",
+      "architects": [
+        "邱文傑建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "新竹市",
       "id": 187,
@@ -3678,6 +4306,9 @@
     {
       "address": "南投縣埔里鎮桃米里桃米巷 52-12 號",
       "architect": "大藏聯合建築師事務所",
+      "architects": [
+        "大藏聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2022 第四十四屆 入圍",
       "category": "景觀休憩",
       "county": "南投縣",
@@ -3698,6 +4329,9 @@
     {
       "address": "台中市北屯區近山路 99 之 7 號",
       "architect": "江文淵建築師事務所",
+      "architects": [
+        "江文淵建築師事務所"
+      ],
       "award": "台灣建築獎 2021 第四十三屆 佳作",
       "category": "住宅建築",
       "county": "台中市",
@@ -3718,6 +4352,9 @@
     {
       "address": "台中市東區振興路375巷42號",
       "architect": "劉承鑫",
+      "architects": [
+        "劉承鑫"
+      ],
       "award": "ADA新銳建築獎 2020 第五屆 佳作",
       "category": "住宅建築",
       "county": "台中市",
@@ -3738,6 +4375,9 @@
     {
       "address": "台南市南區興中街118號",
       "architect": "太研設計（吳書原）景觀設計；原水交社宿舍群修復",
+      "architects": [
+        "太研設計"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 191,
@@ -3757,6 +4397,9 @@
     {
       "address": "新北市淡水區中正路一段2號",
       "architect": "九典聯合建築師事務所（郭英釗）",
+      "architects": [
+        "九典聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "新北市",
       "id": 192,
@@ -3776,6 +4419,9 @@
     {
       "address": "新竹市東區慈濟路 2 號",
       "architect": "田中央聯合建築師事務所",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2020 第四十二屆 首獎",
       "category": "教育校園",
       "county": "新竹市",
@@ -3796,6 +4442,10 @@
     {
       "address": "宜蘭縣宜蘭市凱旋路500號",
       "architect": "向登群建築師事務所、合契建築師事務所",
+      "architects": [
+        "向登群建築師事務所",
+        "合契建築師事務所"
+      ],
       "award": "2021全球卓越建設獎 中層住宅類 銀獎；2020國家卓越建設獎 最佳施工品質類 卓越獎；2016國家卓越建設獎 最佳規劃設計類 金質獎",
       "award_result": "銀獎",
       "award_year": 2021,
@@ -3818,6 +4468,9 @@
     {
       "address": "台北市中山區中山北路三段181號（臺北市立美術館戶外廣場）",
       "architect": "林佩蓉（大林工作室）",
+      "architects": [
+        "大林工作室"
+      ],
       "award": "ADA新銳建築獎 2018 第四屆 佳作",
       "category": "文化展演",
       "county": "台北市",
@@ -3838,6 +4491,9 @@
     {
       "address": "台中市后里區寺山路 41 號",
       "architect": "張瑪龍陳玉霖聯合建築師事務所",
+      "architects": [
+        "張瑪龍陳玉霖聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2018 第四十屆 入圍",
       "category": "文化展演",
       "county": "台中市",
@@ -3858,6 +4514,9 @@
     {
       "address": "台中市東勢區第五橫街12號",
       "architect": "待確認",
+      "architects": [
+        "待確認"
+      ],
       "category": "文化展演",
       "county": "台中市",
       "id": 197,
@@ -3877,6 +4536,9 @@
     {
       "address": "台中市西屯區環中路二段1155號",
       "architect": "張景堯建築師事務所",
+      "architects": [
+        "張景堯建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "台中市",
       "id": 198,
@@ -3896,6 +4558,10 @@
     {
       "address": "台北市信義區松仁路100號",
       "architect": "三菱地所設計（須部恭浩）＋瀚亞國際設計（Archasia）",
+      "architects": [
+        "三菱地所設計",
+        "瀚亞建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "台北市",
       "id": 199,
@@ -3915,6 +4581,10 @@
     {
       "address": "台南市中西區南門路37號",
       "architect": "坂茂建築設計＋石昭永建築師事務所",
+      "architects": [
+        "坂茂建築設計",
+        "石昭永建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 200,
@@ -3934,6 +4604,9 @@
     {
       "address": "嘉義市東區彌陀路327巷15號",
       "architect": "許育嘉建築師事務所",
+      "architects": [
+        "許育嘉建築師事務所"
+      ],
       "category": "公共設施",
       "county": "嘉義市",
       "id": 201,
@@ -3953,6 +4626,10 @@
     {
       "address": "基隆市仁愛區仁二路 236 號",
       "architect": "禾磊建築／吳明杰建築師事務所",
+      "architects": [
+        "禾磊建築",
+        "吳明杰建築師事務所"
+      ],
       "award": "台灣建築獎 2019 第四十一屆 首獎",
       "category": "商業辦公",
       "county": "基隆市",
@@ -3973,6 +4650,9 @@
     {
       "address": "宜蘭縣壯圍鄉壯濱路二段196巷18號",
       "architect": "黃聲遠（田中央工作群）",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "宜蘭縣",
       "id": 203,
@@ -3992,6 +4672,9 @@
     {
       "address": "台北市大安區四維路 76 巷 12 號",
       "architect": "盧俊廷建築師事務所",
+      "architects": [
+        "盧俊廷建築師事務所"
+      ],
       "award": "台灣建築獎 2019 第四十一屆 入圍",
       "category": "公共設施",
       "county": "台北市",
@@ -4012,6 +4695,9 @@
     {
       "address": "新竹市香山區育德街 188 號",
       "architect": "戴嘉惠建築師事務所",
+      "architects": [
+        "戴嘉惠建築師事務所"
+      ],
       "award": "台灣建築獎 2018 第四十屆 入圍",
       "category": "公共設施",
       "county": "新竹市",
@@ -4032,6 +4718,9 @@
     {
       "address": "新竹縣新埔鎮照門里9鄰照鏡20-20號",
       "architect": "築匠建築師事務所（姜智勻）",
+      "architects": [
+        "築匠建築師事務所"
+      ],
       "category": "公共設施",
       "county": "新竹縣",
       "id": 206,
@@ -4051,6 +4740,9 @@
     {
       "address": "桃園市龍潭區中興路680號",
       "architect": "十方聯合建築師事務所（TAO Architects & Planners）",
+      "architects": [
+        "十方聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "桃園市",
       "id": 207,
@@ -4070,6 +4762,9 @@
     {
       "address": "苗栗縣造橋鄉豐湖村乳姑山15-3號（香格里拉樂園／勤美學好夢里）",
       "architect": "蕭有志（大合整體設計）",
+      "architects": [
+        "大合整體設計"
+      ],
       "award": "ADA新銳建築獎 2018 第四屆 佳作",
       "category": "景觀休憩",
       "county": "苗栗縣",
@@ -4090,6 +4785,9 @@
     {
       "address": "台中市石岡區石城街 27 號",
       "architect": "黃明威建築師事務所",
+      "architects": [
+        "黃明威建築師事務所"
+      ],
       "award": "台灣建築獎 2021 第四十三屆 入圍",
       "category": "文化展演",
       "county": "台中市",
@@ -4110,6 +4808,9 @@
     {
       "address": "台北市中正區徐州路 2 號",
       "architect": "王銘顯建築師事務所",
+      "architects": [
+        "王銘顯建築師事務所"
+      ],
       "award": "台灣建築獎 2018 第四十屆 入圍",
       "category": "文化展演",
       "county": "台北市",
@@ -4130,6 +4831,9 @@
     {
       "address": "澎湖縣湖西鄉隘門村45之3號",
       "architect": "陳冠帆、辻真悟（原型結構工程顧問）",
+      "architects": [
+        "原型結構工程顧問"
+      ],
       "award": "ADA新銳建築獎 2018 第四屆 首獎",
       "category": "商業辦公",
       "county": "澎湖縣",
@@ -4150,6 +4854,10 @@
     {
       "address": "台中市后里區花博森林園區",
       "architect": "林柏陽．境衍設計＋潘天壹建築師事務所",
+      "architects": [
+        "境衍設計事務所",
+        "潘天壹建築師事務所"
+      ],
       "award": "台灣建築獎 2019 第四十一屆 入圍",
       "category": "景觀休憩",
       "county": "台中市",
@@ -4170,6 +4878,9 @@
     {
       "address": "台北市文山區木柵路一段 311 巷 1 號",
       "architect": "戴嘉惠建築師事務所",
+      "architects": [
+        "戴嘉惠建築師事務所"
+      ],
       "award": "台灣建築獎 2019 第四十一屆 入圍",
       "category": "教育校園",
       "county": "台北市",
@@ -4190,6 +4901,9 @@
     {
       "address": "台北市大安區羅斯福路四段 1 號",
       "architect": "姚仁喜｜大元建築工場",
+      "architects": [
+        "大元建築工場"
+      ],
       "award": "台灣建築獎 2019 第四十一屆 佳作",
       "category": "文化展演",
       "county": "台北市",
@@ -4210,6 +4924,10 @@
     {
       "address": "台東縣台東市鐵花路369號",
       "architect": "Plan b＋津和堂（場域活化）",
+      "architects": [
+        "Plan b",
+        "津和堂"
+      ],
       "category": "文化展演",
       "county": "台東縣",
       "id": 215,
@@ -4229,6 +4947,9 @@
     {
       "address": "高雄市鳳山區三多一路1號",
       "architect": "Mecanoo",
+      "architects": [
+        "Mecanoo"
+      ],
       "category": "文化展演",
       "county": "高雄市",
       "id": 216,
@@ -4248,6 +4969,9 @@
     {
       "address": "台南市北區公園北路3號",
       "architect": "蔡宜璋建築師事務所",
+      "architects": [
+        "蔡宜璋建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 217,
@@ -4267,6 +4991,9 @@
     {
       "address": "台北市信義區松高路68號",
       "architect": "Vincent Callebaut",
+      "architects": [
+        "Vincent Callebaut"
+      ],
       "category": "住宅建築",
       "county": "台北市",
       "id": 218,
@@ -4286,6 +5013,9 @@
     {
       "address": "台中市清水區美堤街8號",
       "architect": "陳聖中建築師事務所",
+      "architects": [
+        "陳聖中建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "台中市",
       "id": 219,
@@ -4305,6 +5035,9 @@
     {
       "address": "高雄市三民區建國二路318號",
       "architect": "Mecanoo",
+      "architects": [
+        "Mecanoo"
+      ],
       "category": "交通地標",
       "county": "高雄市",
       "id": 220,
@@ -4324,6 +5057,9 @@
     {
       "address": "桃園市新屋區東興路二段888號（2018桃園農業博覽會場址）",
       "architect": "陳漢儒、劉真蓉（衍序規劃設計）",
+      "architects": [
+        "衍序規劃設計"
+      ],
       "award": "ADA新銳建築獎 2018 第四屆 佳作",
       "category": "文化展演",
       "county": "桃園市",
@@ -4344,6 +5080,9 @@
     {
       "address": "宜蘭縣冬山鄉冬山路98號",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "教育校園",
       "county": "宜蘭縣",
       "id": 222,
@@ -4363,6 +5102,10 @@
     {
       "address": "新北市三峽區學成路 396 號",
       "architect": "盧俊廷建築師事務所＋陳以凡建築師事務所",
+      "architects": [
+        "盧俊廷建築師事務所",
+        "陳以凡建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 入圍",
       "category": "公共設施",
       "county": "新北市",
@@ -4383,6 +5126,9 @@
     {
       "address": "宜蘭縣三星鄉集義路 168 號",
       "architect": "寬和建築師事務所",
+      "architects": [
+        "寬和建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 佳作",
       "category": "公共設施",
       "county": "宜蘭縣",
@@ -4403,6 +5149,9 @@
     {
       "address": "宜蘭縣宜蘭市崇聖街 4 號",
       "architect": "田中央聯合建築師事務所",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 佳作",
       "category": "公共設施",
       "county": "宜蘭縣",
@@ -4423,6 +5172,9 @@
     {
       "address": "花蓮縣秀林鄉中橫公路九曲洞（台 8 線 173.7K）",
       "architect": "寬和建築師事務所",
+      "architects": [
+        "寬和建築師事務所"
+      ],
       "award": "台灣建築獎 2018 第四十屆 入圍",
       "category": "景觀休憩",
       "county": "花蓮縣",
@@ -4443,6 +5195,9 @@
     {
       "address": "桃園市中壢區樹籽路 8 號",
       "architect": "竹間聯合建築師事務所",
+      "architects": [
+        "竹間聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 入圍",
       "category": "商業辦公",
       "county": "桃園市",
@@ -4463,6 +5218,9 @@
     {
       "address": "嘉義市西區中山路 528 號",
       "architect": "沈庭增建築師事務所",
+      "architects": [
+        "沈庭增建築師事務所"
+      ],
       "award": "台灣建築獎 2018 第四十屆 佳作",
       "category": "交通地標",
       "county": "嘉義市",
@@ -4483,6 +5241,9 @@
     {
       "address": "台南市新市區南科三路 10 號",
       "architect": "姚仁喜｜大元建築工場",
+      "architects": [
+        "大元建築工場"
+      ],
       "award": "台灣建築獎 2020 第四十二屆 入圍",
       "category": "文化展演",
       "county": "台南市",
@@ -4503,6 +5264,9 @@
     {
       "address": "嘉義縣梅山鄉太平村下坑仔5號",
       "architect": "翁仲毅建築師事務所",
+      "architects": [
+        "翁仲毅建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "嘉義縣",
       "id": 230,
@@ -4522,6 +5286,10 @@
     {
       "address": "台北市中山區中山北路二段27巷5號",
       "architect": "平田晃久＋昌瑜建築師事務所",
+      "architects": [
+        "平田晃久",
+        "昌瑜建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "台北市",
       "id": 231,
@@ -4541,6 +5309,10 @@
     {
       "address": "台南市永康區東橋七路 388 號",
       "architect": "張景堯聯合建築師事務所＋大埕設計股份有限公司",
+      "architects": [
+        "張景堯建築師事務所",
+        "大埕設計股份有限公司"
+      ],
       "award": "台灣建築獎 2019 第四十一屆 入圍",
       "category": "住宅建築",
       "county": "台南市",
@@ -4561,6 +5333,9 @@
     {
       "address": "台東縣池上鄉中西三路6號",
       "architect": "陳冠華（元智大學藝術與設計學系＋大直設計）",
+      "architects": [
+        "陳冠華"
+      ],
       "category": "文化展演",
       "county": "台東縣",
       "id": 233,
@@ -4580,6 +5355,9 @@
     {
       "address": "高雄市鼓山區鼓山輪渡站旁內溝仔籃球場",
       "architect": "辜達齊、陳佑中（一起設計）",
+      "architects": [
+        "一起設計"
+      ],
       "award": "ADA新銳建築獎 2018 第四屆 佳作",
       "category": "景觀休憩",
       "county": "高雄市",
@@ -4600,6 +5378,9 @@
     {
       "address": "台北市內湖區民權東路六段 208 號",
       "architect": "竹間聯合建築師事務所（簡學義）",
+      "architects": [
+        "竹間聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 首獎",
       "category": "公共設施",
       "county": "台北市",
@@ -4620,6 +5401,9 @@
     {
       "address": "苗栗縣頭份市（私人住宅，確切地址未公開）",
       "architect": "築匠建築師事務所（姜智勻）",
+      "architects": [
+        "築匠建築師事務所"
+      ],
       "award": "台灣空間美學新秀設計師大賽 2017-2018 入圍（居住空間）",
       "category": "住宅建築",
       "county": "苗栗縣",
@@ -4640,6 +5424,9 @@
     {
       "address": "台北市士林區天母東路8號",
       "architect": "WOHA",
+      "architects": [
+        "WOHA"
+      ],
       "category": "住宅建築",
       "county": "台北市",
       "id": 237,
@@ -4659,6 +5446,9 @@
     {
       "address": "台中市烏日區公園路 36 號",
       "architect": "大藏聯合建築師事務所",
+      "architects": [
+        "大藏聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2018 第四十屆 入圍",
       "category": "教育校園",
       "county": "台中市",
@@ -4679,6 +5469,9 @@
     {
       "address": "台南市白河區河東里糞箕湖36之20號",
       "architect": "林柏陽（境衍設計）",
+      "architects": [
+        "境衍設計事務所"
+      ],
       "award": "ADA新銳建築獎 2018 第四屆 佳作",
       "category": "住宅建築",
       "county": "台南市",
@@ -4699,6 +5492,9 @@
     {
       "address": "台東縣鹿野鄉瑞源村瑞景路一段336巷8-1號",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "award": "香港建築師學會兩岸四地建築設計大獎",
       "award_result": "運輸及基礎建設項目卓越獎",
       "award_year": 2019,
@@ -4721,6 +5517,9 @@
     {
       "address": "花蓮縣富里鄉和平街56號",
       "architect": "常式建築師事務所（OASIStudio），主持人張匡逸（與張正瑜）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "award": "2017年香港建築師學會兩岸四地建築設計大獎運輸及基礎建設項目銀獎",
       "award_year": 2017,
       "category": "交通地標",
@@ -4742,6 +5541,9 @@
     {
       "address": "宜蘭縣冬山鄉中正路 1 號",
       "architect": "寬和建築師事務所",
+      "architects": [
+        "寬和建築師事務所"
+      ],
       "award": "台灣建築獎 2019 第四十一屆 入圍",
       "category": "交通地標",
       "county": "宜蘭縣",
@@ -4762,6 +5564,9 @@
     {
       "address": "雲林縣北港鎮公園路66號",
       "architect": "張瑪龍＋陳玉霖聯合建築師事務所（MAYU architects+）",
+      "architects": [
+        "張瑪龍陳玉霖聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "雲林縣",
       "id": 243,
@@ -4781,6 +5586,9 @@
     {
       "address": "台中市西屯區惠來路二段101號",
       "architect": "伊東豊雄",
+      "architects": [
+        "伊東豊雄"
+      ],
       "category": "文化展演",
       "county": "台中市",
       "id": 244,
@@ -4800,6 +5608,9 @@
     {
       "address": "台中市西區樂群街38號",
       "architect": "謝文泰建築師事務所",
+      "architects": [
+        "謝文泰建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台中市",
       "id": 245,
@@ -4819,6 +5630,11 @@
     {
       "address": "台中市中區台灣大道一段1號",
       "architect": "張樞建築師事務所＋台灣世曦＋中興工程",
+      "architects": [
+        "張樞建築師事務所",
+        "台灣世曦",
+        "中興工程"
+      ],
       "category": "交通地標",
       "county": "台中市",
       "id": 246,
@@ -4838,6 +5654,9 @@
     {
       "address": "台東縣台東市鐵花路 82 號",
       "architect": "九典聯合建築師事務所",
+      "architects": [
+        "九典聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 入圍",
       "category": "文化展演",
       "county": "台東縣",
@@ -4858,6 +5677,9 @@
     {
       "address": "台南市安南區四草大道 118 號",
       "architect": "九典聯合建築師事務所",
+      "architects": [
+        "九典聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2016 第三十八屆 入圍",
       "category": "景觀休憩",
       "county": "台南市",
@@ -4878,6 +5700,9 @@
     {
       "address": "台中市大肚山（私人住宅，無公開門牌；座標為大肚山一帶，僅供區域參考）",
       "architect": "羅曜辰（哈塔阿沃建築設計）",
+      "architects": [
+        "哈塔阿沃建築設計"
+      ],
       "award": "ADA新銳建築獎 2016 第三屆 獲獎作品",
       "category": "住宅建築",
       "county": "台中市",
@@ -4898,6 +5723,11 @@
     {
       "address": "台北市大安區信義路四段 30 巷 23 號",
       "architect": "郭旭原建築師事務所＋大尺建築＋大矩聯合建築師事務所",
+      "architects": [
+        "郭旭原建築師事務所",
+        "大尺建築",
+        "大矩聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2019 第四十一屆 首獎",
       "category": "商業辦公",
       "county": "台北市",
@@ -4918,6 +5748,10 @@
     {
       "address": "台北市中山區大直街 70 號",
       "architect": "蘇富源建築師事務所＋嶼山工房",
+      "architects": [
+        "蘇富源建築師事務所",
+        "嶼山工房"
+      ],
       "award": "台灣建築獎 2018 第四十屆 佳作",
       "category": "教育校園",
       "county": "台北市",
@@ -4938,6 +5772,9 @@
     {
       "address": "彰化縣社頭鄉（社頭織襪工廠上方增建住宅，無公開門牌；座標為社頭鄉中心，僅供區域參考）",
       "architect": "魏子鈞",
+      "architects": [
+        "魏子鈞"
+      ],
       "award": "ADA新銳建築獎 2016 第三屆 獲獎作品",
       "category": "住宅建築",
       "county": "彰化縣",
@@ -4958,6 +5795,9 @@
     {
       "address": "台中市西屯區朝貴路199號",
       "architect": "陳聖中建築師事務所",
+      "architects": [
+        "陳聖中建築師事務所"
+      ],
       "category": "公共設施",
       "county": "台中市",
       "id": 253,
@@ -4977,6 +5817,9 @@
     {
       "address": "台中市西屯區台灣大道四段 1727 號",
       "architect": "台灣餘弦建築師事務所",
+      "architects": [
+        "台灣餘弦建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 入圍",
       "category": "教育校園",
       "county": "台中市",
@@ -4997,6 +5840,9 @@
     {
       "address": "新北市林口區文化三路一段356號",
       "architect": "三大聯合建築師事務所",
+      "architects": [
+        "三大聯合建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "新北市",
       "id": 255,
@@ -5016,6 +5862,9 @@
     {
       "address": "桃園市新屋區（私人住宅，確切地址未公開）",
       "architect": "築匠建築師事務所（姜智勻）",
+      "architects": [
+        "築匠建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "桃園市",
       "id": 256,
@@ -5035,6 +5884,9 @@
     {
       "address": "高雄市路竹區環球路 452 號",
       "architect": "張瑪龍陳玉霖聯合建築師事務所",
+      "architects": [
+        "張瑪龍陳玉霖聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2019 第四十一屆 入圍",
       "category": "教育校園",
       "county": "高雄市",
@@ -5055,6 +5907,9 @@
     {
       "address": "南投縣草屯鎮平林里健行路150巷26號",
       "architect": "廖偉立｜立聯合建築師事務所",
+      "architects": [
+        "立建築師事務所"
+      ],
       "category": "文化展演",
       "county": "南投縣",
       "id": 258,
@@ -5074,6 +5929,9 @@
     {
       "address": "台北市中山區中山北路三段181號（臺北市立美術館戶外廣場）",
       "architect": "沈庭增（沈庭增建築製作）",
+      "architects": [
+        "沈庭增建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2016 第三屆 獲獎作品",
       "category": "文化展演",
       "county": "台北市",
@@ -5094,6 +5952,10 @@
     {
       "address": "屏東市",
       "architect": "慧宇建築師事務所＋林友寒（Behet Bondzio Lin）",
+      "architects": [
+        "慧宇建築師事務所",
+        "Behet Bondzio Lin Architekten"
+      ],
       "award": "台灣建築獎 2018 第四十屆 入圍",
       "category": "住宅建築",
       "county": "屏東縣",
@@ -5114,6 +5976,9 @@
     {
       "address": "台中市中區繼光街55-1號",
       "architect": "賴人碩（賴人碩建築師事務所）",
+      "architects": [
+        "賴人碩建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2018 第四屆 特別獎",
       "category": "商業辦公",
       "county": "台中市",
@@ -5134,6 +5999,9 @@
     {
       "address": "台北市士林區凱旋路 49 號",
       "architect": "戴小芹建築師事務所",
+      "architects": [
+        "戴小芹建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 入圍",
       "category": "商業辦公",
       "county": "台北市",
@@ -5154,6 +6022,9 @@
     {
       "address": "新北市新店區（小溪谷旁集合住宅，無公開門牌；座標為新店區中心，僅供區域參考）",
       "architect": "平原英樹",
+      "architects": [
+        "平原英樹"
+      ],
       "award": "ADA新銳建築獎 2016 第三屆 獲獎作品",
       "category": "住宅建築",
       "county": "新北市",
@@ -5174,6 +6045,9 @@
     {
       "address": "高雄市左營區翠華路 889 號",
       "architect": "張瑪龍陳玉霖聯合建築師事務所",
+      "architects": [
+        "張瑪龍陳玉霖聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2018 第四十屆 首獎",
       "category": "教育校園",
       "county": "高雄市",
@@ -5194,6 +6068,9 @@
     {
       "address": "台中市東區忠孝路 288 號",
       "architect": "立建築師事務所（廖偉立）",
+      "architects": [
+        "立建築師事務所"
+      ],
       "award": "台灣建築獎 2016 第三十八屆 入圍",
       "category": "宗教紀念",
       "county": "台中市",
@@ -5214,6 +6091,9 @@
     {
       "address": "台南市仁德區文華路二段66號",
       "architect": "蔡宜璋",
+      "architects": [
+        "蔡宜璋建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台南市",
       "id": 266,
@@ -5233,6 +6113,10 @@
     {
       "address": "宜蘭縣宜蘭市中山路三段1號",
       "architect": "田中央聯合建築師事務所＋田中央工作群＋嶼山工房（黃聲遠）",
+      "architects": [
+        "田中央聯合建築師事務所",
+        "嶼山工房"
+      ],
       "category": "文化展演",
       "county": "宜蘭縣",
       "id": 267,
@@ -5252,6 +6136,9 @@
     {
       "address": "屏東縣屏東市民生路4-17號",
       "architect": "姚仁喜｜大元建築工場",
+      "architects": [
+        "大元建築工場"
+      ],
       "category": "文化展演",
       "county": "屏東縣",
       "id": 268,
@@ -5271,6 +6158,9 @@
     {
       "address": "台中市新社區（新社山上、大甲溪支流旁鐵皮老屋改建，無公開門牌；座標為新社區中心，僅供區域參考）",
       "architect": "廖炯昇、楊子賢（廖炯昇空間設計工坊）",
+      "architects": [
+        "廖炯昇空間設計工坊"
+      ],
       "award": "ADA新銳建築獎 2016 第三屆 獲獎作品",
       "category": "住宅建築",
       "county": "台中市",
@@ -5291,6 +6181,9 @@
     {
       "address": "嘉義縣太保市故宮大道888號",
       "architect": "姚仁喜｜大元建築工場",
+      "architects": [
+        "大元建築工場"
+      ],
       "category": "文化展演",
       "county": "嘉義縣",
       "id": 270,
@@ -5310,6 +6203,9 @@
     {
       "address": "新北市板橋區貴興路139號",
       "architect": "楊瑞禎聯合建築師事務所",
+      "architects": [
+        "楊瑞禎聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "新北市",
       "id": 271,
@@ -5329,6 +6225,9 @@
     {
       "address": "台中市西屯區市政路 37 號",
       "architect": "黃明威建築師事務所＋擊壤設計",
+      "architects": [
+        "黃明威建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 入圍",
       "category": "宗教紀念",
       "county": "台中市",
@@ -5349,6 +6248,9 @@
     {
       "address": "新北市金山區法鼓路700號",
       "architect": "姚仁喜｜大元建築工場",
+      "architects": [
+        "大元建築工場"
+      ],
       "category": "教育校園",
       "county": "新北市",
       "id": 273,
@@ -5368,6 +6270,9 @@
     {
       "address": "宜蘭縣礁溪鄉匏杓崙路 139-1 號",
       "architect": "田中央聯合建築師事務所（黃聲遠）",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2018 第四十屆 首獎",
       "category": "宗教紀念",
       "county": "宜蘭縣",
@@ -5388,6 +6293,9 @@
     {
       "address": "台北市中正區牯嶺街5號（牯嶺街小劇場旁，2015城南藝事代表地點）",
       "architect": "陳宣誠、王士豪、劉佳豪（共感地景創作）",
+      "architects": [
+        "共感地景創作"
+      ],
       "award": "ADA新銳建築獎 2016 第三屆 特別獎",
       "category": "文化展演",
       "county": "台北市",
@@ -5408,6 +6316,10 @@
     {
       "address": "桃園市中壢區春德路189號",
       "architect": "潘冀聯合建築師事務所＋Architects Orange（AO）",
+      "architects": [
+        "潘冀聯合建築師事務所",
+        "Architects Orange"
+      ],
       "category": "商業辦公",
       "county": "桃園市",
       "id": 276,
@@ -5427,6 +6339,9 @@
     {
       "address": "新北市淡水區中正路一段 6 巷 36 號",
       "architect": "田中央聯合建築師事務所（黃聲遠）",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2016 第三十八屆 佳作",
       "category": "文化展演",
       "county": "新北市",
@@ -5447,6 +6362,11 @@
     {
       "address": "台東縣台東市建和里大順路103號",
       "architect": "簡志穎、楊紹凱、李仲仁",
+      "architects": [
+        "簡志穎",
+        "楊紹凱",
+        "李仲仁"
+      ],
       "award": "ADA新銳建築獎 2016 第三屆 首獎",
       "category": "住宅建築",
       "county": "台東縣",
@@ -5467,6 +6387,10 @@
     {
       "address": "苗栗縣後龍鎮高鐵三路268號",
       "architect": "薛昭信建築師事務所＋華業工程顧問",
+      "architects": [
+        "薛昭信建築師事務所",
+        "華業工程顧問"
+      ],
       "category": "交通地標",
       "county": "苗栗縣",
       "id": 279,
@@ -5486,6 +6410,9 @@
     {
       "address": "雲林縣虎尾鎮站前東路301號",
       "architect": "姚仁喜｜大元建築工場",
+      "architects": [
+        "大元建築工場"
+      ],
       "category": "交通地標",
       "county": "雲林縣",
       "id": 280,
@@ -5505,6 +6432,9 @@
     {
       "address": "宜蘭縣冬山鄉南興村冬山路98-1號",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "文化展演",
       "county": "宜蘭縣",
       "id": 281,
@@ -5524,6 +6454,9 @@
     {
       "address": "宜蘭縣蘇澳鎮永樂路1號",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "教育校園",
       "county": "宜蘭縣",
       "id": 282,
@@ -5543,6 +6476,9 @@
     {
       "address": "台南市南區三官路（私人住宅，未公開門牌；座標為三官路中段，僅供區域參考）",
       "architect": "董育綸（董育綸建築師事務所）",
+      "architects": [
+        "董育綸建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2016 第三屆 獲獎作品",
       "category": "住宅建築",
       "county": "台南市",
@@ -5563,6 +6499,9 @@
     {
       "address": "新北市中和區錦和路350之2號",
       "architect": "曾柏庭（Q-LAB）",
+      "architects": [
+        "Q-LAB"
+      ],
       "award": "ADA新銳建築獎 2016 第三屆 獲獎作品",
       "category": "公共設施",
       "county": "新北市",
@@ -5583,6 +6522,9 @@
     {
       "address": "苗栗縣苗栗市為公路1-1號",
       "architect": "九典聯合建築師事務所",
+      "architects": [
+        "九典聯合建築師事務所"
+      ],
       "category": "交通地標",
       "county": "苗栗縣",
       "id": 285,
@@ -5602,6 +6544,9 @@
     {
       "address": "台東縣台東市大學路二段369號",
       "architect": "陳良全（境向聯合建築師事務所）",
+      "architects": [
+        "境向聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台東縣",
       "id": 286,
@@ -5621,6 +6566,9 @@
     {
       "address": "台東縣台東市大學路二段 369 號",
       "architect": "境向聯合建築師事務所（陳良全）",
+      "architects": [
+        "境向聯合建築師事務所"
+      ],
       "award": "台灣建築獎 2017 第三十九屆 入圍",
       "category": "教育校園",
       "county": "台東縣",
@@ -5641,6 +6589,9 @@
     {
       "address": "台北市士林區至善路三段152號",
       "architect": "曾志偉（自然洋行建築設計團隊）",
+      "architects": [
+        "自然洋行"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆特別獎",
       "category": "文化展演",
       "county": "台北市",
@@ -5661,6 +6612,9 @@
     {
       "address": "台南市",
       "architect": "方瑋、李昀蓁、翁若婷（都市山葵）",
+      "architects": [
+        "都市山葵"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆入圍",
       "category": "住宅建築",
       "county": "台南市",
@@ -5681,6 +6635,9 @@
     {
       "address": "屏東縣琉球鄉中正路79號",
       "architect": "林柏陽、黃聖軒、何岳璟（境衍設計事務所）",
+      "architects": [
+        "境衍設計事務所"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆入圍",
       "category": "住宅建築",
       "county": "屏東縣",
@@ -5701,6 +6658,10 @@
     {
       "address": "彰化縣彰化市卦山路3號",
       "architect": "黃明威建築師事務所＋喻台生建築師事務所",
+      "architects": [
+        "黃明威建築師事務所",
+        "喻台生建築師事務所"
+      ],
       "category": "文化展演",
       "county": "彰化縣",
       "id": 291,
@@ -5720,6 +6681,12 @@
     {
       "address": "台北市中山區中山北路三段181號",
       "architect": "王喆、陳柏安、呂思蓉、陳宣名",
+      "architects": [
+        "王喆",
+        "陳柏安",
+        "呂思蓉",
+        "陳宣名"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆入圍",
       "category": "文化展演",
       "county": "台北市",
@@ -5740,6 +6707,10 @@
     {
       "address": "南投縣南投市中興新村中科路 6 號",
       "architect": "九典聯合建築師事務所＋Noiz Architects",
+      "architects": [
+        "九典聯合建築師事務所",
+        "Noiz Architects"
+      ],
       "award": "台灣建築獎 2016 第三十八屆 入圍",
       "category": "商業辦公",
       "county": "南投縣",
@@ -5760,6 +6731,9 @@
     {
       "address": "新竹縣寶山鄉",
       "architect": "王柏仁（柏林聯合建築師事務所）",
+      "architects": [
+        "柏林聯合建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆入圍",
       "category": "住宅建築",
       "county": "新竹縣",
@@ -5780,6 +6754,9 @@
     {
       "address": "澎湖縣湖西鄉隘門村126號",
       "architect": "林祺錦（林祺錦建築師事務所）",
+      "architects": [
+        "林祺錦建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆入圍",
       "category": "交通地標",
       "county": "澎湖縣",
@@ -5800,6 +6777,10 @@
     {
       "address": "高雄市前鎮區成功二路39號",
       "architect": "COX建築師事務所＋劉培森建築師事務所",
+      "architects": [
+        "COX建築師事務所",
+        "劉培森建築師事務所"
+      ],
       "category": "文化展演",
       "county": "高雄市",
       "id": 296,
@@ -5819,6 +6800,9 @@
     {
       "address": "高雄市前鎮區新光路61號",
       "architect": "劉培森建築師事務所",
+      "architects": [
+        "劉培森建築師事務所"
+      ],
       "category": "文化展演",
       "county": "高雄市",
       "id": 297,
@@ -5838,6 +6822,9 @@
     {
       "address": "宜蘭縣三星鄉萬富村健富路一段309號",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "教育校園",
       "county": "宜蘭縣",
       "id": 298,
@@ -5857,6 +6844,9 @@
     {
       "address": "宜蘭縣壯圍鄉紅葉路69號",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "教育校園",
       "county": "宜蘭縣",
       "id": 299,
@@ -5876,6 +6866,9 @@
     {
       "address": "宜蘭縣員山鄉浮洲路30號",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "教育校園",
       "county": "宜蘭縣",
       "id": 300,
@@ -5895,6 +6888,9 @@
     {
       "address": "桃園市八德區重慶街53巷2號",
       "architect": "何黛雯、林雅萍（一元聯合創研）",
+      "architects": [
+        "一元聯合創研"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆入圍",
       "category": "文化展演",
       "county": "桃園市",
@@ -5915,6 +6911,9 @@
     {
       "address": "台南市仁德區文華路二段 326 號",
       "architect": "葉世宗建築師事務所",
+      "architects": [
+        "葉世宗建築師事務所"
+      ],
       "award": "台灣建築獎 2016 第三十八屆 入圍",
       "category": "文化展演",
       "county": "台南市",
@@ -5935,6 +6934,10 @@
     {
       "address": "台北市信義區菸廠路88號",
       "architect": "伊東豊雄建築事務所＋大矩聯合建築師事務所",
+      "architects": [
+        "伊東豊雄建築事務所",
+        "大矩聯合建築師事務所"
+      ],
       "category": "商業辦公",
       "county": "台北市",
       "id": 303,
@@ -5954,6 +6957,9 @@
     {
       "address": "台南市東區民族路一段1號",
       "architect": "曾柏庭（Q-LAB）",
+      "architects": [
+        "Q-LAB"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆入圍",
       "category": "公共設施",
       "county": "台南市",
@@ -5974,6 +6980,9 @@
     {
       "address": "台北市中正區南昌路一段1號",
       "architect": "臺灣總督府專賣局臺北南門工場（1899年建，原建築）；修復再利用，無單一當代設計建築師可查",
+      "architects": [
+        "待確認"
+      ],
       "category": "文化展演",
       "county": "台北市",
       "id": 305,
@@ -5993,6 +7002,9 @@
     {
       "address": "桃園市大溪區復興路二段732巷80號",
       "architect": "曾志偉（自然洋行建築設計團隊）",
+      "architects": [
+        "自然洋行"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆入圍",
       "category": "文化展演",
       "county": "桃園市",
@@ -6013,6 +7025,9 @@
     {
       "address": "高雄市鹽埕區五福四路",
       "architect": "劉崇聖、吳龍傑、辜達齊（寬和建築師事務所）",
+      "architects": [
+        "寬和建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆首獎",
       "category": "商業辦公",
       "county": "高雄市",
@@ -6033,6 +7048,9 @@
     {
       "address": "宜蘭縣礁溪鄉匏崙村環湖路1號（龍潭湖風景區）",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "宜蘭縣",
       "id": 308,
@@ -6052,6 +7070,9 @@
     {
       "address": "台東縣成功鎮",
       "architect": "王柏仁（柏林聯合建築師事務所）",
+      "architects": [
+        "柏林聯合建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆入圍",
       "category": "住宅建築",
       "county": "台東縣",
@@ -6072,6 +7093,9 @@
     {
       "address": "宜蘭縣三星鄉大義路",
       "architect": "賴人碩、吳建志、黃頌文（賴人碩建築師事務所）",
+      "architects": [
+        "賴人碩建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆入圍",
       "category": "住宅建築",
       "county": "宜蘭縣",
@@ -6092,6 +7116,10 @@
     {
       "address": "台中市西屯區市政北一路56號",
       "architect": "Weber+Hofer（韋伯＋侯佛）＋劉培森建築師事務所",
+      "architects": [
+        "Weber+Hofer",
+        "劉培森建築師事務所"
+      ],
       "category": "公共設施",
       "county": "台中市",
       "id": 311,
@@ -6111,6 +7139,9 @@
     {
       "address": "台中市南區五權南路100號",
       "architect": "潘冀聯合建築師事務所",
+      "architects": [
+        "潘冀聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "台中市",
       "id": 312,
@@ -6130,6 +7161,10 @@
     {
       "address": "高雄市鳳山區光遠路161號",
       "architect": "MAYU architects（張瑪龍陳玉霖）＋de Architekten Cie",
+      "architects": [
+        "張瑪龍陳玉霖聯合建築師事務所",
+        "de Architekten Cie"
+      ],
       "category": "文化展演",
       "county": "高雄市",
       "id": 313,
@@ -6149,6 +7184,9 @@
     {
       "address": "宜蘭縣羅東鎮純精路一段96號",
       "architect": "黃聲遠（田中央聯合建築師事務所）",
+      "architects": [
+        "田中央聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "宜蘭縣",
       "id": 314,
@@ -6168,6 +7206,10 @@
     {
       "address": "苗栗縣銅鑼鄉銅科南路6號",
       "architect": "劉培森建築師事務所＋日本竹中工務店",
+      "architects": [
+        "劉培森建築師事務所",
+        "日本竹中工務店"
+      ],
       "category": "文化展演",
       "county": "苗栗縣",
       "id": 315,
@@ -6187,6 +7229,10 @@
     {
       "address": "新北市板橋區新站路28號",
       "architect": "黑川紀章建築都市設計事務所＋姚仁喜｜大元建築工場",
+      "architects": [
+        "黑川紀章建築都市設計事務所",
+        "大元建築工場"
+      ],
       "category": "商業辦公",
       "county": "新北市",
       "id": 316,
@@ -6206,6 +7252,9 @@
     {
       "address": "金門縣金城鎮珠山村",
       "architect": "陳書毅、李秀秀（里埕設計工坊）",
+      "architects": [
+        "里埕設計工坊"
+      ],
       "award": "ADA新銳建築獎 2014 第二屆入圍",
       "category": "住宅建築",
       "county": "金門縣",
@@ -6226,6 +7275,9 @@
     {
       "address": "台南市中西區民族路三段151巷1-1號",
       "architect": "趙元鴻（大山空間設計）",
+      "architects": [
+        "大山空間設計"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆特別獎",
       "category": "商業辦公",
       "county": "台南市",
@@ -6246,6 +7298,9 @@
     {
       "address": "南投縣魚池鄉中山路599號",
       "architect": "團紀彥",
+      "architects": [
+        "團紀彥"
+      ],
       "category": "景觀休憩",
       "county": "南投縣",
       "id": 319,
@@ -6265,6 +7320,9 @@
     {
       "address": "台北市中山區吉林路",
       "architect": "吳聲明（十禾設計）",
+      "architects": [
+        "十禾設計"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆入圍",
       "category": "住宅建築",
       "county": "台北市",
@@ -6285,6 +7343,9 @@
     {
       "address": "台北市中正區忠孝東路二段126號",
       "architect": "李文勝（李文勝建築師事務所）",
+      "architects": [
+        "李文勝建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆入圍",
       "category": "住宅建築",
       "county": "台北市",
@@ -6305,6 +7366,9 @@
     {
       "address": "台北市",
       "architect": "Dwayne Oyler、吳嘉華（Oyler Wu Collaborative）",
+      "architects": [
+        "Oyler Wu Collaborative"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆入圍",
       "category": "文化展演",
       "county": "台北市",
@@ -6325,6 +7389,9 @@
     {
       "address": "台南市永康區復國一路",
       "architect": "楊秀川（楓川秀雅建築室內研究室）",
+      "architects": [
+        "楓川秀雅建築室內研究室"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆首獎",
       "category": "住宅建築",
       "county": "台南市",
@@ -6345,6 +7412,9 @@
     {
       "address": "苗栗縣竹南鎮公園路206號",
       "architect": "聯成聯合建築師事務所",
+      "architects": [
+        "聯成聯合建築師事務所"
+      ],
       "category": "文化展演",
       "county": "苗栗縣",
       "id": 324,
@@ -6364,6 +7434,9 @@
     {
       "address": "宜蘭縣冬山鄉清溝村光明路51號",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "公共設施",
       "county": "宜蘭縣",
       "id": 325,
@@ -6383,6 +7456,9 @@
     {
       "address": "台南市安平區漁光路113號",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "category": "商業辦公",
       "county": "台南市",
       "id": 326,
@@ -6402,6 +7478,9 @@
     {
       "address": "待確認（2012實構築展出的實驗性庇護所）",
       "architect": "陳志昇（陳志昇工作室）",
+      "architects": [
+        "陳志昇工作室"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆入圍",
       "category": "文化展演",
       "county": "待確認",
@@ -6422,6 +7501,9 @@
     {
       "address": "高雄市苓雅區民權一路63號",
       "architect": "梁豫漳、蔡大仁、吳明杰（禾磊建築）",
+      "architects": [
+        "禾磊建築"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆入圍",
       "category": "公共設施",
       "county": "高雄市",
@@ -6442,6 +7524,9 @@
     {
       "address": "澎湖縣馬公市新生路327號",
       "architect": "林獻瑞建築師事務所",
+      "architects": [
+        "林獻瑞建築師事務所"
+      ],
       "category": "文化展演",
       "county": "澎湖縣",
       "id": 329,
@@ -6461,6 +7546,10 @@
     {
       "address": "台中市西屯區臺灣大道三段99號",
       "architect": "Weber+Hofer（韋伯＋侯佛）＋劉培森建築師事務所",
+      "architects": [
+        "Weber+Hofer",
+        "劉培森建築師事務所"
+      ],
       "category": "公共設施",
       "county": "台中市",
       "id": 330,
@@ -6480,6 +7569,10 @@
     {
       "address": "宜蘭縣頭城鎮青雲路三段750號",
       "architect": "姚仁喜｜大元聯合建築師事務所（概念由孫德鴻＋姚仁喜共同提出）",
+      "architects": [
+        "大元建築工場",
+        "孫德鴻"
+      ],
       "category": "文化展演",
       "county": "宜蘭縣",
       "id": 331,
@@ -6499,6 +7592,9 @@
     {
       "address": "宜蘭市縣政中心附近（確切門牌待確認）",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "住宅建築",
       "county": "宜蘭縣",
       "id": 332,
@@ -6518,6 +7614,9 @@
     {
       "address": "台北市文山區政大三街109號",
       "architect": "朱弘楠（金以容建築師事務所）",
+      "architects": [
+        "金以容建築師事務所"
+      ],
       "award": "ADA新銳建築獎 2012 第一屆入圍",
       "category": "住宅建築",
       "county": "台北市",
@@ -6538,6 +7637,9 @@
     {
       "address": "宜蘭縣礁溪鄉五峰旗風景區（五峰路，遊客中心停車場旁）",
       "architect": "常式建築師事務所（張匡逸）",
+      "architects": [
+        "常式建築師事務所"
+      ],
       "category": "景觀休憩",
       "county": "宜蘭縣",
       "id": 334,
@@ -6557,6 +7659,9 @@
     {
       "address": "台中市南屯區公益路二段25號",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "award": "臺中市都市空間設計獎 2012「生活臺中」獲獎",
       "category": "商業辦公",
       "county": "台中市",
@@ -6577,6 +7682,9 @@
     {
       "address": "台南市東區東榮街77號",
       "architect": "毛森江建築工作室",
+      "architects": [
+        "毛森江建築工作室"
+      ],
       "category": "商業辦公",
       "county": "台南市",
       "id": 336,
