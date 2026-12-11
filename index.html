@@ -127,7 +127,7 @@ function init(){
  const counties=[...new Set(DATA.map(d=>d.county))];
  const c=document.getElementById('county'); counties.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;c.appendChild(o);});
  c.addEventListener('change',function(){ setCounty(c.value); });
- const archs=[...new Set(DATA.map(d=>d.architect))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
+ const archs=[...new Set(DATA.flatMap(d=>d.architects||[d.architect]))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
  const a=document.getElementById('architect'); archs.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;a.appendChild(o);});
  a.addEventListener('change',function(){ render(); });
  const cats=["文化展演","交通地標","教育校園","住宅建築","商業辦公","公共設施","宗教紀念","景觀休憩"];
@@ -147,11 +147,11 @@ function init(){
  document.getElementById('q').addEventListener('keydown',function(e){
   const box=document.getElementById('suggest');
   if(e.key==='Escape'){ box.classList.remove('open'); return; }
-  if((e.key==='ArrowDown'||e.key==='ArrowUp')&&sgList.length){
+  if((e.key==='ArrowDown'||e.key==='ArrowUp')&&sgItems.length){
    e.preventDefault();
-   sgIdx=e.key==='ArrowDown'?(sgIdx+1)%sgList.length:(sgIdx-1+sgList.length)%sgList.length;
+   sgIdx=e.key==='ArrowDown'?(sgIdx+1)%sgItems.length:(sgIdx-1+sgItems.length)%sgItems.length;
    box.querySelectorAll('.sg').forEach((el,i)=>el.classList.toggle('active',i===sgIdx));
-  } else if(e.key==='Enter'&&sgIdx>=0&&sgList[sgIdx]){ e.preventDefault(); pickSuggest(sgList[sgIdx]); }
+  } else if(e.key==='Enter'&&sgIdx>=0&&sgItems[sgIdx]){ e.preventDefault(); pickSg(sgItems[sgIdx]); }
  });
  document.addEventListener('click',function(e){ if(!e.target.closest('.searchbox')) document.getElementById('suggest').classList.remove('open'); });
  render();
@@ -169,7 +169,7 @@ function filtered(){
  const c=document.getElementById('county').value, q=document.getElementById('q').value.trim(), a=document.getElementById('architect').value, cat=document.getElementById('category').value;
  if(c) list=list.filter(d=>d.county===c);
  if(cat) list=list.filter(d=>d.category===cat);
- if(a) list=list.filter(d=>d.architect===a);
+ if(a) list=list.filter(d=>(d.architects||[d.architect]).includes(a));
  if(q) list=list.filter(d=>(d.name+d.architect+d.address+d.county).includes(q));
  return list;
 }
@@ -180,7 +180,9 @@ function render(){
  markers.forEach(m=>map.removeLayer(m)); markers=[];
  const box=document.getElementById('list'); box.innerHTML='';
  if(!list.length){
-   box.innerHTML='<div style="padding:16px;color:#666">這個縣市目前還沒有收錄建築，點縣市旁的「✕」看全部。</div>';
+   const q0=document.getElementById('q').value.trim();
+   const msg=q0?('找不到符合「'+esc(q0)+'」的建築，試著換個關鍵字，或把上方的縣市／建築師／分類篩選清掉再找。'):(selectedCounty?'這個縣市目前還沒有收錄建築，點縣市旁的「✕」看全部。':'目前的篩選條件下沒有建築，請清除篩選再找。');
+   box.innerHTML='<div style="padding:16px;color:#666">'+msg+'</div>';
  }
  list.forEach((d,i)=>{
   const idx=DATA.indexOf(d)+1;
@@ -196,28 +198,50 @@ function render(){
  });
  if(!fitted&&markers.length){const g=L.featureGroup(markers); map.fitBounds(g.getBounds().pad(0.15)); setTimeout(function(){map.invalidateSize();},100); fitted=true;}
 }
-let sgList=[], sgIdx=-1;
+let sgItems=[], sgIdx=-1;
 function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function clearFilters(){
+ setCounty('');
+ document.getElementById('architect').value='';
+ document.getElementById('category').value='';
+}
 function showSuggest(){
  const box=document.getElementById('suggest');
  const q=document.getElementById('q').value.trim();
- if(!q){ box.classList.remove('open'); box.innerHTML=''; sgList=[]; sgIdx=-1; return; }
+ if(!q){ box.classList.remove('open'); box.innerHTML=''; sgItems=[]; sgIdx=-1; return; }
+ const firms=[...new Set(DATA.flatMap(d=>d.architects||[d.architect]))].filter(f=>f&&f.includes(q));
+ const archItems=firms.slice(0,2).map(f=>({kind:'a',name:f,count:DATA.filter(d=>(d.architects||[d.architect]).includes(f)).length}));
  const nameHit=[], otherHit=[];
  DATA.forEach(d=>{ if(!(d.name+d.architect+d.address+d.county).includes(q)) return; (d.name.includes(q)?nameHit:otherHit).push(d); });
- sgList=nameHit.concat(otherHit).slice(0,8); sgIdx=-1;
- if(!sgList.length){ box.classList.remove('open'); box.innerHTML=''; return; }
+ const bItems=nameHit.concat(otherHit).slice(0,8-archItems.length).map(d=>({kind:'b',d:d}));
+ sgItems=archItems.concat(bItems); sgIdx=-1;
+ if(!sgItems.length){ box.classList.remove('open'); box.innerHTML=''; return; }
  box.innerHTML='';
- sgList.forEach(d=>{
+ sgItems.forEach(it=>{
   const div=document.createElement('div'); div.className='sg';
-  div.innerHTML='<b>'+esc(d.name)+'</b><span>'+d.county+'・'+(d.category||'其他')+'・'+(d.type||'')+'｜'+d.year+' 年</span>';
-  div.addEventListener('pointerdown',function(e){ e.preventDefault(); pickSuggest(d); });
+  if(it.kind==='a'){
+   div.innerHTML='<b>建築師：'+esc(it.name)+'</b><span>'+it.count+' 座作品・點一下看這間事務所的全部作品</span>';
+  } else {
+   const d=it.d;
+   div.innerHTML='<b>'+esc(d.name)+'</b><span>'+d.county+'・'+esc(d.architect)+'・'+(d.category||'其他')+'｜'+d.year+' 年</span>';
+  }
+  div.addEventListener('pointerdown',function(e){ e.preventDefault(); pickSg(it); });
   box.appendChild(div);
  });
  box.classList.add('open');
 }
-function pickSuggest(d){
+function pickSg(it){
+ document.getElementById('suggest').classList.remove('open'); sgItems=[]; sgIdx=-1;
+ if(it.kind==='a'){
+  clearFilters();
+  document.getElementById('architect').value=it.name;
+  render();
+  document.getElementById('panel').classList.add('open');
+  return;
+ }
+ const d=it.d;
+ clearFilters();
  document.getElementById('q').value=d.name;
- document.getElementById('suggest').classList.remove('open'); sgList=[]; sgIdx=-1;
  render();
  const first=document.querySelector('#list .item');
  if(first) first.click();
