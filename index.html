@@ -166,7 +166,7 @@ function render(){
   const icon=L.divIcon({className:'',html:'<div class="numIcon" style="background:'+(colors[d.type]||'#1f3a2d')+'">'+idx+'</div>',iconSize:[28,28],iconAnchor:[14,14]});
   const m=L.marker([d.lat,d.lng],{icon}).addTo(map);
   const photo=d.photo_url?'<img src="'+d.photo_url+'" alt="'+d.name+'">':'';
-  m.bindPopup('<h3>'+d.year+'年｜'+d.name+'</h3>'+photo+'<p>'+d.architect+'</p><p>'+d.address+'</p><p>'+[d.county,(d.category||'其他'),d.type].filter(Boolean).join('・')+'｜'+(d.year_note||'')+'</p>'+(d.award?'<p style="color:#b45309;font-weight:700">'+d.award+'</p>':'')+'<div class="btns"><a href="'+d.maps_url+'" target="_blank" rel="noopener">Google Maps 開啟</a><a class="alt" href="'+d.source_url+'" target="_blank" rel="noopener">來源文章</a></div>');
+  m.bindPopup('<h3>'+d.year+'年｜'+d.name+'</h3>'+photo+'<p>'+d.architect+'</p><p>'+d.address+'</p><p>'+[d.county,(d.category||'其他'),d.type].filter(Boolean).join('・')+((d.year_note)?'｜'+d.year_note:'')+'</p>'+(d.award?'<p style="color:#b45309;font-weight:700">'+d.award+'</p>':'')+'<div class="btns"><a href="'+d.maps_url+'" target="_blank" rel="noopener">Google Maps 開啟</a><a class="alt" href="'+d.source_url+'" target="_blank" rel="noopener">來源文章</a></div>');
   markers.push(m);
   const div=document.createElement('div'); div.className='item';
   div.innerHTML=(d.photo_url?'<img src="'+d.photo_url+'" alt="'+d.name+'">':'')+'<span class="y">'+d.year+' 年</span> <span style="color:#888">'+[d.county,(d.category||'其他'),d.type].filter(Boolean).join('・')+'</span><h3>'+idx+'. '+d.name+'</h3><p>'+d.architect+'</p><p>'+d.address+'</p>';
