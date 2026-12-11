@@ -133,6 +133,8 @@ function filtered(){
 }
 function render(){
  const list=filtered();
+ document.querySelector('#panel h2').textContent=list.length+' 座・年份由新到舊';
+ document.getElementById('listBtn').textContent=selectedCounty?('清單・'+selectedCounty):('清單 '+list.length);
  markers.forEach(m=>map.removeLayer(m)); markers=[];
  const box=document.getElementById('list'); box.innerHTML='';
  if(!list.length){
