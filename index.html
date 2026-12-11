@@ -19,6 +19,8 @@
 .searchbox{position:relative;pointer-events:auto;background:#fff;border-radius:24px;box-shadow:0 2px 8px rgba(0,0,0,.25);display:flex;align-items:center;padding:6px 8px 6px 16px;gap:8px}
 #suggest{position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.3);z-index:2000;max-height:560px;overflow:auto;display:none}
 #suggest.open{display:block}
+#clearQ{flex:0 0 auto;width:30px;height:30px;border:0;border-radius:50%;background:#f1f1f1;color:#333;font-size:15px;line-height:1;cursor:pointer}
+#clearQ:hover{background:#e2e2e2}
 .sg{padding:10px 14px;cursor:pointer;border-top:1px solid #eee}
 .sg:first-child{border-top:0}
 .sg:hover,.sg.active{background:#fff7e0}
@@ -62,7 +64,7 @@
 <div id="app">
 <div id="map"></div>
 <div class="topbar">
-<div class="searchbox"><b>CTA-台灣建築地圖</b><input id="q" placeholder="搜尋建築、建築師、地址…" autocomplete="off"><div id="suggest"></div></div>
+<div class="searchbox"><b>CTA-台灣建築地圖</b><input id="q" placeholder="搜尋建築、建築師、地址…" autocomplete="off"><button id="clearQ" onclick="clearSearch()" aria-label="清除搜尋" style="display:none">✕</button><div id="suggest"></div></div>
 <div class="topbtns"><select id="county"><option value="">全部縣市</option></select>
 <select id="architect"><option value="">全部建築師</option></select>
 <select id="category"><option value="">全部分類</option></select>
@@ -143,7 +145,7 @@ function init(){
    map.on('zoomend',updateCountyLabels);
    updateCountyLabels();
  }).catch(function(){});
- ['q'].forEach(id=>document.getElementById(id).addEventListener('input',function(){render();showSuggest();}));
+ ['q'].forEach(id=>document.getElementById(id).addEventListener('input',function(){render();showSuggest();toggleClearQ();}));
  document.getElementById('q').addEventListener('keydown',function(e){
   const box=document.getElementById('suggest');
   if(e.key==='Escape'){ box.classList.remove('open'); return; }
@@ -230,12 +232,15 @@ function showSuggest(){
  });
  box.classList.add('open');
 }
+function toggleClearQ(){ document.getElementById('clearQ').style.display=document.getElementById('q').value?'block':'none'; }
+function clearSearch(){ const q=document.getElementById('q'); q.value=''; document.getElementById('suggest').classList.remove('open'); sgItems=[]; sgIdx=-1; toggleClearQ(); render(); q.focus(); }
 function pickSg(it){
  document.getElementById('suggest').classList.remove('open'); sgItems=[]; sgIdx=-1;
  if(it.kind==='a'){
   clearFilters();
   document.getElementById('architect').value=it.name;
   render();
+  toggleClearQ();
   document.getElementById('panel').classList.add('open');
   return;
  }
@@ -245,6 +250,7 @@ function pickSg(it){
  render();
  const first=document.querySelector('#list .item');
  if(first) first.click();
+ toggleClearQ();
  document.getElementById('panel').classList.add('open');
 }
 </script>
