@@ -93,7 +93,7 @@
         "林秀芬建築師事務所"
       ],
       "category": "商業辦公",
-      "county": "臺北市",
+      "county": "台北市",
       "id": 5,
       "lat": 25.0608,
       "lng": 121.5522,
@@ -138,7 +138,7 @@
         "柏成設計有限公司"
       ],
       "category": "文化展演",
-      "county": "臺東縣",
+      "county": "台東縣",
       "id": 7,
       "lat": 22.75437,
       "lng": 121.14593,
@@ -314,7 +314,7 @@
         "余曉嵐建築師事務所"
       ],
       "category": "交通地標",
-      "county": "臺中市",
+      "county": "台中市",
       "id": 15,
       "lat": 24.19769,
       "lng": 120.65416,
@@ -693,7 +693,7 @@
         "蘇懋彬建築師事務所"
       ],
       "category": "公共設施",
-      "county": "臺中市",
+      "county": "台中市",
       "id": 32,
       "lat": 24.182865,
       "lng": 120.685517,
@@ -715,7 +715,7 @@
         "余曉嵐建築師事務所"
       ],
       "category": "文化展演",
-      "county": "臺中市",
+      "county": "台中市",
       "id": 33,
       "lat": 24.29675,
       "lng": 120.51964,
@@ -1145,7 +1145,7 @@
         "吳嘉栩建築師事務所"
       ],
       "category": "公共設施",
-      "county": "臺中市",
+      "county": "台中市",
       "id": 52,
       "lat": 24.271506,
       "lng": 120.549829,
@@ -2699,8 +2699,8 @@
       "note": "地上4層鋼構，木褐色烤漆金屬擴張網重譯客家竹編意象；事務所官網作「鄒永亷」，台灣建築雜誌作「鄒永廉」。準建來源為論壇彙整串，資料另經台灣建築雜誌查證。座標為約略值。",
       "photo_url": "images/hakka-expo-world-pavilion.jpg",
       "source_confidence": "medium",
-      "source_name": "準建築人手札",
-      "source_url": "https://forgemind.net/phpbb/viewtopic.php?f=8&t=50413&start=375&view=print",
+      "source_name": "桃園市政府新建工程處",
+      "source_url": "https://pwb.tycg.gov.tw/News_Content.aspx?n=5035&s=897928",
       "type": "展覽館（後續亞洲．矽谷物聯網展廳）",
       "year": 2023,
       "year_note": "2023年4月竣工，2023年6月8日取得使用執照"
@@ -3394,8 +3394,8 @@
       "note": "阿美族正九邊形傘狀鋼棚聚會所，2024建築園冶獎、2026國際建築獎。準建來源為論壇彙整串，設計者另經事務所官網查證；確切門牌未查得，地址與座標為約略位置。",
       "photo_url": "images/madang-gathering.jpg",
       "source_confidence": "medium",
-      "source_name": "準建築人手札",
-      "source_url": "https://forgemind.net/phpbb/viewtopic.php?f=8&t=50413&start=375&view=print",
+      "source_name": "The Chicago Athenaeum",
+      "source_url": "https://www.chi-athenaeum.org/international-architecture-award-winners-2026/2026/07/31/matang-indigenous-tribal-gathering-place-taitung-city-taiwan-2024/",
       "type": "原住民族部落聚會所",
       "year": 2023,
       "year_note": "2023年6月20日完工啟用"
@@ -4193,7 +4193,7 @@
         "郭旭原聯合建築師事務所"
       ],
       "category": "商業辦公",
-      "county": "臺北市",
+      "county": "台北市",
       "id": 185,
       "lat": 25.063749,
       "lng": 121.58389,
@@ -4658,7 +4658,7 @@
         "大秝設計"
       ],
       "category": "文化展演",
-      "county": "臺中市",
+      "county": "台中市",
       "id": 205,
       "lat": 24.33307,
       "lng": 120.6523,
