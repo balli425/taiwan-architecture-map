@@ -156,12 +156,22 @@ function init(){
  co.addEventListener('change',function(){
    setCounty('');
    rebuildCounties();
+   if(window.rebuildArchitects) rebuildArchitects();
    if(co.value==='韓國') map.setView([37.55,126.98],11); if(co.value==='澳洲') map.setView([-37.81,144.97],11); if(co.value==='泰國') map.setView([13.75,100.52],12); if(co.value==='日本') map.setView([35.68,139.76],11);
    else if(co.value==='台灣') map.setView([23.7,121.0],7);
    render();
  });
- const archs=[...new Set(DATA.flatMap(d=>d.architects||[d.architect]))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
- const a=document.getElementById('architect'); archs.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;a.appendChild(o);});
+ const a=document.getElementById('architect');
+ window.rebuildArchitects=function(){
+   const co=document.getElementById('country').value;
+   const pool=co?DATA.filter(d=>countryOf(d)===co):DATA;
+   const archs=[...new Set(pool.flatMap(d=>d.architects||[d.architect]))].sort((x,y)=>x.localeCompare(y,'zh-Hant'));
+   const cur=a.value;
+   a.innerHTML='<option value="">全部建築師</option>';
+   archs.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;a.appendChild(o);});
+   a.value=archs.includes(cur)?cur:'';
+ };
+ rebuildArchitects();
  a.addEventListener('change',function(){ render(); });
  const cats=["文化展演","交通地標","教育校園","住宅建築","商業辦公","公共設施","宗教紀念","景觀休憩"];
  if(DATA.some(d=>d.category==="其他")) cats.push("其他");
