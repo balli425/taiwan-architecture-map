@@ -325,7 +325,7 @@ function pickSg(it){
  var vals={};
  Object.keys(keys).forEach(function(id){
    var action=counted?'get':'hit';
-   fetch('https://abacus.jasoncameron.dev/'+action+'/cta-arch-map/'+keys[id]).then(function(r){return r.json();}).then(function(j){
+   fetch('https://abacus.jasoncameron.dev/'+action+'/cta-arch-map-v2/'+keys[id]).then(function(r){return r.json();}).then(function(j){
      vals[id]=j.value;
      if(id==='c-year'&&y===2026&&vals['c-total']!=null) vals[id]=Math.max(j.value,vals['c-total']);
      if(id==='c-total'&&y===2026&&vals['c-year']!=null) vals['c-year']=Math.max(vals['c-year'],j.value);
