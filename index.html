@@ -65,7 +65,8 @@
 <div id="map"></div>
 <div class="topbar">
 <div class="searchbox"><b>築匠建築地圖</b><input id="q" placeholder="搜尋建築、建築師、地址…" autocomplete="off"><button id="clearQ" onclick="clearSearch()" aria-label="清除搜尋" style="display:none">✕</button><div id="suggest"></div></div>
-<div class="topbtns"><select id="county"><option value="">全部縣市</option></select>
+<div class="topbtns"><select id="country"><option value="">全部國家</option><option value="台灣">台灣</option><option value="韓國">韓國</option></select>
+<select id="county"><option value="">全部縣市</option></select>
 <select id="architect"><option value="">全部建築師</option></select>
 <select id="category"><option value="">全部分類</option></select>
 <button class="btn" id="locateBtn" onclick="locateMe()" title="回到我的位置">◎ 定位</button>
@@ -146,9 +147,17 @@ function init(){
  setTimeout(function(){map.invalidateSize();},1200);
  window.addEventListener('resize',function(){map.invalidateSize();});
  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
- const counties=[...new Set(DATA.map(d=>d.county))];
- const c=document.getElementById('county'); counties.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;c.appendChild(o);});
+ const c=document.getElementById('county');
+ rebuildCounties();
  c.addEventListener('change',function(){ setCounty(c.value); });
+ const co=document.getElementById('country');
+ co.addEventListener('change',function(){
+   setCounty('');
+   rebuildCounties();
+   if(co.value==='韓國') map.setView([37.55,126.98],11);
+   else if(co.value==='台灣') map.setView([23.7,121.0],7);
+   render();
+ });
  const archs=[...new Set(DATA.flatMap(d=>d.architects||[d.architect]))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
  const a=document.getElementById('architect'); archs.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;a.appendChild(o);});
  a.addEventListener('change',function(){ render(); });
@@ -186,9 +195,21 @@ function init(){
    }
  },3000);
 }
+
+function countryOf(d){ return d.county==='首爾'?'韓國':'台灣'; }
+function rebuildCounties(){
+ const co=document.getElementById('country').value;
+ const c=document.getElementById('county');
+ const cur=c.value;
+ c.innerHTML='<option value="">全部縣市</option>';
+ const counties=[...new Set(DATA.filter(d=>!co||countryOf(d)===co).map(d=>d.county))];
+ counties.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;c.appendChild(o);});
+ c.value=counties.includes(cur)?cur:'';
+}
 function filtered(){
  let list=[...DATA];
- const c=document.getElementById('county').value, q=document.getElementById('q').value.trim(), a=document.getElementById('architect').value, cat=document.getElementById('category').value;
+ const co=document.getElementById('country').value, c=document.getElementById('county').value, q=document.getElementById('q').value.trim(), a=document.getElementById('architect').value, cat=document.getElementById('category').value;
+ if(co) list=list.filter(d=>countryOf(d)===co);
  if(c) list=list.filter(d=>d.county===c);
  if(cat) list=list.filter(d=>d.category===cat);
  if(a) list=list.filter(d=>(d.architects||[d.architect]).includes(a));
@@ -223,6 +244,8 @@ function render(){
 let sgItems=[], sgIdx=-1;
 function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function clearFilters(){
+ document.getElementById('country').value='';
+ rebuildCounties();
  setCounty('');
  document.getElementById('architect').value='';
  document.getElementById('category').value='';
