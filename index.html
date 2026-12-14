@@ -66,7 +66,7 @@
 </style>
 </head>
 <body>
-<div id="gate"><div class="box"><h1>築匠建築地圖</h1><p>請輸入入口密碼</p><input id="pw" type="password" placeholder="入口密碼" autocomplete="off"><div class="err" id="err"></div><button onclick="unlock()">進入地圖</button></div><div id="counter">訪客計次　今日 <b id="c-day">–</b>｜本週 <b id="c-week">–</b>｜本月 <b id="c-month">–</b>｜本年 <b id="c-year">–</b>｜總計 <b id="c-total">–</b></div></div>
+<div id="gate"><div class="box"><h1>築匠建築地圖</h1><p>請輸入入口密碼</p><input id="pw" type="password" placeholder="入口密碼" autocomplete="off"><div class="err" id="err"></div><button onclick="unlock()">進入地圖</button></div><div id="counter">訪客計次　今日 <b id="c-day">–</b>｜本月 <b id="c-month">–</b>｜本年 <b id="c-year">–</b>｜總計 <b id="c-total">–</b></div></div>
 <div id="app">
 <div id="map"></div>
 <div class="topbar">
@@ -318,16 +318,21 @@ function pickSg(it){
 (function(){
  var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Taipei'}));
  function p(n){return String(n).padStart(2,'0');}
- var y=now.getFullYear(),m=p(now.getMonth()+1),d=p(now.getDate());
- var t=new Date(Date.UTC(y,now.getMonth(),now.getDate()));var day=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-day+3);
- var first=new Date(Date.UTC(t.getUTCFullYear(),0,4));var wk=1+Math.round(((t-first)/86400000-3+((first.getUTCDay()+6)%7))/7);
- var keys={'c-day':'d-'+y+m+d,'c-week':'w-'+t.getUTCFullYear()+'-'+p(wk),'c-month':'m-'+y+m,'c-year':'y-'+y,'c-total':'total'};
- var counted=sessionStorage.getItem('cta-counted');
+ var y=now.getFullYear(),m=p(now.getMonth()+1),d=p(now.getDate()),today=''+y+m+d;
+ var keys={'c-day':'d-'+today,'c-month':'m-'+y+m,'c-year':'y-'+y,'c-total':'total'};
+ var counted=false;
+ try{ counted=localStorage.getItem('cta-counted-date')===today; }catch(e){}
+ var vals={};
  Object.keys(keys).forEach(function(id){
    var action=counted?'get':'hit';
-   fetch('https://abacus.jasoncameron.dev/'+action+'/cta-arch-map/'+keys[id]).then(function(r){return r.json();}).then(function(j){document.getElementById(id).textContent=j.value;}).catch(function(){});
+   fetch('https://abacus.jasoncameron.dev/'+action+'/cta-arch-map/'+keys[id]).then(function(r){return r.json();}).then(function(j){
+     vals[id]=j.value;
+     if(id==='c-year'&&y===2026&&vals['c-total']!=null) vals[id]=Math.max(j.value,vals['c-total']);
+     if(id==='c-total'&&y===2026&&vals['c-year']!=null) vals['c-year']=Math.max(vals['c-year'],j.value);
+     Object.keys(vals).forEach(function(k){document.getElementById(k).textContent=vals[k];});
+   }).catch(function(){});
  });
- sessionStorage.setItem('cta-counted','1');
+ try{ localStorage.setItem('cta-counted-date',today); }catch(e){}
 })();
 </script>
 </body></html>
