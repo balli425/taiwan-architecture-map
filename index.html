@@ -119,17 +119,18 @@ function setCounty(name){
  document.getElementById('clearCountyBtn').style.display=name?'':'none';
  document.getElementById('clearCountyName').textContent=name;
  document.getElementById('listBtn').textContent=name?('清單・'+name):('清單 '+DATA.length);
- if(countyLayer) countyLayer.setStyle(countyStyle);
+ if(countyLayer){ countyLayer.setStyle(countyStyle); updateCountyLabels(); }
  render();
 }
 function countyStyle(f){
  const sel=f.properties.name===selectedCounty;
  return {color: sel?'#92400e':'#334155', weight: sel?3.5:2, fillColor:'#f59e0b', fillOpacity: sel?0.5:0};
 }
+const TW_COUNTIES=['基隆市','台北市','新北市','桃園市','新竹市','新竹縣','苗栗縣','台中市','彰化縣','南投縣','雲林縣','嘉義市','嘉義縣','台南市','高雄市','屏東縣','宜蘭縣','花蓮縣','台東縣','澎湖縣','金門縣','連江縣'];
 function updateCountyLabels(){
  if(!countyLayer) return;
  const show=map.getZoom()>=8;
- countyLayer.eachLayer(function(l){ const t=l.getTooltip(); if(!t) return; if(show){ l.openTooltip(); } else { l.closeTooltip(); } });
+ countyLayer.eachLayer(function(l){ const t=l.getTooltip(); if(!t) return; const n=l.feature&&l.feature.properties.name; const vis=(TW_COUNTIES.indexOf(n)>=0&&show)||n===selectedCounty; if(vis){ l.openTooltip(); } else { l.closeTooltip(); } });
 }
 const colors={"美術館":"#7c3aed","劇場":"#dc2626","圖書館":"#2563eb","車站":"#059669","市場":"#d97706","教會":"#0e7490","文化中心":"#9333ea","辦公":"#475569","住宅":"#9a3412","體育館":"#b45309","其他":"#4b5563"};
 function mapFailed(msg){
