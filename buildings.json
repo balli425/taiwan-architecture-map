@@ -907,7 +907,7 @@
   "name": "臺北洲際酒店",
   "architect": "POPULOUS＋劉榮廣伍振民建築師事務所＋瀚亞建築師事務所（大巨蛋園區全區規劃設計；酒店室內餐飲由AB Concept設計）",
   "architects": [
-   "POPULOUS",
+   "Populous",
    "劉榮廣伍振民建築師事務所",
    "瀚亞建築師事務所"
   ],
@@ -4983,7 +4983,7 @@
   "address": "台東縣台東市博物館路1號",
   "architect": "陳哲生（原建築 Michael Graves＋沈祖海，2002年開館）",
   "architects": [
-   "陳哲生"
+   "陳哲生建築師事務所"
   ],
   "award": "ADA新銳建築獎 2024 第七屆 新銳獎",
   "category": "文化展演",
@@ -5303,7 +5303,7 @@
   "architect": "永山祐子建築設計 Yuko Nagayama & Associates（外觀／立面）＋久米設計 KUME SEKKEI＋東急設計 Tokyu Architects & Engineers（建築設計JV）",
   "architects": [
    "永山祐子建築設計 Yuko Nagayama & Associates",
-   "久米設計 KUME SEKKEI",
+   "久米設計",
    "東急設計 Tokyu Architects & Engineers"
   ],
   "category": "商業辦公",
@@ -5610,7 +5610,7 @@
   "architect": "Fender Katsalidis Architects＋Cox Architecture",
   "architects": [
    "Fender Katsalidis Architects",
-   "Cox Architecture"
+   "COX Architecture"
   ],
   "category": "住宅建築",
   "county": "墨爾本",
@@ -5927,7 +5927,7 @@
   "architect": "安藤忠雄建築研究所（Tadao Ando Architect & Associates）＋Gansam",
   "architects": [
    "安藤忠雄建築研究所",
-   "Gansam"
+   "GANSAM Architects & Partners"
   ],
   "category": "文化展演",
   "county": "首爾",
@@ -6318,10 +6318,10 @@
   "architects": [
    "Architecture architecture",
    "Austin Maynard Architects",
-   "Breathe",
+   "Breathe Architecture",
    "Clare Cousins Architects",
    "Hayball",
-   "Kennedy Nolan"
+   "Kennedy Nolan Architects"
   ],
   "category": "住宅建築",
   "county": "墨爾本",
@@ -6961,7 +6961,7 @@
   "address": "臺北市內湖區新湖一路398號",
   "architect": "郭旭原聯合建築師事務所",
   "architects": [
-   "郭旭原聯合建築師事務所"
+   "郭旭原建築師事務所"
   ],
   "category": "商業辦公",
   "county": "台北市",
@@ -7421,7 +7421,7 @@
   "address": "경기도 파주시 탄현면 헤이리마을길 60（60 Heyrimaeul-gil, Tanhyeon-myeon, Paju-si, Gyeonggi-do）",
   "architect": "UnSangDong Architects（운생동건축사사무소）",
   "architects": [
-   "UnSangDong Architects"
+   "Unsangdong Architects"
   ],
   "category": "商業辦公",
   "county": "坡州",
@@ -7488,7 +7488,7 @@
   "address": "93–119 Kavanagh Street, Southbank VIC 3006",
   "architect": "Cox Architecture",
   "architects": [
-   "Cox Architecture"
+   "COX Architecture"
   ],
   "category": "住宅建築",
   "county": "墨爾本",
@@ -8169,7 +8169,7 @@
   "architect": "OMA（Chris van Duijn）；合作：간삼건축 Gansam",
   "architects": [
    "OMA",
-   "Gansam"
+   "GANSAM Architects & Partners"
   ],
   "year": 2020,
   "year_note": "2020年3月2日開幕",
@@ -8191,7 +8191,7 @@
   "address": "477 Collins Street, Melbourne VIC 3000, Australia",
   "architect": "Grimshaw（室內設計Carr，古蹟修復Lovell Chen）",
   "architects": [
-   "Grimshaw"
+   "Grimshaw Architects"
   ],
   "category": "商業辦公",
   "county": "墨爾本",
@@ -8351,7 +8351,7 @@
   "address": "台北市信義區光復南路133號（松山文創園區）",
   "architect": "柏成設計＋太研規劃設計顧問有限公司",
   "architects": [
-   "柏成設計",
+   "柏成建築師事務所",
    "太研規劃設計顧問有限公司"
   ],
   "category": "文化展演",
@@ -8397,7 +8397,7 @@
   "architect": "青木淳・西澤徹夫設計共同體（大規模改修・增築設計）",
   "architects": [
    "青木淳（AS）",
-   "西澤徹夫"
+   "西澤徹夫建築事務所"
   ],
   "category": "文化展演",
   "county": "京都",
@@ -9287,7 +9287,7 @@
   "address": "20 Exhibition Walk, Clayton VIC 3168, Australia（Monash University Clayton Campus）",
   "architect": "Grimshaw",
   "architects": [
-   "Grimshaw"
+   "Grimshaw Architects"
   ],
   "category": "教育校園",
   "county": "墨爾本",
@@ -9513,7 +9513,7 @@
   "architect": "Frank Gehry（建築）+ Peter Marino（室內）",
   "architects": [
    "Frank Gehry",
-   "Peter Marino"
+   "Peter Marino Architect"
   ],
   "year": 2019,
   "year_note": "2019年10月30日開幕",
@@ -9557,7 +9557,7 @@
   "address": "43 Sturt Street, Southbank VIC 3006, Australia",
   "architect": "John Wardle Architects（Wardle）",
   "architects": [
-   "John Wardle Architects"
+   "Wardle"
   ],
   "category": "教育校園",
   "county": "墨爾本",
@@ -11546,7 +11546,7 @@
   "address": "19 Ancora Imparo Way, Clayton VIC 3168, Australia（Monash University Clayton Campus）",
   "architect": "John Wardle Architects",
   "architects": [
-   "John Wardle Architects"
+   "Wardle"
   ],
   "category": "教育校園",
   "county": "墨爾本",
@@ -12377,7 +12377,7 @@
   "name": "樂天世界塔（Lotte World Tower / 롯데월드타워）",
   "architect": "KPF (Kohn Pedersen Fox) + Baum Architects",
   "architects": [
-   "KPF",
+   "Kohn Pedersen Fox Associates",
    "Baum Architects"
   ],
   "year": 2017,
@@ -12940,7 +12940,7 @@
   "address": "台中市西屯區惠來路二段101號",
   "architect": "伊東豊雄",
   "architects": [
-   "伊東豊雄"
+   "伊東豊雄建築設計事務所"
   ],
   "category": "文化展演",
   "county": "台中市",
@@ -12985,7 +12985,7 @@
   "architect": "張樞建築師事務所＋台灣世曦＋中興工程",
   "architects": [
    "張樞建築師事務所",
-   "台灣世曦",
+   "台灣世曦工程顧問",
    "中興工程"
   ],
   "category": "交通地標",
@@ -13167,7 +13167,7 @@
   "architect": "郭旭原建築師事務所＋大尺建築＋大矩聯合建築師事務所",
   "architects": [
    "郭旭原建築師事務所",
-   "大尺建築",
+   "大尺建築師事務所",
    "大矩聯合建築師事務所"
   ],
   "award": "台灣建築獎 2019 第四十一屆 首獎",
@@ -13307,7 +13307,7 @@
   "address": "彰化縣社頭鄉（社頭織襪工廠上方增建住宅，無公開門牌；座標為社頭鄉中心，僅供區域參考）",
   "architect": "魏子鈞",
   "architects": [
-   "魏子鈞"
+   "魏子鈞建築師事務所"
   ],
   "award": "ADA新銳建築獎 2016 第三屆 獲獎作品",
   "category": "住宅建築",
@@ -13825,7 +13825,7 @@
   "architect": "安藤忠雄建築研究所（Tadao Ando Architect & Associates）；細部設計與監造 Gansam Architects & Associates（간삼건축）",
   "architects": [
    "安藤忠雄建築研究所",
-   "Gansam Architects & Associates"
+   "GANSAM Architects & Partners"
   ],
   "year": 2015,
   "year_note": "2015年10月開館",
@@ -14227,7 +14227,7 @@
   "address": "新北市板橋區貴興路139號",
   "architect": "楊瑞禎聯合建築師事務所",
   "architects": [
-   "楊瑞禎聯合建築師事務所"
+   "楊瑞禎建築師事務所"
   ],
   "category": "文化展演",
   "county": "新北市",
@@ -14249,7 +14249,7 @@
   "address": "新竹市東區東南街1巷6號",
   "architect": "大元聯合建築師事務所",
   "architects": [
-   "大元聯合建築師事務所"
+   "大元建築工場"
   ],
   "category": "交通地標",
   "county": "新竹市",
@@ -14566,7 +14566,7 @@
   "address": "彰化縣田中鎮站區路二段99號",
   "architect": "大元聯合建築師事務所",
   "architects": [
-   "大元聯合建築師事務所"
+   "大元建築工場"
   ],
   "category": "交通地標",
   "county": "彰化縣",
@@ -14856,7 +14856,7 @@
   "address": "Building 133, Masson Road, Parkville VIC 3052, Australia",
   "architect": "John Wardle Architects（現 Wardle）＋NADAAA",
   "architects": [
-   "John Wardle Architects",
+   "Wardle",
    "NADAAA"
   ],
   "category": "教育校園",
@@ -15015,7 +15015,7 @@
   "address": "台北市中山區中山北路三段181號",
   "architect": "王喆、陳柏安、呂思蓉、陳宣名",
   "architects": [
-   "王喆",
+   "王喆建築師事務所",
    "陳柏安",
    "呂思蓉",
    "陳宣名"
@@ -15064,7 +15064,7 @@
   "name": "東北亞貿易塔／POSCO Tower 松島（Northeast Asia Trade Tower, NEATT／포스코타워-송도）",
   "architect": "KPF（Kohn Pedersen Fox）",
   "architects": [
-   "KPF"
+   "Kohn Pedersen Fox Associates"
   ],
   "year": 2014,
   "year_note": "2014 年完工開幕",
@@ -15244,7 +15244,7 @@
   "address": "台北市信義區松仁路123號",
   "architect": "大元聯合建築師事務所",
   "architects": [
-   "大元聯合建築師事務所"
+   "大元建築工場"
   ],
   "category": "商業辦公",
   "county": "台北市",
@@ -15333,7 +15333,7 @@
   "architect": "竹中工務店（外裝設計監修：西薩・佩里 César Pelli／Pelli Clarke Pelli Architects）",
   "architects": [
    "竹中工務店",
-   "Pelli Clarke Pelli Architects"
+   "Pelli Clarke & Partners"
   ],
   "category": "商業辦公",
   "county": "大阪",
@@ -15423,7 +15423,7 @@
   "address": "高雄市前鎮區成功二路39號",
   "architect": "COX建築師事務所＋劉培森建築師事務所",
   "architects": [
-   "COX建築師事務所",
+   "COX Architecture",
    "劉培森建築師事務所"
   ],
   "category": "文化展演",
@@ -15602,7 +15602,7 @@
   "address": "台北市信義區菸廠路88號",
   "architect": "伊東豊雄建築事務所＋大矩聯合建築師事務所",
   "architects": [
-   "伊東豊雄建築事務所",
+   "伊東豊雄建築設計事務所",
    "大矩聯合建築師事務所"
   ],
   "category": "商業辦公",
@@ -15672,7 +15672,7 @@
   "architect": "閔賢俊 Hyunjun Mihn＋MPART Architects＋Siaplan",
   "architects": [
    "MPART Architects",
-   "Siaplan"
+   "Siaplan Architects"
   ],
   "year": 2013,
   "year_note": "2013年11月開館",
@@ -15921,7 +15921,7 @@
   "address": "新北市板橋區新站路16、18號",
   "architect": "大元聯合建築師事務所",
   "architects": [
-   "大元聯合建築師事務所"
+   "大元建築工場"
   ],
   "category": "商業辦公",
   "county": "新北市",
@@ -17172,7 +17172,7 @@
   "address": "60 Olympic Boulevard, Melbourne VIC 3004, Australia",
   "architect": "Cox Architecture（COX）",
   "architects": [
-   "Cox Architecture"
+   "COX Architecture"
   ],
   "category": "公共設施",
   "county": "墨爾本",
@@ -17285,7 +17285,7 @@
   "architect": "原廣司＋戴育澤",
   "architects": [
    "原廣司",
-   "戴育澤"
+   "戴育澤建築師事務所"
   ],
   "year": 2010,
   "year_note": "2010年2月完工",
@@ -17850,8 +17850,8 @@
   "name": "三星瑞草大樓／三星城（서초 삼성타운 Samsung Town Seocho）",
   "architect": "KPF（Kohn Pedersen Fox）＋삼우종합건축사사무소 SAMOO Architects & Engineers",
   "architects": [
-   "KPF",
-   "SAMOO Architects & Engineers"
+   "Kohn Pedersen Fox Associates",
+   "Samoo Architects & Engineers"
   ],
   "year": 2008,
   "year_note": "2004年動工，2008年完工入駐（SAMOO官網標示2008；ArchDaily頁面誤標2017，不採用）",
@@ -19019,7 +19019,7 @@
   "architect": "OMA（Rem Koolhaas、Ole Scheeren）；合作：삼우종합건축 SAMOO（整體園區另有Mario Botta、Jean Nouvel各一棟）",
   "architects": [
    "OMA",
-   "SAMOO Architects & Engineers"
+   "Samoo Architects & Engineers"
   ],
   "year": 2004,
   "year_note": "2004年10月開館",
@@ -19107,7 +19107,7 @@
   "address": "大阪府大阪市北區中之島4-2-55",
   "architect": "西薩・佩里 César Pelli（Cesar Pelli & Associates Japan）",
   "architects": [
-   "Cesar Pelli & Associates"
+   "Pelli Clarke & Partners"
   ],
   "category": "文化展演",
   "county": "大阪",
@@ -19957,7 +19957,7 @@
   "architect": "Rafael Viñoly Architects＋SAMOO",
   "architects": [
    "Rafael Viñoly Architects",
-   "SAMOO Architects & Engineers"
+   "Samoo Architects & Engineers"
   ],
   "year": 1999,
   "year_note": "1999 年完工",
@@ -20673,7 +20673,7 @@
    "石山修武",
    "Mark Mack",
    "OMA",
-   "Steven Holl"
+   "Steven Holl Architects"
   ],
   "category": "住宅建築",
   "county": "福岡",
@@ -21050,7 +21050,7 @@
   "architect": "COX Architecture、Peddle Thorp Learmonth（2018改建：COX Architecture）",
   "architects": [
    "COX Architecture",
-   "Peddle Thorp"
+   "Peddle Thorp Architects"
   ],
   "category": "文化展演",
   "county": "墨爾本",
@@ -21183,7 +21183,7 @@
   "address": "100 St Kilda Road, Southbank VIC 3004, Melbourne",
   "architect": "Roy Grounds and Company（室內：John Truscott）",
   "architects": [
-   "Roy Grounds and Company"
+   "Roy Grounds & Company"
   ],
   "category": "文化展演",
   "county": "墨爾本",
