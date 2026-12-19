@@ -2078,7 +2078,7 @@
   "address": "新北市鶯歌區館前路300號",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
-   "姚仁喜｜大元建築工場"
+   "大元建築工場"
   ],
   "category": "文化展演",
   "county": "新北市",
@@ -2790,8 +2790,7 @@
   "address": "首爾特別市鍾路區 대학로 103，首爾大學蓮建校區（103, Daehak-ro, Jongno-gu, Seoul）",
   "architect": "高大坤（Ga.A Architects）＋崔文圭（延世大學）",
   "architects": [
-   "Ga.A Architects",
-   "崔文圭"
+   "Ga.A Architects"
   ],
   "category": "教育校園",
   "county": "首爾",
@@ -3223,7 +3222,7 @@
   "architect": "Behet Bondzio Lin Architekten＋BCHO Partners（조병수건축연구소）",
   "architects": [
    "Behet Bondzio Lin Architekten",
-   "BCHO Partners（조병수건축연구소）"
+   "BCHO Partners"
   ],
   "category": "商業辦公",
   "county": "首爾",
@@ -3427,7 +3426,7 @@
   "address": "台中市西區館前路79號",
   "architect": "隈研吾",
   "architects": [
-   "隈研吾"
+   "隈研吾建築都市設計事務所"
   ],
   "category": "文化展演",
   "county": "台中市",
@@ -4072,7 +4071,7 @@
   "address": "桃園市中壢區高鐵南路二段90號",
   "architect": "山本理顯＋石昭永建築師事務所",
   "architects": [
-   "山本理顯",
+   "山本理顯設計工場",
    "石昭永建築師事務所"
   ],
   "category": "文化展演",
@@ -4481,7 +4480,7 @@
   "address": "韓國首爾特別市瑞草區獻陵路8街6號（서울특별시 서초구 헌릉로8길 6）",
   "architect": "隈研吾（Kengo Kuma）／隈研吾建築都市設計事務所（Kengo Kuma & Associates）",
   "architects": [
-   "隈研吾建築都市設計事務所 Kengo Kuma & Associates"
+   "隈研吾建築都市設計事務所"
   ],
   "category": "文化展演",
   "county": "首爾",
@@ -5346,7 +5345,7 @@
   "address": "東京都新宿区歌舞伎町一丁目29番1号",
   "architect": "永山祐子建築設計 Yuko Nagayama & Associates（外觀／立面）＋久米設計 KUME SEKKEI＋東急設計 Tokyu Architects & Engineers（建築設計JV）",
   "architects": [
-   "永山祐子建築設計 Yuko Nagayama & Associates",
+   "永山祐子建築設計",
    "久米設計",
    "東急設計 Tokyu Architects & Engineers"
   ],
@@ -6154,7 +6153,7 @@
   "address": "台南市中西區中正路38號",
   "architect": "藤本壯介",
   "architects": [
-   "藤本壯介"
+   "藤本壯介建築設計事務所"
   ],
   "category": "商業辦公",
   "county": "台南市",
@@ -6550,7 +6549,7 @@
   "architect": "郭自強建築師事務所＋株式會社梓設計國際團隊",
   "architects": [
    "郭自強建築師事務所",
-   "株式會社梓設計"
+   "梓設計"
   ],
   "category": "文化展演",
   "county": "桃園市",
@@ -6572,7 +6571,7 @@
   "address": "桃園市桃園區慈文路959號",
   "architect": "JJP潘冀聯合建築師事務所",
   "architects": [
-   "JJP潘冀聯合建築師事務所"
+   "潘冀聯合建築師事務所"
   ],
   "category": "公共設施",
   "county": "桃園市",
@@ -8555,7 +8554,7 @@
   "name": "台北時代寓所",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
-   "姚仁喜｜大元建築工場"
+   "大元建築工場"
   ],
   "year": 2020,
   "year_note": "2020年12月開幕",
@@ -8966,7 +8965,7 @@
   "address": "80 Soi Tonson, Lumphini, Pathum Wan, Bangkok 10330",
   "architect": "Plan Architect",
   "architects": [
-   "Plan Architect"
+   "Plan Architects"
   ],
   "category": "商業辦公",
   "county": "曼谷",
@@ -9511,8 +9510,8 @@
   "address": "東京都港区港南二丁目1番220号",
   "architect": "隈研吾建築都市設計事務所 Kengo Kuma & Associates（設計建築師）；JR東日本建築設計 JR East Design Corporation（專案建築師）",
   "architects": [
-   "隈研吾建築都市設計事務所 Kengo Kuma & Associates",
-   "JR東日本建築設計 JR East Design Corporation"
+   "隈研吾建築都市設計事務所",
+   "JR東日本建築設計"
   ],
   "category": "交通地標",
   "county": "東京",
@@ -10376,7 +10375,7 @@
   "name": "遠東百貨信義A13",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
-   "姚仁喜｜大元建築工場"
+   "大元建築工場"
   ],
   "year": 2019,
   "year_note": "2019年12月試營運，2020年1月正式開業",
@@ -11430,7 +11429,7 @@
   "name": "聯合報大樓",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
-   "姚仁喜｜大元建築工場"
+   "大元建築工場"
   ],
   "year": 2018,
   "year_note": "2018年5月竣工（官網完工時間2018）",
@@ -12263,7 +12262,7 @@
   "address": "台北市中山區中山北路二段27巷5號",
   "architect": "平田晃久＋昌瑜建築師事務所",
   "architects": [
-   "平田晃久",
+   "平田晃久建築設計事務所",
    "昌瑜建築師事務所"
   ],
   "category": "住宅建築",
@@ -16432,7 +16431,7 @@
   "name": "中鋼集團總部大樓",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
-   "姚仁喜｜大元建築工場"
+   "大元建築工場"
   ],
   "year": 2012,
   "year_note": "2012年10月竣工",
@@ -16589,7 +16588,7 @@
   "name": "惠友原見築",
   "architect": "原廣司＋張景堯建築師事務所",
   "architects": [
-   "原廣司",
+   "原廣司＋アトリエ・ファイ建築研究所",
    "張景堯建築師事務所"
   ],
   "year": 2012,
@@ -16678,7 +16677,7 @@
   "name": "法鼓山農禪寺水月道場",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
-   "姚仁喜｜大元建築工場"
+   "大元建築工場"
   ],
   "year": 2012,
   "year_note": "2012年12月啟用",
@@ -16745,7 +16744,7 @@
   "architect": "劉培森建築師事務所＋日本竹中工務店",
   "architects": [
    "劉培森建築師事務所",
-   "日本竹中工務店"
+   "竹中工務店"
   ],
   "category": "文化展演",
   "county": "苗栗縣",
@@ -17102,7 +17101,7 @@
   "address": "南投縣魚池鄉中山路599號",
   "architect": "團紀彥",
   "architects": [
-   "團紀彥"
+   "團紀彥建築設計事務所"
   ],
   "category": "景觀休憩",
   "county": "南投縣",
@@ -17616,7 +17615,7 @@
   "name": "惠友遠見商辦大樓",
   "architect": "原廣司＋戴育澤",
   "architects": [
-   "原廣司",
+   "原廣司＋アトリエ・ファイ建築研究所",
    "戴育澤建築師事務所"
   ],
   "year": 2010,
@@ -18359,7 +18358,7 @@
   "address": "東京都文京区本郷7-3-1（東京大学本郷キャンパス、赤門旁）",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
-   "安藤忠雄"
+   "安藤忠雄建築研究所"
   ],
   "category": "教育校園",
   "county": "東京",
@@ -18580,7 +18579,7 @@
   "address": "東京都港区赤坂9-7-6 東京ミッドタウン ミッドタウン・ガーデン",
   "architect": "安藤忠雄（安藤忠雄建築研究所＋日建設計）",
   "architects": [
-   "安藤忠雄",
+   "安藤忠雄建築研究所",
    "日建設計"
   ],
   "category": "文化展演",
@@ -18849,7 +18848,7 @@
   "name": "台灣高速鐵路新竹站",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
-   "姚仁喜｜大元建築工場"
+   "大元建築工場"
   ],
   "year": 2006,
   "year_note": "2006年完工啟用，2007年通車",
@@ -18966,7 +18965,7 @@
   "name": "弘益大學弘文館（홍익대학교 홍문관／Hongmun Hall, Hongik University）",
   "architect": "設計者公開資料未具名（校方英文校報載為三位弘益大學畢業設計者共同設計，姓名待確認）",
   "architects": [
-   "待確認（弘益大學畢業設計者三人）"
+   "待確認"
   ],
   "year": 2006,
   "year_note": "2006年竣工（開校60週年；原任務所列2010年有誤，經弘益大學校史頁查證更正為2006年）",
@@ -19255,7 +19254,7 @@
   "name": "宏盛帝寶（仁愛帝寶）",
   "architect": "丹下健三＋三大聯合建築師事務所",
   "architects": [
-   "丹下健三",
+   "丹下健三・都市・建築設計研究所",
    "三大聯合建築師事務所"
   ],
   "year": 2005,
@@ -19572,7 +19571,7 @@
   "name": "仁寺洞森吉街 Ssamziegil（쌈지길）",
   "architect": "崔文圭（최문규 Choi Moon-gyu，가아건축 Ga.A Architects）",
   "architects": [
-   "Ga.A Architects（崔文圭）"
+   "Ga.A Architects"
   ],
   "year": 2004,
   "year_note": "2004年12月開幕",
@@ -19638,7 +19637,7 @@
   "address": "香川県香川郡直島町3449-1",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
-   "安藤忠雄"
+   "安藤忠雄建築研究所"
   ],
   "category": "文化展演",
   "county": "直島",
@@ -19886,7 +19885,7 @@
   "address": "경기도 파주시 탄현면 헤이리마을길 83（83 Heyrimaeul-gil, Tanhyeon-myeon, Paju-si, Gyeonggi-do）",
   "architect": "趙炳秀 Cho Byoung-soo（조병수，BCHO Partners）",
   "architects": [
-   "BCHO Partners（趙炳秀）"
+   "BCHO Partners"
   ],
   "category": "文化展演",
   "county": "坡州",
@@ -19908,7 +19907,7 @@
   "name": "實踐大學設計學院（東閔紀念大樓）",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
-   "姚仁喜｜大元建築工場"
+   "大元建築工場"
   ],
   "year": 2003,
   "year_note": "2003年2月竣工，獲遠東建築獎校園建築特別獎",
@@ -20112,7 +20111,7 @@
   "name": "卑南遺址公園遊客服務中心",
   "architect": "內藤廣＋中冶環境造形顧問有限公司",
   "architects": [
-   "內藤廣",
+   "內藤廣建築設計事務所",
    "中冶環境造形顧問有限公司"
   ],
   "year": 2002,
@@ -20312,7 +20311,7 @@
   "address": "大阪府大阪狭山市池尻中2丁目",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
-   "安藤忠雄"
+   "安藤忠雄建築研究所"
   ],
   "category": "文化展演",
   "county": "大阪",
@@ -20712,7 +20711,7 @@
   "name": "元智大學圖書館與行政教學大樓",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
-   "姚仁喜｜大元建築工場"
+   "大元建築工場"
   ],
   "year": 1998,
   "year_note": "圖書館1998年完工，行政教學大樓其後完成",
@@ -21245,7 +21244,7 @@
   "address": "大阪府大阪市北區大淀中1-1-88",
   "architect": "原廣司＋Atelier Phi 建築研究所（アトリエ・ファイ建築研究所）",
   "architects": [
-   "原廣司",
+   "原廣司＋アトリエ・ファイ建築研究所",
    "Atelier Phi 建築研究所"
   ],
   "category": "商業辦公",
@@ -21356,7 +21355,7 @@
   "address": "福岡縣福岡市東區香椎浜4丁目",
   "architect": "磯崎新統籌；Oscar Tusquets、Christian de Portzamparc、石山修武、Mark Mack、Rem Koolhaas/OMA、Steven Holl 各設計一棟",
   "architects": [
-   "磯崎新",
+   "磯崎新アトリエ",
    "Oscar Tusquets",
    "Christian de Portzamparc",
    "石山修武",
@@ -21450,7 +21449,7 @@
   "address": "東京都新宿区西新宿2-8-1",
   "architect": "丹下健三（丹下健三都市・建築設計研究所）",
   "architects": [
-   "丹下健三"
+   "丹下健三・都市・建築設計研究所"
   ],
   "category": "公共設施",
   "county": "東京",
@@ -21583,7 +21582,7 @@
   "address": "大阪府茨木市北春日丘4丁目3-50",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
-   "安藤忠雄"
+   "安藤忠雄建築研究所"
   ],
   "category": "宗教紀念",
   "county": "大阪",
@@ -21984,7 +21983,7 @@
   "address": "大阪府大阪市住吉区住吉2丁目13-12",
   "architect": "安藤忠雄",
   "architects": [
-   "安藤忠雄"
+   "安藤忠雄建築研究所"
   ],
   "category": "住宅建築",
   "county": "大阪",
@@ -22139,7 +22138,7 @@
   "name": "聖心女中丹下校舍（船屋）",
   "architect": "丹下健三＋和睦建築師事務所（楊卓成監造）",
   "architects": [
-   "丹下健三",
+   "丹下健三・都市・建築設計研究所",
    "和睦建築師事務所"
   ],
   "year": 1967,
@@ -22184,7 +22183,7 @@
   "address": "山梨県甲府市北口2-6-10",
   "architect": "丹下健三",
   "architects": [
-   "丹下都市建築設計"
+   "丹下健三・都市・建築設計研究所"
   ],
   "category": "商業辦公",
   "county": "甲府",
@@ -22250,7 +22249,7 @@
   "address": "東京都渋谷区神南2-1-1",
   "architect": "丹下健三（丹下健三都市・建築設計研究所）",
   "architects": [
-   "丹下健三"
+   "丹下健三・都市・建築設計研究所"
   ],
   "category": "公共設施",
   "county": "東京",
@@ -22515,7 +22514,7 @@
   "address": "香川県高松市番町4-1-10",
   "architect": "丹下健三研究室",
   "architects": [
-   "丹下都市建築設計"
+   "丹下健三・都市・建築設計研究所"
   ],
   "category": "公共設施",
   "county": "高松",
@@ -22560,7 +22559,7 @@
   "address": "広島県広島市中区中島町1-2",
   "architect": "丹下健三（丹下都市建築設計）",
   "architects": [
-   "丹下都市建築設計"
+   "丹下健三・都市・建築設計研究所"
   ],
   "category": "文化展演",
   "county": "廣島",
