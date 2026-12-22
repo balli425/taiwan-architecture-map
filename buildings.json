@@ -12710,28 +12710,6 @@
  },
  {
   "id": 569,
-  "name": "苗栗縣頭份市吳公館",
-  "architect": "築匠建築師事務所（姜智勻）",
-  "architects": [
-   "築匠建築師事務所"
-  ],
-  "year": 2017,
-  "year_note": "CTArch官網載設計/完工2015/2017；2018年4月12日欣傳媒刊登。",
-  "address": "苗栗縣頭份市（私人住宅，確切地址未公開）",
-  "county": "苗栗縣",
-  "lat": 24.68694,
-  "lng": 120.91336,
-  "category": "住宅建築",
-  "type": "住宅",
-  "photo_url": "images/265-wu-residence-toufen.jpg",
-  "source_url": "https://www.xinmedia.com/article/147109",
-  "source_name": "欣傳媒（欣建築）",
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E7%B8%A3%E9%A0%AD%E4%BB%BD%E5%B8%82",
-  "note": "六米巷道內面寬約五米、縱深約二十一米的狹長基地，地上四層、總樓地板235㎡；以前後配置、中間樓梯與空橋串連多處天井，將光與風從四樓頂引入一樓，白天不開燈亦明亮。私人住宅，確切地址未公開，座標為頭份市中心概略點，僅供區域參考。照片為事務所官網刊登之外觀實景（攝影：游宏祥攝影工作室）。",
-  "source_confidence": "partial"
- },
- {
-  "id": 570,
   "name": "華固天空花園",
   "architect": "WOHA",
   "architects": [
@@ -12753,7 +12731,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 571,
+  "id": 570,
   "name": "華德福大地實驗教育學校",
   "architect": "大藏聯合建築師事務所",
   "architects": [
@@ -12775,7 +12753,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 572,
+  "id": 571,
   "name": "進之宅",
   "architect": "林柏陽（境衍設計）",
   "architects": [
@@ -12797,7 +12775,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 573,
+  "id": 572,
   "name": "靜岡縣富士山世界遺產中心（静岡県富士山世界遺産センター）",
   "architect": "坂茂建築設計",
   "architects": [
@@ -12819,7 +12797,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 574,
+  "id": 573,
   "name": "首爾路7017空中花園（서울로 7017／Seoullo 7017 Skygarden）",
   "architect": "MVRDV（在地建築師：DMP）",
   "architects": [
@@ -12842,7 +12820,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 575,
+  "id": 574,
   "name": "Harim集團總部（Harim Group Headquarters / 하림타워）",
   "architect": "The Beck Group",
   "architects": [
@@ -12864,7 +12842,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 576,
+  "id": 575,
   "name": "JRJP博多大樓（JRJP博多ビル JRJP Hakata Building）",
   "architect": "日建設計",
   "architects": [
@@ -12886,7 +12864,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 577,
+  "id": 576,
   "name": "Platform-L 當代藝術中心（플랫폼엘 컨템포러리 아트센터／Platform-L Contemporary Art Center）",
   "architect": "JOHO Architecture 조호건축사사무소（主持建築師 이정훈 Jeonghoon Lee）",
   "architects": [
@@ -12908,7 +12886,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 578,
+  "id": 577,
   "name": "冬山火車站高架橋下閒置空間場域再造",
   "architect": "寬和建築師事務所",
   "architects": [
@@ -12930,7 +12908,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 579,
+  "id": 578,
   "name": "北港文化中心",
   "architect": "張瑪龍＋陳玉霖聯合建築師事務所（MAYU architects+）",
   "architects": [
@@ -12952,7 +12930,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 580,
+  "id": 579,
   "name": "南臺科技大學生活機能館暨校門",
   "architect": "高松伸",
   "architects": [
@@ -12974,7 +12952,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 581,
+  "id": 580,
   "name": "台中國家歌劇院",
   "architect": "伊東豊雄",
   "architects": [
@@ -12996,7 +12974,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 582,
+  "id": 581,
   "name": "台中文學館",
   "architect": "謝文泰建築師事務所",
   "architects": [
@@ -13018,7 +12996,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 583,
+  "id": 582,
   "name": "台中車站",
   "architect": "張樞建築師事務所＋台灣世曦＋中興工程",
   "architects": [
@@ -13042,7 +13020,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 584,
+  "id": 583,
   "name": "台東縣原住民文化創意產業聚落",
   "architect": "九典聯合建築師事務所",
   "architects": [
@@ -13064,7 +13042,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 585,
+  "id": 584,
   "name": "台江學園",
   "architect": "九典聯合建築師事務所",
   "architects": [
@@ -13086,7 +13064,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 586,
+  "id": 585,
   "name": "合院之家",
   "architect": "羅曜辰（哈塔阿沃建築設計）",
   "architects": [
@@ -13108,7 +13086,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 587,
+  "id": 586,
   "name": "吉野杉之家（吉野杉の家 Yoshino Cedar House）",
   "architect": "長谷川豪建築設計事務所（長谷川豪、Taichi Asai；與Airbnb Samara、吉野町共同企劃）",
   "architects": [
@@ -13130,7 +13108,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 588,
+  "id": 587,
   "name": "同德女子大學百年紀念館（동덕여자대학교 100주년기념관）",
   "architect": "HYUNDAI Architects & Engineers（현대종합설계）",
   "architects": [
@@ -13152,7 +13130,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 589,
+  "id": 588,
   "name": "墨爾本大學 Arts West（Arts West, University of Melbourne）",
   "architect": "ARM Architecture＋Architectus",
   "architects": [
@@ -13175,7 +13153,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 590,
+  "id": 589,
   "name": "多治見市馬賽克磁磚博物館（多治見市モザイクタイルミュージアム）",
   "architect": "藤森照信",
   "architects": [
@@ -13197,7 +13175,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 591,
+  "id": 590,
   "name": "富藝旅",
   "architect": "郭旭原建築師事務所＋大尺建築＋大矩聯合建築師事務所",
   "architects": [
@@ -13221,7 +13199,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 592,
+  "id": 591,
   "name": "富邦天空樹",
   "architect": "伊東豊雄建築設計事務所＋薛昭信建築師事務所＋邱文傑建築師事務所",
   "architects": [
@@ -13245,7 +13223,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 593,
+  "id": 592,
   "name": "富里車站",
   "architect": "常式建築師事務所（OASIStudio），主持人張匡逸（與張正瑜）",
   "architects": [
@@ -13267,7 +13245,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 594,
+  "id": 593,
   "name": "實踐大學民生學院教學大樓及學務大樓建築更新",
   "architect": "蘇富源建築師事務所＋嶼山工房",
   "architects": [
@@ -13290,7 +13268,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 595,
+  "id": 594,
   "name": "忠泰美術館",
   "architect": "青木淳建築計画事務所（空間設計）",
   "architects": [
@@ -13312,7 +13290,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 596,
+  "id": 595,
   "name": "政大馥中",
   "architect": "林祺錦建築師事務所",
   "architects": [
@@ -13334,7 +13312,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 597,
+  "id": 596,
   "name": "景與井",
   "architect": "魏子鈞",
   "architects": [
@@ -13356,7 +13334,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 598,
+  "id": 597,
   "name": "望遠洞偶然商店（Uhjjuhdah Shops @Mangwon／어쩌다가게@망원）",
   "architect": "SAAI Architects（건축사사무소 SAAI）",
   "architects": [
@@ -13378,7 +13356,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 599,
+  "id": 598,
   "name": "朝馬國民運動中心",
   "architect": "陳聖中建築師事務所",
   "architects": [
@@ -13400,7 +13378,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 600,
+  "id": 599,
   "name": "東海婦女會館與超商",
   "architect": "台灣餘弦建築師事務所",
   "architects": [
@@ -13422,7 +13400,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 601,
+  "id": 600,
   "name": "林口三井Outlet（MITSUI OUTLET PARK 林口）",
   "architect": "三大聯合建築師事務所",
   "architects": [
@@ -13444,29 +13422,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 602,
-  "name": "桃園市新屋區涂公館",
-  "architect": "築匠建築師事務所（姜智勻）",
-  "architects": [
-   "築匠建築師事務所"
-  ],
-  "year": 2016,
-  "year_note": "CTArch官網載設計/完工2014/2016。",
-  "address": "桃園市新屋區（私人住宅，確切地址未公開）",
-  "county": "桃園市",
-  "lat": 24.97287,
-  "lng": 121.10546,
-  "category": "住宅建築",
-  "type": "住宅",
-  "photo_url": "images/266-tu-residence-xinwu.jpg",
-  "source_url": "https://ctarch.wixsite.com/ctarch/copy-of-3",
-  "source_name": "築匠建築師事務所（CTArch）",
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%96%B0%E5%B1%8B%E5%8D%80",
-  "note": "斜屋頂住宅，坐落田野間，設有通廊與柱列，完工於2016年。私人住宅，確切地址未公開，座標為新屋區公所一帶概略點，僅供區域參考。照片為事務所官網刊登之實景。",
-  "source_confidence": "partial"
- },
- {
-  "id": 603,
+  "id": 601,
   "name": "樹人醫專多功能活動中心",
   "architect": "張瑪龍陳玉霖聯合建築師事務所",
   "architects": [
@@ -13488,7 +13444,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 604,
+  "id": 602,
   "name": "毓繡美術館",
   "architect": "廖偉立｜立聯合建築師事務所",
   "architects": [
@@ -13510,7 +13466,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 605,
+  "id": 603,
   "name": "浮光之間",
   "architect": "沈庭增（沈庭增建築製作）",
   "architects": [
@@ -13532,7 +13488,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 606,
+  "id": 604,
   "name": "王權大京都大廈（King Power Mahanakhon）",
   "architect": "Büro Ole Scheeren",
   "architects": [
@@ -13554,7 +13510,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 607,
+  "id": 605,
   "name": "簷屋",
   "architect": "慧宇建築師事務所＋林友寒（Behet Bondzio Lin）",
   "architects": [
@@ -13577,7 +13533,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 608,
+  "id": 606,
   "name": "繼光工務所",
   "architect": "賴人碩（賴人碩建築師事務所）",
   "architects": [
@@ -13599,7 +13555,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 609,
+  "id": 607,
   "name": "羅姆劇場京都（ロームシアター京都 ROHM Theatre Kyoto）",
   "architect": "前川國男（原京都会館）＋香山壽夫建築研究所（改修基本設計）",
   "architects": [
@@ -13622,7 +13578,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 610,
+  "id": 608,
   "name": "舊振南漢餅文化館",
   "architect": "石昭永建築師事務所",
   "architects": [
@@ -13644,7 +13600,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 611,
+  "id": 609,
   "name": "陽明山美軍俱樂部",
   "architect": "戴小芹建築師事務所",
   "architects": [
@@ -13666,7 +13622,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 612,
+  "id": 610,
   "name": "雲林縣水林鄉圖書館及周邊環境改善",
   "architect": "賴人碩建築師事務所（繼光工務所）",
   "architects": [
@@ -13688,7 +13644,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 613,
+  "id": 611,
   "name": "頭大佛殿（頭大仏殿 Hill of the Buddha）",
   "architect": "安藤忠雄建築研究所",
   "architects": [
@@ -13710,7 +13666,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 614,
+  "id": 612,
   "name": "風之家",
   "architect": "平原英樹",
   "architects": [
@@ -13732,7 +13688,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 615,
+  "id": 613,
   "name": "首爾市立大學音樂系館 Adagio Valley（서울시립대학교 음악관）",
   "architect": "Wooridongin Architects（우리동인건축）",
   "architects": [
@@ -13754,7 +13710,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 616,
+  "id": 614,
   "name": "高雄大魯閣草衙道購物中心",
   "architect": "三門聯合建築師事務所",
   "architects": [
@@ -13776,7 +13732,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 617,
+  "id": 615,
   "name": "高雄美國學校運動中心",
   "architect": "張瑪龍陳玉霖聯合建築師事務所",
   "architects": [
@@ -13798,7 +13754,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 618,
+  "id": 616,
   "name": "0914旗艦店（0914 Flagship Store, Simone）",
   "architect": "TRU Architects",
   "architects": [
@@ -13820,7 +13776,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 619,
+  "id": 617,
   "name": "House of Dior Seoul（하우스 오브 디올）",
   "architect": "Christian de Portzamparc",
   "architects": [
@@ -13842,7 +13798,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 620,
+  "id": 618,
   "name": "JCC再能文化中心（JCC 재능문화센터／Jaeneung Culture Center，含JCC藝術中心與JCC創意中心）",
   "architect": "安藤忠雄建築研究所（Tadao Ando Architect & Associates）；細部設計與監造 Gansam Architects & Associates（간삼건축）",
   "architects": [
@@ -13865,7 +13821,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 621,
+  "id": 619,
   "name": "La Collina 近江八幡（ラ コリーナ近江八幡 La Collina Omihachiman）",
   "architect": "藤森照信＋中谷弘志（アキムラ フライング・シー）",
   "architects": [
@@ -13888,7 +13844,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 622,
+  "id": 620,
   "name": "MU:M英語教育總部大樓（뮤엠교육사옥 / MU:M Office Building）",
   "architect": "Wise Architecture（와이즈건축사사무소，장영철 Young Jang＋전숙희 SookHee Chun）",
   "architects": [
@@ -13910,7 +13866,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 623,
+  "id": 621,
   "name": "TOYAMA KIRARI（TOYAMAキラリ）",
   "architect": "隈研吾建築都市設計事務所＋RIA＋三四五建築研究所",
   "architects": [
@@ -13934,7 +13890,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 624,
+  "id": 622,
   "name": "冬山鄉立圖書館（阿瘦羅水木紀念圖書館）",
   "architect": "常式建築師事務所（張匡逸）",
   "architects": [
@@ -13956,7 +13912,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 625,
+  "id": 623,
   "name": "北村黑暗中的對話（Dialogue in the Dark Bukchon／어둠속의대화 북촌）",
   "architect": "Wise Architecture",
   "architects": [
@@ -13978,7 +13934,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 626,
+  "id": 624,
   "name": "北港天空之橋",
   "architect": "立建築師事務所",
   "architects": [
@@ -14000,7 +13956,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 627,
+  "id": 625,
   "name": "台中文創園區R04館（文化部文化資產園區R04）",
   "architect": "台灣餘弦建築師事務所",
   "architects": [
@@ -14022,7 +13978,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 628,
+  "id": 626,
   "name": "台灣基督長老教會忠孝路教會",
   "architect": "立建築師事務所（廖偉立）",
   "architects": [
@@ -14044,7 +14000,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 629,
+  "id": 627,
   "name": "嘉義觀止飯店",
   "architect": "楓川秀雅建築室內研究室（楊秀川、高雅楓）",
   "architects": [
@@ -14066,7 +14022,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 630,
+  "id": 628,
   "name": "大分縣立美術館（大分県立美術館 OPAM）",
   "architect": "坂茂建築設計",
   "architects": [
@@ -14088,7 +14044,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 631,
+  "id": 629,
   "name": "大家的森 岐阜媒體宇宙（みんなの森 ぎふメディアコスモス 'Minna no Mori' Gifu Media Cosmos）",
   "architect": "伊東豊雄建築設計事務所（伊東豊雄）",
   "architects": [
@@ -14110,7 +14066,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 632,
+  "id": 630,
   "name": "大家的森林岐阜媒體宇宙（みんなの森 ぎふメディアコスモス）",
   "architect": "伊東豊雄建築設計事務所",
   "architects": [
@@ -14132,7 +14088,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 633,
+  "id": 631,
   "name": "奇美博物館",
   "architect": "蔡宜璋",
   "architects": [
@@ -14154,7 +14110,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 634,
+  "id": 632,
   "name": "宜蘭美術館",
   "architect": "田中央聯合建築師事務所＋田中央工作群＋嶼山工房（黃聲遠）",
   "architects": [
@@ -14177,7 +14133,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 635,
+  "id": 633,
   "name": "將捷朗闊",
   "architect": "Q-LAB 曾永信建築師事務所（外觀設計）＋陳茂垠建築師事務所",
   "architects": [
@@ -14200,7 +14156,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 636,
+  "id": 634,
   "name": "屏東演藝廳",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
@@ -14222,7 +14178,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 637,
+  "id": 635,
   "name": "山野之間",
   "architect": "廖炯昇、楊子賢（廖炯昇空間設計工坊）",
   "architects": [
@@ -14244,7 +14200,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 638,
+  "id": 636,
   "name": "心之教堂（마음의 교회／Church of the Heart，Maiim Vision Village內）",
   "architect": "安藤忠雄建築研究所（Tadao Ando Architect & Associates）",
   "architects": [
@@ -14266,7 +14222,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 639,
+  "id": 637,
   "name": "心之教會（마음의교회／Church of the Heart，Maiim Vision Village）",
   "architect": "安藤忠雄建築研究所（Tadao Ando Architect & Associates）",
   "architects": [
@@ -14288,7 +14244,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 640,
+  "id": 638,
   "name": "故宮南院",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
@@ -14310,7 +14266,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 641,
+  "id": 639,
   "name": "新北市立圖書館總館",
   "architect": "楊瑞禎聯合建築師事務所",
   "architects": [
@@ -14332,7 +14288,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 642,
+  "id": 640,
   "name": "新竹轉運站",
   "architect": "大元聯合建築師事務所",
   "architects": [
@@ -14354,7 +14310,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 643,
+  "id": 641,
   "name": "明電影藝術中心（명필름아트센터 / Myung Films Art Center）",
   "architect": "承孝相（승효상 / Seung H-Sang，IROJE Architects & Planners）",
   "architects": [
@@ -14376,7 +14332,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 644,
+  "id": 642,
   "name": "桃園市立圖書館龍岡分館",
   "architect": "盧俊廷建築師事務所",
   "architects": [
@@ -14398,7 +14354,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 645,
+  "id": 643,
   "name": "永樂國小風雨操場",
   "architect": "常式建築師事務所（張匡逸）",
   "architects": [
@@ -14420,7 +14376,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 646,
+  "id": 644,
   "name": "法鼓山寶雲寺",
   "architect": "黃明威建築師事務所＋擊壤設計",
   "architects": [
@@ -14442,7 +14398,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 647,
+  "id": 645,
   "name": "法鼓文理學院",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
@@ -14464,7 +14420,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 648,
+  "id": 646,
   "name": "渭水之丘",
   "architect": "田中央聯合建築師事務所（黃聲遠）",
   "architects": [
@@ -14486,7 +14442,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 649,
+  "id": 647,
   "name": "溢遊建築—城市浮洲計畫",
   "architect": "陳宣誠、王士豪、劉佳豪（共感地景創作）",
   "architects": [
@@ -14508,7 +14464,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 650,
+  "id": 648,
   "name": "澎湖青灣仙人掌公園",
   "architect": "林祺錦建築師事務所＋森合環境設計顧問有限公司",
   "architects": [
@@ -14531,7 +14487,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 651,
+  "id": 649,
   "name": "紅色鏡面條帶大樓（Red Mirror Strips）",
   "architect": "Wise Architecture",
   "architects": [
@@ -14553,7 +14509,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 652,
+  "id": 650,
   "name": "華泰名品城（GLORIA OUTLETS）",
   "architect": "潘冀聯合建築師事務所＋Architects Orange（AO）",
   "architects": [
@@ -14576,7 +14532,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 653,
+  "id": 651,
   "name": "雲門劇場",
   "architect": "田中央聯合建築師事務所（黃聲遠）",
   "architects": [
@@ -14598,7 +14554,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 654,
+  "id": 652,
   "name": "青林書屋",
   "architect": "簡志穎、楊紹凱、李仲仁",
   "architects": [
@@ -14622,7 +14578,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 655,
+  "id": 653,
   "name": "風檐（The One南園）",
   "architect": "隈研吾建築都市設計事務所",
   "architects": [
@@ -14644,7 +14600,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 656,
+  "id": 654,
   "name": "高鐵彰化站",
   "architect": "大元聯合建築師事務所",
   "architects": [
@@ -14666,7 +14622,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 657,
+  "id": 655,
   "name": "高鐵苗栗站",
   "architect": "薛昭信建築師事務所＋華業工程顧問",
   "architects": [
@@ -14689,7 +14645,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 658,
+  "id": 656,
   "name": "高鐵雲林站",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
@@ -14711,7 +14667,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 659,
+  "id": 657,
   "name": "Street Canvas",
   "architect": "董育綸（董育綸建築師事務所）",
   "architects": [
@@ -14733,7 +14689,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 660,
+  "id": 658,
   "name": "七賢國小風雨操場",
   "architect": "常式建築師事務所（張匡逸）",
   "architects": [
@@ -14755,7 +14711,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 661,
+  "id": 659,
   "name": "三重縣綜合博物館（MieMu 三重県総合博物館）",
   "architect": "日本設計",
   "architects": [
@@ -14777,7 +14733,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 662,
+  "id": 660,
   "name": "中和國民運動中心",
   "architect": "曾柏庭（Q-LAB）",
   "architects": [
@@ -14799,7 +14755,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 663,
+  "id": 661,
   "name": "京都國立博物館平成知新館（京都国立博物館 平成知新館）",
   "architect": "谷口吉生（谷口建築設計研究所）",
   "architects": [
@@ -14821,7 +14777,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 664,
+  "id": 662,
   "name": "公館國小風雨操場",
   "architect": "常式建築師事務所（張匡逸）",
   "architects": [
@@ -14843,7 +14799,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 665,
+  "id": 663,
   "name": "北港女兒橋",
   "architect": "立建築師事務所",
   "architects": [
@@ -14865,7 +14821,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 666,
+  "id": 664,
   "name": "台南晶英酒店",
   "architect": "Q-LAB 曾永信建築師事務所",
   "architects": [
@@ -14887,7 +14843,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 667,
+  "id": 665,
   "name": "台鐵苗栗車站",
   "architect": "九典聯合建築師事務所",
   "architects": [
@@ -14909,7 +14865,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 668,
+  "id": 666,
   "name": "國立臺東大學圖書資訊館",
   "architect": "陳良全（境向聯合建築師事務所）",
   "architects": [
@@ -14931,7 +14887,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 669,
+  "id": 667,
   "name": "國立臺東大學學生活動中心暨體育館",
   "architect": "境向聯合建築師事務所（陳良全）",
   "architects": [
@@ -14953,7 +14909,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 670,
+  "id": 668,
   "name": "國立臺灣大學卓越研究大樓",
   "architect": "陳信樟建築師事務所",
   "architects": [
@@ -14975,7 +14931,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 671,
+  "id": 669,
   "name": "國立臺灣大學永齡生醫工程館",
   "architect": "潘冀聯合建築師事務所",
   "architects": [
@@ -14997,7 +14953,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 672,
+  "id": 670,
   "name": "國立韓文博物館（국립한글박물관／National Hangeul Museum）",
   "architect": "都市人綜合建築師事務所（종합건축사사무소 도시인，代表韓大進 한대진）",
   "architects": [
@@ -15019,7 +14975,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 673,
+  "id": 671,
   "name": "墨爾本大學設計學院 Melbourne School of Design",
   "architect": "John Wardle Architects（現 Wardle）＋NADAAA",
   "architects": [
@@ -15042,7 +14998,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 674,
+  "id": 672,
   "name": "少少─原始感覺研究室",
   "architect": "曾志偉（自然洋行建築設計團隊）",
   "architects": [
@@ -15064,7 +15020,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 675,
+  "id": 673,
   "name": "層之家",
   "architect": "方瑋、李昀蓁、翁若婷（都市山葵）",
   "architects": [
@@ -15086,7 +15042,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 676,
+  "id": 674,
   "name": "山邑家",
   "architect": "林柏陽、黃聖軒、何岳璟（境衍設計事務所）",
   "architects": [
@@ -15108,7 +15064,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 677,
+  "id": 675,
   "name": "彰化縣立美術館",
   "architect": "黃明威建築師事務所＋喻台生建築師事務所",
   "architects": [
@@ -15131,7 +15087,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 678,
+  "id": 676,
   "name": "新北市土城國民運動中心",
   "architect": "曾永信建築師事務所（Q-LAB）",
   "architects": [
@@ -15153,7 +15109,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 679,
+  "id": 677,
   "name": "新北市蘆洲國民運動中心",
   "architect": "戴嘉惠建築師事務所",
   "architects": [
@@ -15175,7 +15131,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 680,
+  "id": 678,
   "name": "方間雲亭",
   "architect": "王喆、陳柏安、呂思蓉、陳宣名",
   "architects": [
@@ -15200,7 +15156,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 681,
+  "id": 679,
   "name": "日升月恆（無雙）",
   "architect": "高松伸＋宏景聯合建築師事務所",
   "architects": [
@@ -15223,7 +15179,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 682,
+  "id": 680,
   "name": "東北亞貿易塔／POSCO Tower 松島（Northeast Asia Trade Tower, NEATT／포스코타워-송도）",
   "architect": "KPF（Kohn Pedersen Fox）",
   "architects": [
@@ -15245,7 +15201,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 683,
+  "id": 681,
   "name": "東大門設計廣場 DDP（동대문디자인플라자 Dongdaemun Design Plaza）",
   "architect": "Zaha Hadid Architects（札哈·哈蒂）＋三宇綜合建築師事務所（Samoo Architects & Engineers）",
   "architects": [
@@ -15268,7 +15224,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 684,
+  "id": 682,
   "name": "櫻花陵園入口橋與入口服務中心",
   "architect": "田中央聯合建築師事務所（黃聲遠）",
   "architects": [
@@ -15290,7 +15246,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 685,
+  "id": 683,
   "name": "烏來立體停車場",
   "architect": "Q-LAB 曾永信建築師事務所",
   "architects": [
@@ -15312,7 +15268,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 686,
+  "id": 684,
   "name": "無限框景攝影工作室（Mise en Abyme／미장아빔）",
   "architect": "Studio GAON（studio_GAON）",
   "architects": [
@@ -15334,7 +15290,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 687,
+  "id": 685,
   "name": "狹山之森禮拜堂（狭山の森礼拝堂 Sayama Forest Chapel）",
   "architect": "中村拓志＆NAP建築設計事務所（Hiroshi Nakamura & NAP）",
   "architects": [
@@ -15356,7 +15312,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 688,
+  "id": 686,
   "name": "珍珠塔 Prima Pearl",
   "architect": "Disegno Australia",
   "architects": [
@@ -15378,7 +15334,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 689,
+  "id": 687,
   "name": "碼頭圖書館（Library at The Dock）",
   "architect": "Clare Design＋Hayball",
   "architects": [
@@ -15401,7 +15357,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 690,
+  "id": 688,
   "name": "經濟部中台灣創新園區",
   "architect": "九典聯合建築師事務所＋Noiz Architects",
   "architects": [
@@ -15424,7 +15380,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 691,
+  "id": 689,
   "name": "華南銀行總行世貿大樓",
   "architect": "大元聯合建築師事務所",
   "architects": [
@@ -15446,7 +15402,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 692,
+  "id": 690,
   "name": "華山望北茶亭（空中茶屋）",
   "architect": "藤森照信",
   "architects": [
@@ -15468,7 +15424,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 693,
+  "id": 691,
   "name": "萬富國小風雨操場",
   "architect": "常式建築師事務所（張匡逸）",
   "architects": [
@@ -15490,7 +15446,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 694,
+  "id": 692,
   "name": "虎之門之丘森大樓（虎ノ門ヒルズ森タワー Toranomon Hills Mori Tower）",
   "architect": "日本設計",
   "architects": [
@@ -15512,7 +15468,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 695,
+  "id": 693,
   "name": "阿倍野Harukas（あべのハルカス Abeno Harukas）",
   "architect": "竹中工務店（外裝設計監修：西薩・佩里 César Pelli／Pelli Clarke Pelli Architects）",
   "architects": [
@@ -15535,7 +15491,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 696,
+  "id": 694,
   "name": "雲林縣草嶺生態地質國民小學",
   "architect": "郭俊沛建築師事務所",
   "architects": [
@@ -15557,7 +15513,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 697,
+  "id": 695,
   "name": "風厝",
   "architect": "王柏仁（柏林聯合建築師事務所）",
   "architects": [
@@ -15579,7 +15535,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 698,
+  "id": 696,
   "name": "馬公機場計程車鋼棚",
   "architect": "林祺錦（林祺錦建築師事務所）",
   "architects": [
@@ -15601,7 +15557,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 699,
+  "id": 697,
   "name": "高雄展覽館",
   "architect": "COX建築師事務所＋劉培森建築師事務所",
   "architects": [
@@ -15624,7 +15580,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 700,
+  "id": 698,
   "name": "高雄市立圖書館總館",
   "architect": "劉培森建築師事務所",
   "architects": [
@@ -15646,7 +15602,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 701,
+  "id": 699,
   "name": "FKI Tower 全經聯會館（전경련회관）",
   "architect": "Adrian Smith + Gordon Gill Architecture (AS+GG)",
   "architects": [
@@ -15668,7 +15624,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 702,
+  "id": 700,
   "name": "SAN美術館（뮤지엄산／Museum SAN）",
   "architect": "安藤忠雄建築研究所（Tadao Ando Architect & Associates）",
   "architects": [
@@ -15690,7 +15646,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 703,
+  "id": 701,
   "name": "亞洲大學現代美術館",
   "architect": "安藤忠雄建築研究所",
   "architects": [
@@ -15712,7 +15668,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 704,
+  "id": 702,
   "name": "八德中正堂歷史建築",
   "architect": "何黛雯、林雅萍（一元聯合創研）",
   "architects": [
@@ -15734,7 +15690,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 705,
+  "id": 703,
   "name": "北首爾市立美術館（서울시립 북서울미술관／Buk-Seoul Museum of Art）",
   "architect": "Samoo Architects & Engineers（三宇綜合建築師事務所）",
   "architects": [
@@ -15756,7 +15712,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 706,
+  "id": 704,
   "name": "十鼓仁糖文創園區─天空步道與糖蜜三連罐",
   "architect": "葉世宗建築師事務所",
   "architects": [
@@ -15778,7 +15734,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 707,
+  "id": 705,
   "name": "台北文創大樓",
   "architect": "伊東豊雄建築事務所＋大矩聯合建築師事務所",
   "architects": [
@@ -15801,7 +15757,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 708,
+  "id": 706,
   "name": "台南一中體育館",
   "architect": "曾柏庭（Q-LAB）",
   "architects": [
@@ -15823,7 +15779,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 709,
+  "id": 707,
   "name": "國立台灣大學社會科學院",
   "architect": "伊東豊雄建築設計事務所＋宗邁建築師事務所",
   "architects": [
@@ -15846,7 +15802,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 710,
+  "id": 708,
   "name": "國立現代美術館首爾館（국립현대미술관 서울／MMCA Seoul）",
   "architect": "閔賢俊 Hyunjun Mihn＋MPART Architects＋Siaplan",
   "architects": [
@@ -15869,7 +15825,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 711,
+  "id": 709,
   "name": "國立臺灣博物館南門館",
   "architect": "臺灣總督府專賣局臺北南門工場（1899年建，原建築）；修復再利用，無單一當代設計建築師可查",
   "architects": [
@@ -15891,7 +15847,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 712,
+  "id": 710,
   "name": "坡州Heyri劇場（헤이리 극장 / Heyri Theater）",
   "architect": "BCHO Partners（趙炳秀 조병수）",
   "architects": [
@@ -15913,7 +15869,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 713,
+  "id": 711,
   "name": "大溪老茶廠",
   "architect": "曾志偉（自然洋行建築設計團隊）",
   "architects": [
@@ -15935,7 +15891,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 714,
+  "id": 712,
   "name": "大阪Grand Front（グランフロント大阪 Grand Front Osaka）",
   "architect": "日建設計＋三菱地所設計＋NTTファシリティーズ",
   "architects": [
@@ -15959,7 +15915,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 715,
+  "id": 713,
   "name": "幾米廣場",
   "architect": "田中央聯合建築師事務所（黃聲遠）＋幾米",
   "architects": [
@@ -15981,7 +15937,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 716,
+  "id": 714,
   "name": "徑。鹽埕埔",
   "architect": "劉崇聖、吳龍傑、辜達齊（寬和建築師事務所）",
   "architects": [
@@ -16003,7 +15959,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 717,
+  "id": 715,
   "name": "承億文旅台中鳥日子（原址現為橙居旅館）",
   "architect": "楓川秀雅建築室內研究室（楊秀川、高雅楓）",
   "architects": [
@@ -16025,7 +15981,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 718,
+  "id": 716,
   "name": "東京站八重洲口大屋根（グランルーフ GranRoof）",
   "architect": "日建設計＋JR東日本建築設計（設計建築師 Helmut Jahn／JAHN）",
   "architects": [
@@ -16049,7 +16005,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 719,
+  "id": 717,
   "name": "桃園國際機場第一航廈改善工程",
   "architect": "許宗熙建築師事務所＋團紀彦建築設計事務所",
   "architects": [
@@ -16072,7 +16028,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 720,
+  "id": 718,
   "name": "清河大樓（청하빌딩／Chungha Building）",
   "architect": "MVRDV",
   "architects": [
@@ -16094,7 +16050,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 721,
+  "id": 719,
   "name": "琵琶湖畔酒店 Setre Marina（セトレ マリーナびわ湖 SETRE MARINA BIWAKO）",
   "architect": "芦澤竜一建築設計事務所（芦澤竜一、城田研吾）",
   "architects": [
@@ -16116,7 +16072,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 722,
+  "id": 720,
   "name": "百揚大樓（遠東板橋百揚大樓）",
   "architect": "大元聯合建築師事務所",
   "architects": [
@@ -16138,7 +16094,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 723,
+  "id": 721,
   "name": "秋田縣立美術館（秋田県立美術館）",
   "architect": "安藤忠雄建築研究所",
   "architects": [
@@ -16160,7 +16116,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 724,
+  "id": 722,
   "name": "緞帶教堂（リボンチャペル Ribbon Chapel）",
   "architect": "中村拓志＆NAP建築設計事務所",
   "architects": [
@@ -16182,7 +16138,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 725,
+  "id": 723,
   "name": "華山森文茶庵",
   "architect": "藤森照信",
   "architects": [
@@ -16204,7 +16160,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 726,
+  "id": 724,
   "name": "阿里山國家風景區觸口遊客暨行政中心",
   "architect": "立建築師事務所",
   "architects": [
@@ -16226,7 +16182,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 727,
+  "id": 725,
   "name": "雲林縣虎尾國中校舍重建",
   "architect": "吳建志賴人碩聯合建築師事務所",
   "architects": [
@@ -16248,7 +16204,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 728,
+  "id": 726,
   "name": "雲林農博公園（雲林農博生態園區）",
   "architect": "大藏聯合建築師事務所",
   "architects": [
@@ -16270,7 +16226,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 729,
+  "id": 727,
   "name": "龍潭湖風景特定區景觀公廁",
   "architect": "常式建築師事務所（張匡逸）",
   "architects": [
@@ -16292,7 +16248,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 730,
+  "id": 728,
   "name": "JP Tower 東京（JPタワー／KITTE丸の内）",
   "architect": "三菱地所設計（提携建築家：Helmut Jahn）",
   "architects": [
@@ -16315,7 +16271,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 731,
+  "id": 729,
   "name": "Pacific Ocean野房子",
   "architect": "王柏仁（柏林聯合建築師事務所）",
   "architects": [
@@ -16337,7 +16293,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 732,
+  "id": 730,
   "name": "RMIT 設計樞紐（RMIT Design Hub）",
   "architect": "Sean Godsell Architects＋Peddle Thorp Architects",
   "architects": [
@@ -16360,7 +16316,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 733,
+  "id": 731,
   "name": "RMIT史旺斯頓學術大樓 RMIT Swanston Academic Building",
   "architect": "Lyons Architects（Lyons，主持建築師Carey Lyon）",
   "architects": [
@@ -16382,7 +16338,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 734,
+  "id": 732,
   "name": "SK幸福分享財團總部 The Happiness Foundation (행복나눔재단 사옥)",
   "architect": "THE_SYSTEM LAB（金燦中 Chanjoong Kim）",
   "architects": [
@@ -16404,7 +16360,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 735,
+  "id": 733,
   "name": "三星大義路農舍增建工程",
   "architect": "賴人碩、吳建志、黃頌文（賴人碩建築師事務所）",
   "architects": [
@@ -16426,7 +16382,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 736,
+  "id": 734,
   "name": "中鋼集團總部大樓",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
@@ -16448,7 +16404,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 737,
+  "id": 735,
   "name": "台中市議會大樓",
   "architect": "Weber+Hofer（韋伯＋侯佛）＋劉培森建築師事務所",
   "architects": [
@@ -16471,7 +16427,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 738,
+  "id": 736,
   "name": "國立公共資訊圖書館",
   "architect": "潘冀聯合建築師事務所",
   "architects": [
@@ -16493,7 +16449,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 739,
+  "id": 737,
   "name": "國立清華大學校友體育館",
   "architect": "立建築師事務所",
   "architects": [
@@ -16515,7 +16471,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 740,
+  "id": 738,
   "name": "國際畫廊K3（국제갤러리／Kukje Gallery K3）",
   "architect": "SO-IL（Florian Idenburg、Jing Liu）",
   "architects": [
@@ -16537,7 +16493,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 741,
+  "id": 739,
   "name": "大東文化藝術中心",
   "architect": "MAYU architects（張瑪龍陳玉霖）＋de Architekten Cie",
   "architects": [
@@ -16560,7 +16516,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 742,
+  "id": 740,
   "name": "大洋畫廊與住宅（대양 갤러리 하우스／Daeyang Gallery and House）",
   "architect": "Steven Holl Architects（在地建築師：E.rae Architects）",
   "architects": [
@@ -16583,7 +16539,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 743,
+  "id": 741,
   "name": "將捷國際商業大樓",
   "architect": "Q-LAB 曾永信建築師事務所＋林長勳聯合建築師事務所",
   "architects": [
@@ -16606,7 +16562,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 744,
+  "id": 742,
   "name": "惠友原見築",
   "architect": "原廣司＋張景堯建築師事務所",
   "architects": [
@@ -16629,7 +16585,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 745,
+  "id": 743,
   "name": "新北市立新莊國民運動中心",
   "architect": "竹間聯合建築師事務所（簡學義）",
   "architects": [
@@ -16651,7 +16607,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 746,
+  "id": 744,
   "name": "東京晴空塔（東京スカイツリー）",
   "architect": "日建設計",
   "architects": [
@@ -16673,7 +16629,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 747,
+  "id": 745,
   "name": "松園藝術中心 Songwon Art Center (송원아트센터)",
   "architect": "Mass Studies（趙敏碩、朴起秀）",
   "architects": [
@@ -16695,7 +16651,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 748,
+  "id": 746,
   "name": "法鼓山農禪寺水月道場",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
@@ -16717,7 +16673,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 749,
+  "id": 747,
   "name": "淺草文化觀光中心（浅草文化観光センター）",
   "architect": "隈研吾建築都市設計事務所",
   "architects": [
@@ -16739,7 +16695,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 750,
+  "id": 748,
   "name": "羅東文化工場",
   "architect": "黃聲遠（田中央聯合建築師事務所）",
   "architects": [
@@ -16761,7 +16717,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 751,
+  "id": 749,
   "name": "臺灣客家文化館",
   "architect": "劉培森建築師事務所＋日本竹中工務店",
   "architects": [
@@ -16784,7 +16740,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 752,
+  "id": 750,
   "name": "華山1914千層野台",
   "architect": "邱文傑建築師事務所",
   "architects": [
@@ -16806,7 +16762,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 753,
+  "id": 751,
   "name": "遠東板橋大遠百（Mega City）",
   "architect": "黑川紀章建築都市設計事務所＋姚仁喜｜大元建築工場",
   "architects": [
@@ -16829,7 +16785,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 754,
+  "id": 752,
   "name": "里院",
   "architect": "陳書毅、李秀秀（里埕設計工坊）",
   "architects": [
@@ -16851,7 +16807,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 755,
+  "id": 753,
   "name": "陳桑民宿",
   "architect": "趙元鴻（大山空間設計）",
   "architects": [
@@ -16873,7 +16829,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 756,
+  "id": 754,
   "name": "首爾市廳新館（서울특별시청 신청사／Seoul New City Hall）",
   "architect": "iArc Architects（柳杰 Kerl Yoo）",
   "architects": [
@@ -16895,7 +16851,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 757,
+  "id": 755,
   "name": "首爾漢城百濟博物館（한성백제박물관 Seoul Baekje Museum）",
   "architect": "금성종합건축사사무소（G.S Architects & Associates）",
   "architects": [
@@ -16917,7 +16873,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 758,
+  "id": 756,
   "name": "GT東塔（GT Tower East／서초 가락타워 이스트，GT타워 이스트）",
   "architect": "ArchitectenConsort（Peter Couwenbergh、Edgar Bosman）",
   "architects": [
@@ -16939,7 +16895,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 759,
+  "id": 757,
   "name": "Heyri白塊藝廊（아트센터 화이트블럭 / White Block Gallery）",
   "architect": "SsD（Jinhee Park＋John Hong）",
   "architects": [
@@ -16961,7 +16917,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 760,
+  "id": 758,
   "name": "JR博多城（JR博多シティ JR Hakata City）",
   "architect": "三菱地所設計＋JR九州コンサルタンツ（博多駅開発設計共同企業体）",
   "architects": [
@@ -16984,7 +16940,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 761,
+  "id": 759,
   "name": "NA住宅（House NA）",
   "architect": "藤本壯介（藤本壯介建築設計事務所）",
   "architects": [
@@ -17006,7 +16962,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 762,
+  "id": 760,
   "name": "三光島 Some Sevit（세빛섬 Sebitseom／Seoul Floating Islands）",
   "architect": "해안건축 Haeahn Architecture＋H Architecture",
   "architects": [
@@ -17029,7 +16985,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 763,
+  "id": 761,
   "name": "今治市伊東豊雄建築博物館（今治市伊東豊雄建築ミュージアム Toyo Ito Museum of Architecture, Imabari）",
   "architect": "伊東豊雄建築設計事務所（伊東豊雄）",
   "architects": [
@@ -17051,7 +17007,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 764,
+  "id": 762,
   "name": "光之美術館（安藤忠雄 光の美術館）",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
@@ -17073,7 +17029,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 765,
+  "id": 763,
   "name": "台北世貿廣場（台北世界貿易中心廣場）",
   "architect": "伊東豊雄建築設計事務所（景觀設計）",
   "architects": [
@@ -17095,7 +17051,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 766,
+  "id": 764,
   "name": "名古屋市科學館新館（名古屋市科学館）",
   "architect": "日建設計",
   "architects": [
@@ -17117,7 +17073,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 767,
+  "id": 765,
   "name": "向山行政暨遊客中心",
   "architect": "團紀彥",
   "architects": [
@@ -17139,7 +17095,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 768,
+  "id": 766,
   "name": "員山機堡戰爭地景博物館",
   "architect": "田中央聯合建築師事務所（黃聲遠）",
   "architects": [
@@ -17161,7 +17117,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 769,
+  "id": 767,
   "name": "喆霖公寓",
   "architect": "吳聲明（十禾設計）",
   "architects": [
@@ -17183,7 +17139,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 770,
+  "id": 768,
   "name": "國立成功大學綠色魔法學校（孫運璿綠建築研究大樓）",
   "architect": "石昭永建築師事務所＋林憲德教授",
   "architects": [
@@ -17205,7 +17161,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 771,
+  "id": 769,
   "name": "國立臺灣歷史博物館",
   "architect": "竹間聯合建築師事務所（簡學義）",
   "architects": [
@@ -17227,7 +17183,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 772,
+  "id": 770,
   "name": "天街樓井",
   "architect": "李文勝（李文勝建築師事務所）",
   "architects": [
@@ -17249,7 +17205,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 773,
+  "id": 771,
   "name": "新北市林口區頭湖國民小學",
   "architect": "石昭永建築師事務所",
   "architects": [
@@ -17271,7 +17227,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 774,
+  "id": 772,
   "name": "日立車站（日立駅／Hitachi Station）",
   "architect": "妹島和世建築設計事務所（設計監修）＋ジェイアール東日本建築設計事務所（設計）",
   "architects": [
@@ -17294,7 +17250,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 775,
+  "id": 773,
   "name": "星巴克太宰府天滿宮表參道店（スターバックスコーヒー太宰府天満宮表参道店）",
   "architect": "隈研吾建築都市設計事務所",
   "architects": [
@@ -17316,7 +17272,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 776,
+  "id": 774,
   "name": "武藏野Place（武蔵野プレイス Musashino Place）",
   "architect": "川原田康子＋比嘉武彥／kw+hg建築師事務所",
   "architects": [
@@ -17338,7 +17294,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 777,
+  "id": 775,
   "name": "毛屋",
   "architect": "毛森江建築工作室",
   "architects": [
@@ -17360,7 +17316,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 778,
+  "id": 776,
   "name": "海葵 Anemone",
   "architect": "Dwayne Oyler、吳嘉華（Oyler Wu Collaborative）",
   "architects": [
@@ -17382,7 +17338,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 779,
+  "id": 777,
   "name": "清溝社區活動中心",
   "architect": "常式建築師事務所（張匡逸）",
   "architects": [
@@ -17404,7 +17360,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 780,
+  "id": 778,
   "name": "空心磚計畫",
   "architect": "楊秀川（楓川秀雅建築室內研究室）",
   "architects": [
@@ -17426,7 +17382,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 781,
+  "id": 779,
   "name": "苗北藝文中心",
   "architect": "聯成聯合建築師事務所",
   "architects": [
@@ -17448,7 +17404,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 782,
+  "id": 780,
   "name": "華山觀止虫二行館",
   "architect": "楓川秀雅建築室內研究室（楊秀川、高雅楓）＋次方論意識建築創作室（陳建宏）",
   "architects": [
@@ -17471,7 +17427,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 783,
+  "id": 781,
   "name": "輕井澤千住博美術館（軽井沢千住博美術館／Hiroshi Senju Museum Karuizawa）",
   "architect": "西澤立衛建築設計事務所",
   "architects": [
@@ -17493,7 +17449,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 784,
+  "id": 782,
   "name": "鈴木大拙館（鈴木大拙館 D.T. Suzuki Museum）",
   "architect": "谷口吉生（谷口建築設計研究所）",
   "architects": [
@@ -17515,7 +17471,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 785,
+  "id": 783,
   "name": "AAMI 公園體育場 AAMI Park",
   "architect": "Cox Architecture（COX）",
   "architects": [
@@ -17537,7 +17493,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 786,
+  "id": 784,
   "name": "Haesley Nine Bridges 會所（해슬리 나인브릿지 클럽하우스／Haesley Nine Bridges Golf Clubhouse）",
   "architect": "坂茂建築設計（Shigeru Ban Architects；共同設計：KACI International／尹京植）",
   "architects": [
@@ -17560,7 +17516,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 787,
+  "id": 785,
   "name": "Plastic (Bag) Architecture",
   "architect": "陳志昇（陳志昇工作室）",
   "architects": [
@@ -17582,7 +17538,7 @@
   "source_confidence": "partial"
  },
  {
-  "id": 788,
+  "id": 786,
   "name": "三菱一號館美術館（三菱一号館美術館）",
   "architect": "三菱地所設計（原設計：Josiah Conder）",
   "architects": [
@@ -17604,7 +17560,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 789,
+  "id": 787,
   "name": "國立臺灣大學博雅教學館",
   "architect": "境向聯合建築師事務所（蔡元良）",
   "architects": [
@@ -17626,7 +17582,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 790,
+  "id": 788,
   "name": "國立臺灣大學藥學專業學院水森館（藥物科技大樓）",
   "architect": "羅興華建築師事務所等四家事務所共同捐贈設計監造（其他三家待確認）",
   "architects": [
@@ -17648,7 +17604,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 791,
+  "id": 789,
   "name": "宜蘭縣政中心林宅",
   "architect": "常式建築師事務所（張匡逸）",
   "architects": [
@@ -17670,7 +17626,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 792,
+  "id": 790,
   "name": "惠友遠見商辦大樓",
   "architect": "原廣司＋戴育澤",
   "architects": [
@@ -17693,7 +17649,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 793,
+  "id": 791,
   "name": "愛茉莉太平洋研發中心（아모레퍼시픽 기술연구원 미지움／Amore Pacific Research & Design Center）",
   "architect": "Álvaro Siza＋Carlos Castanheira＋Kim Jong Kyu（金鍾奎，M.A.R.U.）",
   "architects": [
@@ -17717,7 +17673,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 794,
+  "id": 792,
   "name": "收摺盒",
   "architect": "梁豫漳、蔡大仁、吳明杰（禾磊建築）",
   "architects": [
@@ -17739,7 +17695,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 795,
+  "id": 793,
   "name": "東京公寓（東京アパートメント Tokyo Apartment）",
   "architect": "藤本壯介（藤本壯介建築設計事務所）",
   "architects": [
@@ -17761,7 +17717,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 796,
+  "id": 794,
   "name": "武藏野美術大學美術館・圖書館（武蔵野美術大学美術館・図書館 Musashino Art University Museum & Library）",
   "architect": "藤本壯介（藤本壯介建築設計事務所）",
   "architects": [
@@ -17783,7 +17739,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 797,
+  "id": 795,
   "name": "澎湖生活博物館",
   "architect": "林獻瑞建築師事務所",
   "architects": [
@@ -17805,7 +17761,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 798,
+  "id": 796,
   "name": "白鷺灣二期 The Carefree Bay",
   "architect": "張景堯建築師事務所＋許錦榮建築師事務所",
   "architects": [
@@ -17828,7 +17784,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 799,
+  "id": 797,
   "name": "臺北市立美術館南進門（南向入口增建）",
   "architect": "竹間聯合建築師事務所（簡學義）",
   "architects": [
@@ -17850,7 +17806,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 800,
+  "id": 798,
   "name": "臺灣大道市政大樓",
   "architect": "Weber+Hofer（韋伯＋侯佛）＋劉培森建築師事務所",
   "architects": [
@@ -17873,7 +17829,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 801,
+  "id": 799,
   "name": "蘭陽博物館",
   "architect": "姚仁喜｜大元聯合建築師事務所（概念由孫德鴻＋姚仁喜共同提出）",
   "architects": [
@@ -17896,7 +17852,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 802,
+  "id": 800,
   "name": "豐島美術館（豊島美術館 Teshima Art Museum）",
   "architect": "西澤立衛建築設計事務所＋內藤禮",
   "architects": [
@@ -17918,7 +17874,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 803,
+  "id": 801,
   "name": "高雄市立圖書館小港分館",
   "architect": "趙建銘建築師事務所",
   "architects": [
@@ -17940,7 +17896,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 804,
+  "id": 802,
   "name": "五峰旗風景特定區景觀公廁",
   "architect": "常式建築師事務所（張匡逸）",
   "architects": [
@@ -17962,7 +17918,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 805,
+  "id": 803,
   "name": "先得月",
   "architect": "朱弘楠（金以容建築師事務所）",
   "architects": [
@@ -17984,7 +17940,7 @@
   "source_confidence": "verified"
  },
  {
-  "id": 806,
+  "id": 804,
   "name": "八錢鍋物料理",
   "architect": "毛森江建築工作室",
   "architects": [
@@ -18006,7 +17962,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 807,
+  "id": 805,
   "name": "國立臺灣大學天文數學館",
   "architect": "仲澤還建築師事務所",
   "architects": [
@@ -18028,7 +17984,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 808,
+  "id": 806,
   "name": "國立臺灣大學法律學院霖澤館",
   "architect": "華業（薛昭信）建築師事務所（景觀設計：夏漢明）",
   "architects": [
@@ -18050,7 +18006,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 809,
+  "id": 807,
   "name": "坡州Mimesis美術館（미메시스 아트 뮤지엄／Mimesis Art Museum）",
   "architect": "Álvaro Siza＋Castanheira & Bastai Arquitectos Associados（Carlos Castanheira）＋Jun Sung Kim（金俊成）",
   "architects": [
@@ -18074,7 +18030,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 810,
+  "id": 808,
   "name": "基督救恩之光教會（台中救恩堂）",
   "architect": "立建築師事務所",
   "architects": [
@@ -18096,7 +18052,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 811,
+  "id": 809,
   "name": "墨爾本演奏中心 Melbourne Recital Centre",
   "architect": "Ashton Raggatt McDougall（ARM Architecture）",
   "architects": [
@@ -18118,7 +18074,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 812,
+  "id": 810,
   "name": "座・高圓寺（座・高円寺 ZA-KOENJI Public Theatre）",
   "architect": "伊東豊雄建築設計事務所（伊東豊雄）",
   "architects": [
@@ -18140,7 +18096,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 813,
+  "id": 811,
   "name": "忠泰華漾",
   "architect": "青木淳建築計画事務所（全案規劃）＋王克誠建築師事務所（建築設計）",
   "architects": [
@@ -18163,7 +18119,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 814,
+  "id": 812,
   "name": "根津美術館（根津美術館 Nezu Museum）",
   "architect": "隈研吾建築都市設計事務所",
   "architects": [
@@ -18185,7 +18141,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 815,
+  "id": 813,
   "name": "盤浦大橋月光彩虹噴泉（반포대교 달빛무지개분수）",
   "architect": "首爾特別市（漢江文藝復興計畫）",
   "architects": [
@@ -18207,7 +18163,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 816,
+  "id": 814,
   "name": "祐天寺連結住棟（祐天寺アパートメント Yutenji Apartments）",
   "architect": "北山恒＋architecture WORKSHOP",
   "architects": [
@@ -18229,7 +18185,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 817,
+  "id": 815,
   "name": "臺中市圓滿戶外劇場",
   "architect": "渡邊誠＋楊瑞禎建築師事務所",
   "architects": [
@@ -18252,7 +18208,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 818,
+  "id": 816,
   "name": "花蓮新城托兒所（新城鄉立幼兒園）",
   "architect": "林祺錦建築師事務所＋柏林設計（王柏仁）",
   "architects": [
@@ -18275,7 +18231,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 819,
+  "id": 817,
   "name": "雲林縣勞工育樂中心（現鵝媽媽鵝童樂園）",
   "architect": "立建築師事務所",
   "architects": [
@@ -18297,7 +18253,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 820,
+  "id": 818,
   "name": "高雄國家體育場（世運主場館）",
   "architect": "伊東豊雄建築設計事務所／竹中工務店／劉培森建築師事務所",
   "architects": [
@@ -18321,7 +18277,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 821,
+  "id": 819,
   "name": "N住宅（House N）",
   "architect": "藤本壯介（藤本壯介建築設計事務所）",
   "architects": [
@@ -18343,7 +18299,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 822,
+  "id": 820,
   "name": "三星瑞草大樓／三星城（서초 삼성타운 Samsung Town Seocho）",
   "architect": "KPF（Kohn Pedersen Fox）＋삼우종합건축사사무소 SAMOO Architects & Engineers",
   "architects": [
@@ -18366,7 +18322,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 823,
+  "id": 821,
   "name": "十和田市現代美術館（十和田市現代美術館／Towada Art Center）",
   "architect": "西澤立衛建築設計事務所",
   "architects": [
@@ -18388,7 +18344,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 824,
+  "id": 822,
   "name": "國立海洋科技博物館潮境海洋研究中心",
   "architect": "竹間聯合建築師事務所（簡學義）",
   "architects": [
@@ -18410,7 +18366,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 825,
+  "id": 823,
   "name": "慶和橋津梅棧道",
   "architect": "田中央聯合建築師事務所（黃聲遠）",
   "architects": [
@@ -18432,7 +18388,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 826,
+  "id": 824,
   "name": "曼谷藝術文化中心（Bangkok Art and Culture Centre）",
   "architect": "Robert G. Boughey and Associates",
   "architects": [
@@ -18454,7 +18410,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 827,
+  "id": 825,
   "name": "東京大學福武堂（東京大学情報学環・福武ホール Fukutake Hall）",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
@@ -18476,7 +18432,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 828,
+  "id": 826,
   "name": "梨花女子大學ECC校園複合設施（이화여자대학교 ECC／Ewha Campus Complex）",
   "architect": "Dominique Perrault Architecture＋Baum Architects",
   "architects": [
@@ -18499,7 +18455,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 829,
+  "id": 827,
   "name": "泰安連雲接雲樓",
   "architect": "李天鐸建築師事務所",
   "architects": [
@@ -18521,7 +18477,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 830,
+  "id": 828,
   "name": "湖林藝術中心（호림아트센터／Horim Art Center，含湖林博物館新沙分館）",
   "architect": "Tehje Architecture 테제건축사사무소（유태용 Tae-yong Yoo、이정학 Jeong-hak Lee）",
   "architects": [
@@ -18543,7 +18499,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 831,
+  "id": 829,
   "name": "神奈川工科大學KAIT工房（神奈川工科大学KAIT工房 KAIT Workshop）",
   "architect": "石上純也建築設計事務所（石上純也）",
   "architects": [
@@ -18565,7 +18521,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 832,
+  "id": 830,
   "name": "精品摩納哥大樓 Boutique Monaco（부띠크모나코／Missing Matrix）",
   "architect": "Mass Studies（趙敏碩 Minsuk Cho）",
   "architects": [
@@ -18587,7 +18543,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 833,
+  "id": 831,
   "name": "紙教堂 Paper Dome（新故鄉見學園區）",
   "architect": "坂茂建築設計",
   "architects": [
@@ -18609,7 +18565,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 834,
+  "id": 832,
   "name": "都市蜂巢 Urban Hive（어반하이브）",
   "architect": "ARCHIUM 아르키움（主持建築師 김인철 Kim In-cheurl）",
   "architects": [
@@ -18631,7 +18587,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 835,
+  "id": 833,
   "name": "高雄捷運美麗島站（R10/O5）",
   "architect": "高松伸",
   "architects": [
@@ -18653,7 +18609,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 836,
+  "id": 834,
   "name": "𠲍𠲍噹森林",
   "architect": "田中央聯合建築師事務所（黃聲遠）",
   "architects": [
@@ -18675,7 +18631,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 837,
+  "id": 835,
   "name": "21_21 DESIGN SIGHT（21_21デザインサイト）",
   "architect": "安藤忠雄（安藤忠雄建築研究所＋日建設計）",
   "architects": [
@@ -18698,7 +18654,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 838,
+  "id": 836,
   "name": "Ann Demeulemeester 首爾店（앤 드뮐미스터 숍／Ann Demeulemeester Shop Seoul）",
   "architect": "Mass Studies 매스스터디스（趙敏碩 조민석 Cho Minsuk＋박기수 Kisu Park）",
   "architects": [
@@ -18720,7 +18676,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 839,
+  "id": 837,
   "name": "KT&G想像庭院弘大（KT&G 상상마당 홍대／KT&G Sangsangmadang Hongdae）",
   "architect": "배대용 Bae Dae-yong（僅Lonely Planet記載，待確認）",
   "architects": [
@@ -18742,7 +18698,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 840,
+  "id": 838,
   "name": "代官山 sarugaku 商業設施（sarugaku）",
   "architect": "平田晃久建築設計事務所＋吉原美比古建築設計事務所",
   "architects": [
@@ -18765,7 +18721,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 841,
+  "id": 839,
   "name": "南瀛天文教育園區天文觀測館",
   "architect": "立建築師事務所",
   "architects": [
@@ -18787,7 +18743,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 842,
+  "id": 840,
   "name": "國家人權博物館白色恐怖景美紀念園區入口意象（禁錮與解放）",
   "architect": "竹間聯合建築師事務所（簡學義）",
   "architects": [
@@ -18809,7 +18765,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 843,
+  "id": 841,
   "name": "國立新美術館（国立新美術館）",
   "architect": "黑川紀章（黑川紀章建築都市設計事務所）＋日本設計",
   "architects": [
@@ -18832,7 +18788,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 844,
+  "id": 842,
   "name": "國立臺灣大學明達館（電機四館）",
   "architect": "吳瑞榮建築師事務所（吳瑞榮建築師）",
   "architects": [
@@ -18854,7 +18810,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 845,
+  "id": 843,
   "name": "多摩美術大學圖書館（多摩美術大学図書館 Tama Art University Library）",
   "architect": "伊東豊雄建築設計事務所（伊東豊雄）",
   "architects": [
@@ -18876,7 +18832,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 846,
+  "id": 844,
   "name": "尼可拉斯・G・海耶克中心（ニコラス・G・ハイエックセンター）",
   "architect": "坂茂建築設計",
   "architects": [
@@ -18898,7 +18854,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 847,
+  "id": 845,
   "name": "沖繩縣立博物館・美術館（沖縄県立博物館・美術館）",
   "architect": "石本建築事務所・二基建築設計室設計共同體",
   "architects": [
@@ -18921,7 +18877,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 848,
+  "id": 846,
   "name": "五反田的住宅（五反田の住宅 House in Gotanda）",
   "architect": "長谷川豪建築設計事務所（長谷川豪、能作淳平 Go Hasegawa and Associates）",
   "architects": [
@@ -18943,7 +18899,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 849,
+  "id": 847,
   "name": "南十字車站 Southern Cross Station",
   "architect": "Grimshaw Architects（Nicholas Grimshaw）＋Jackson Architecture",
   "architects": [
@@ -18966,7 +18922,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 850,
+  "id": 848,
   "name": "台灣高速鐵路新竹站",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
@@ -18988,7 +18944,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 851,
+  "id": 849,
   "name": "墨爾本板球場（Melbourne Cricket Ground, MCG）",
   "architect": "北看台：COX Architecture、Jackson Architecture、Tompkins Shaw and Evans、Populous、Hassell（MCG5聯盟）",
   "architects": [
@@ -19014,7 +18970,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 852,
+  "id": 850,
   "name": "安養亭（안양파빌리온／Anyang Pavilion，舊稱Álvaro Siza Hall）",
   "architect": "Álvaro Siza＋Carlos Castanheira＋Jun Sung Kim（金俊成）",
   "architects": [
@@ -19038,7 +18994,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 853,
+  "id": 851,
   "name": "安養峰展望塔（안양전망대／Anyang Peak）",
   "architect": "MVRDV＋Naru Architecture",
   "architects": [
@@ -19061,7 +19017,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 854,
+  "id": 852,
   "name": "尤里卡大廈 Eureka Tower",
   "architect": "Fender Katsalidis Architects（Nonda Katsalidis）",
   "architects": [
@@ -19083,7 +19039,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 855,
+  "id": 853,
   "name": "弘益大學弘文館（홍익대학교 홍문관／Hongmun Hall, Hongik University）",
   "architect": "設計者公開資料未具名（校方英文校報載為三位弘益大學畢業設計者共同設計，姓名待確認）",
   "architects": [
@@ -19105,7 +19061,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 856,
+  "id": 854,
   "name": "成蹊大學資訊圖書館（成蹊大学情報図書館）",
   "architect": "坂茂建築設計＋三菱地所設計",
   "architects": [
@@ -19128,7 +19084,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 857,
+  "id": 855,
   "name": "桝屋本店（桝屋本店 Masuya / Showroom H）",
   "architect": "平田晃久建築設計事務所",
   "architects": [
@@ -19150,7 +19106,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 858,
+  "id": 856,
   "name": "橫須賀美術館（横須賀美術館 Yokosuka Museum of Art）",
   "architect": "山本理顯設計工場",
   "architects": [
@@ -19172,7 +19128,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 859,
+  "id": 857,
   "name": "直島渡輪航站（海の駅「なおしま」／直島フェリーターミナル Naoshima Ferry Terminal）",
   "architect": "SANAA（妹島和世＋西沢立衛）",
   "architects": [
@@ -19194,7 +19150,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 860,
+  "id": 858,
   "name": "表參道之丘（表参道ヒルズ）",
   "architect": "安藤忠雄（安藤忠雄建築研究所）＋森ビル",
   "architects": [
@@ -19216,7 +19172,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 861,
+  "id": 859,
   "name": "青森縣立美術館（青森県立美術館）",
   "architect": "青木淳建築計画事務所",
   "architects": [
@@ -19238,7 +19194,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 862,
+  "id": 860,
   "name": "Tangent 大樓／現代產業開發總部立面（아이파크타워／Tangent Façade, Hyundai Development Company Headquarters）",
   "architect": "Studio Libeskind（Daniel Libeskind，立面設計；建築師 of record：Himma Architecture）",
   "architects": [
@@ -19261,7 +19217,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 863,
+  "id": 861,
   "name": "中部國際機場第1航廈（中部国際空港セントレア旅客ターミナル）",
   "architect": "日建設計",
   "architects": [
@@ -19283,7 +19239,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 864,
+  "id": 862,
   "name": "九州國立博物館（九州国立博物館 Kyushu National Museum）",
   "architect": "菊竹清訓建築設計事務所＋久米設計",
   "architects": [
@@ -19306,7 +19262,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 865,
+  "id": 863,
   "name": "住宅與工作室 Bow-Wow（House & Atelier Bow-Wow）",
   "architect": "塚本由晴＋貝島桃代（Atelier Bow-Wow）",
   "architects": [
@@ -19328,7 +19284,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 866,
+  "id": 864,
   "name": "國立中央博物館（국립중앙박물관／National Museum of Korea）",
   "architect": "Junglim Architecture（正林建築）",
   "architects": [
@@ -19350,7 +19306,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 867,
+  "id": 865,
   "name": "坡州市立中央圖書館（파주중앙도서관）",
   "architect": "待確認（2002年設計競圖，公開來源未載設計單位）",
   "architects": [
@@ -19372,7 +19328,7 @@
   "source_confidence": "中（官網確認地址/規模、新聞確認開館年；建築師未查得）"
  },
  {
-  "id": 868,
+  "id": 866,
   "name": "宏盛帝寶（仁愛帝寶）",
   "architect": "丹下健三＋三大聯合建築師事務所",
   "architects": [
@@ -19395,7 +19351,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 869,
+  "id": 867,
   "name": "島城中央公園 Grin Grin（アイランドシティ中央公園ぐりんぐりん）",
   "architect": "伊東豊雄建築設計事務所（伊東豊雄）",
   "architects": [
@@ -19417,7 +19373,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 870,
+  "id": 868,
   "name": "森山邸（森山邸 Moriyama House）",
   "architect": "西澤立衛建築設計事務所（西澤立衛）",
   "architects": [
@@ -19439,7 +19395,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 871,
+  "id": 869,
   "name": "毛鏗",
   "architect": "毛森江建築工作室",
   "architects": [
@@ -19461,7 +19417,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 872,
+  "id": 870,
   "name": "清溪川復原（청계천）",
   "architect": "首爾特別市；清溪廣場 Mikyoung Kim Design，第一區 SeoAhn Total Landscape",
   "architects": [
@@ -19485,7 +19441,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 873,
+  "id": 871,
   "name": "長崎縣美術館（長崎県美術館）",
   "architect": "隈研吾建築都市設計事務所＋日本設計",
   "architects": [
@@ -19508,7 +19464,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 874,
+  "id": 872,
   "name": "首爾大學美術館MoA（서울대학교미술관 Seoul National University Museum of Art）",
   "architect": "OMA（Rem Koolhaas）；在地建築師：삼우종합건축 SAMOO",
   "architects": [
@@ -19531,7 +19487,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 875,
+  "id": 873,
   "name": "黑面琵鷺生態展示館",
   "architect": "立建築師事務所",
   "architects": [
@@ -19553,7 +19509,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 876,
+  "id": 874,
   "name": "Galleria 百貨名品館 WEST（Galleria Department Store Luxury Hall WEST／갤러리아백화점 명품관 WEST）",
   "architect": "UNStudio（Ben van Berkel＋Caroline Bos）",
   "architects": [
@@ -19575,7 +19531,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 877,
+  "id": 875,
   "name": "Leeum三星美術館 Museum 1（리움미술관 Museum 1／Leeum, Samsung Museum of Art Museum 1）",
   "architect": "Mario Botta（馬里奧·博塔）＋三宇綜合建築師事務所（SAMOO Architects & Engineers，韓國合作設計）",
   "architects": [
@@ -19598,7 +19554,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 878,
+  "id": 876,
   "name": "Leeum三星美術館 Museum 2（리움미술관 Museum 2／Leeum, Samsung Museum of Art Museum 2）",
   "architect": "Jean Nouvel（讓·努維爾）＋三宇綜合建築師事務所（SAMOO Architects & Engineers，韓國合作設計）",
   "architects": [
@@ -19621,7 +19577,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 879,
+  "id": 877,
   "name": "Leeum三星美術館兒童教育文化中心（삼성아동교육문화센터 Samsung Child Education & Culture Center）",
   "architect": "OMA（Rem Koolhaas、Ole Scheeren）；合作：삼우종합건축 SAMOO（整體園區另有Mario Botta、Jean Nouvel各一棟）",
   "architects": [
@@ -19644,7 +19600,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 880,
+  "id": 878,
   "name": "九二一地震教育園區",
   "architect": "邱文傑建築師事務所＋莊學能建築師事務所",
   "architects": [
@@ -19667,7 +19623,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 881,
+  "id": 879,
   "name": "亞洲出版文化情報中心（아시아출판문화정보센터 / Asia Publication Culture & Information Center）",
   "architect": "金炳允（김병윤 / Kim Byung-yoon）",
   "architects": [
@@ -19689,7 +19645,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 882,
+  "id": 880,
   "name": "仁寺洞森吉街 Ssamziegil（쌈지길）",
   "architect": "崔文圭（최문규 Choi Moon-gyu，가아건축 Ga.A Architects）",
   "architects": [
@@ -19711,7 +19667,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 883,
+  "id": 881,
   "name": "佐賀城本丸歷史館（佐賀県立佐賀城本丸歴史館）",
   "architect": "佐賀縣（木造復元）",
   "architects": [
@@ -19733,7 +19689,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 884,
+  "id": 882,
   "name": "國立國際美術館（国立国際美術館 The National Museum of Art, Osaka）",
   "architect": "西薩・佩里 César Pelli（Cesar Pelli & Associates Japan）",
   "architects": [
@@ -19755,7 +19711,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 885,
+  "id": 883,
   "name": "地中美術館（地中美術館 Chichu Art Museum）",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
@@ -19777,7 +19733,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 886,
+  "id": 884,
   "name": "坡州Heyri韓吉書屋 Hangil Book House（한길북하우스）",
   "architect": "金俊成 Kim Jun-sung（김준성，hANd）＋SHoP Architects",
   "architects": [
@@ -19800,7 +19756,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 887,
+  "id": 885,
   "name": "彰化縣地方產業交流中心暨福興穀倉",
   "architect": "邱文傑建築師事務所＋莊學能建築師事務所＋石昭永建築師事務所",
   "architects": [
@@ -19824,7 +19780,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 888,
+  "id": 886,
   "name": "王功生態景觀橋",
   "architect": "立建築師事務所",
   "architects": [
@@ -19846,7 +19802,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 889,
+  "id": 887,
   "name": "臺東舊站更新（臺東鐵道藝術村）",
   "architect": "邱文傑建築師事務所＋莊學能建築師事務所",
   "architects": [
@@ -19869,7 +19825,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 890,
+  "id": 888,
   "name": "路易威登大丸京都店（ルイ・ヴィトン大丸京都店 Louis Vuitton Daimaru Kyoto）",
   "architect": "永山祐子建築設計（永山祐子，立面設計）",
   "architects": [
@@ -19891,7 +19847,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 891,
+  "id": 889,
   "name": "金澤21世紀美術館（金沢21世紀美術館）",
   "architect": "妹島和世＋西沢立衛／SANAA",
   "architects": [
@@ -19913,7 +19869,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 892,
+  "id": 890,
   "name": "首爾奧林匹克美術館 SOMA（소마미술관 Seoul Olympic Museum of Art）",
   "architect": "조성룡（Joh Sung-yong，都市建築）＋서안조경（SeoAhn Landscape）",
   "architects": [
@@ -19936,7 +19892,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 893,
+  "id": 891,
   "name": "Dior表參道（ディオール表参道）",
   "architect": "妹島和世＋西沢立衛／SANAA",
   "architects": [
@@ -19958,7 +19914,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 894,
+  "id": 892,
   "name": "六本木新城森大樓（六本木ヒルズ森タワー）",
   "architect": "Kohn Pedersen Fox Associates（KPF）＋森ビル＋入江三宅設計事務所",
   "architects": [
@@ -19981,7 +19937,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 895,
+  "id": 893,
   "name": "國立傳統藝術中心宜蘭園區",
   "architect": "竹間聯合建築師事務所（簡學義）等",
   "architects": [
@@ -20003,7 +19959,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 896,
+  "id": 894,
   "name": "坡州Heyri Camerata音樂空間（카메라타 황인용 뮤직스페이스）",
   "architect": "趙炳秀 Cho Byoung-soo（조병수，BCHO Partners）",
   "architects": [
@@ -20025,7 +19981,7 @@
   "source_confidence": "高（C3＋韓國觀光公社＋京畿建築入口交叉確認）"
  },
  {
-  "id": 897,
+  "id": 895,
   "name": "實踐大學設計學院（東閔紀念大樓）",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
@@ -20047,7 +20003,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 898,
+  "id": 896,
   "name": "教保大廈江南（교보타워／Kyobo Tower, Gangnam）",
   "architect": "Mario Botta（馬里奧·博塔）＋Changjo Architects（韓國合作）",
   "architects": [
@@ -20070,7 +20026,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 899,
+  "id": 897,
   "name": "文學村出版社大樓（문학동네 / Munhakdongne Publishers）",
   "architect": "KYWC Architects（經營位置建築事務所，김승회 Seunghoe Kim＋강원필 Wonpil Kang）",
   "architects": [
@@ -20092,7 +20048,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 900,
+  "id": 898,
   "name": "朱鷺MESSE（朱鷺メッセ TOKI MESSE）",
   "architect": "槇文彥（槇総合計画事務所，整體設計）",
   "architects": [
@@ -20114,7 +20070,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 901,
+  "id": 899,
   "name": "東녘出版社大樓（도서출판 동녘 사옥 / Dongnyok Publishers）",
   "architect": "妹島和世（Kazuyo Sejima）＋西澤立衛（Ryue Nishizawa）＋趙成龍（조성룡）",
   "architects": [
@@ -20138,7 +20094,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 902,
+  "id": 900,
   "name": "梅林之家（梅林の家 House in a Plum Grove）",
   "architect": "妹島和世建築設計事務所（妹島和世）",
   "architects": [
@@ -20160,7 +20116,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 903,
+  "id": 901,
   "name": "莫埃來沼公園玻璃金字塔（モエレ沼公園 ガラスのピラミッド）",
   "architect": "野口勇（Isamu Noguchi）",
   "architects": [
@@ -20182,7 +20138,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 904,
+  "id": 902,
   "name": "難波公園（なんばパークス Namba Parks）",
   "architect": "大林組＋The Jerde Partnership（約翰・傑德）＋日建設計",
   "architects": [
@@ -20206,7 +20162,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 905,
+  "id": 903,
   "name": "仙遊島公園（선유도공원）",
   "architect": "鄭永善（정영선，SeoAhn Total Landscape）＋趙成龍（조성룡）",
   "architects": [
@@ -20229,7 +20185,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 906,
+  "id": 904,
   "name": "卑南遺址公園遊客服務中心",
   "architect": "內藤廣＋中冶環境造形顧問有限公司",
   "architects": [
@@ -20252,7 +20208,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 907,
+  "id": 905,
   "name": "國立臺灣大學鹿鳴廣場",
   "architect": "金石聯合建築師事務所（設計；上位規劃：陳亮全教授舟山路環境改善規劃）",
   "architects": [
@@ -20274,7 +20230,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 908,
+  "id": 906,
   "name": "新光三越台南新天地（西門店）",
   "architect": "Q-LAB 曾永信建築師事務所",
   "architects": [
@@ -20296,7 +20252,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 909,
+  "id": 907,
   "name": "松本市美術館（松本市美術館）",
   "architect": "宮本忠長建築設計事務所",
   "architects": [
@@ -20318,7 +20274,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 910,
+  "id": 908,
   "name": "澳洲當代藝術中心（Australian Centre for Contemporary Art, ACCA）",
   "architect": "Wood Marsh Architecture",
   "architects": [
@@ -20340,7 +20296,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 911,
+  "id": 909,
   "name": "綠洲21（オアシス21 Oasis 21）",
   "architect": "大林組（葛西秀樹）",
   "architects": [
@@ -20362,7 +20318,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 912,
+  "id": 910,
   "name": "聯邦廣場 Federation Square",
   "architect": "Lab Architecture Studio（Donald Bates、Peter Davidson）＋Bates Smart",
   "architects": [
@@ -20385,7 +20341,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 913,
+  "id": 911,
   "name": "首爾市立美術館西小門本館（서울시립미술관 서소문본관／Seoul Museum of Art, SeMA）",
   "architect": "SAMOO Architects & Engineers（三宇綜合建築師事務所，삼우종합건축사사무소；設計者韓宗律 한종률）改造設計；原建築為1928年京城裁判所（舊大法院）",
   "architects": [
@@ -20407,7 +20363,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 914,
+  "id": 912,
   "name": "首爾歷史博物館（서울역사박물관／Seoul Museum of History）",
   "architect": "金鍾成（김종성，首爾建築서울건축／SAC）",
   "architects": [
@@ -20429,7 +20385,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 915,
+  "id": 913,
   "name": "三鷹之森吉卜力美術館（三鷹の森ジブリ美術館）",
   "architect": "日本設計（基本構想：宮崎駿）",
   "architects": [
@@ -20451,7 +20407,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 916,
+  "id": 914,
   "name": "仙台媒體中心（せんだいメディアテーク Sendai Mediatheque）",
   "architect": "伊東豊雄建築設計事務所（伊東豊雄）",
   "architects": [
@@ -20473,7 +20429,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 917,
+  "id": 915,
   "name": "國立臺灣大學綜合體育館（新體育館）",
   "architect": "沈祖海建築師事務所（民國89年更名沈祖海聯合建築師事務所）",
   "architects": [
@@ -20495,7 +20451,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 918,
+  "id": 916,
   "name": "大阪府立狹山池博物館（大阪府立狭山池博物館 Osaka Prefectural Sayamaike Museum）",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
@@ -20517,7 +20473,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 919,
+  "id": 917,
   "name": "大阪歷史博物館（大阪歴史博物館 Osaka Museum of History）",
   "architect": "日本設計＋NTTファシリティーズ＋シーザー・ペリ＆アソシエイツ ジャパン",
   "architects": [
@@ -20541,7 +20497,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 920,
+  "id": 918,
   "name": "宜蘭縣社會福利館與西堤屋橋",
   "architect": "田中央聯合建築師事務所（黃聲遠）",
   "architects": [
@@ -20563,7 +20519,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 921,
+  "id": 919,
   "name": "札幌巨蛋（札幌ドーム）",
   "architect": "原廣司",
   "architects": [
@@ -20585,7 +20541,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 922,
+  "id": 920,
   "name": "東眼山國家森林遊樂區自導式公廁",
   "architect": "立建築師事務所",
   "architects": [
@@ -20607,7 +20563,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 923,
+  "id": 921,
   "name": "首爾世界盃競技場（서울월드컵경기장 Seoul World Cup Stadium）",
   "architect": "柳春秀（류춘수 Ryu Choon-soo，異空建築 이공건축／Beyond Space）",
   "architects": [
@@ -20629,7 +20585,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 924,
+  "id": 922,
   "name": "FOCUS時尚流行館",
   "architect": "Q-LAB 曾永信建築師事務所",
   "architects": [
@@ -20651,7 +20607,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 925,
+  "id": 923,
   "name": "Welcomm City 웰콤시티",
   "architect": "IROJE Architects & Planners（承孝相 Seung H-Sang）",
   "architects": [
@@ -20673,7 +20629,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 926,
+  "id": 924,
   "name": "中峰國小校園重建",
   "architect": "邱文傑建築師事務所",
   "architects": [
@@ -20695,7 +20651,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 927,
+  "id": 925,
   "name": "墨爾本博物館 Melbourne Museum",
   "architect": "Denton Corker Marshall",
   "architects": [
@@ -20717,7 +20673,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 928,
+  "id": 926,
   "name": "廣島市西消防署（広島市西消防署 Hiroshima Nishi Fire Station）",
   "architect": "山本理顯設計工場",
   "architects": [
@@ -20739,7 +20695,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 929,
+  "id": 927,
   "name": "新北市立鶯歌陶瓷博物館",
   "architect": "竹間聯合建築師事務所（簡學義）",
   "architects": [
@@ -20761,7 +20717,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 930,
+  "id": 928,
   "name": "霧島藝術之森（霧島アートの森）",
   "architect": "早川邦彦建築研究室",
   "architects": [
@@ -20783,7 +20739,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 931,
+  "id": 929,
   "name": "大分市美術館（大分市美術館）",
   "architect": "磯崎新アトリエ",
   "architects": [
@@ -20805,7 +20761,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 932,
+  "id": 930,
   "name": "新竹之心—東門城廣場",
   "architect": "邱文傑建築師事務所＋金瑞涵建築師事務所",
   "architects": [
@@ -20828,7 +20784,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 933,
+  "id": 931,
   "name": "牧野富太郎紀念館（牧野富太郎記念館）",
   "architect": "內藤廣建築設計事務所",
   "architects": [
@@ -20850,7 +20806,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 934,
+  "id": 932,
   "name": "鐘路塔（Jongno Tower／종로타워）",
   "architect": "Rafael Viñoly Architects＋SAMOO",
   "architects": [
@@ -20873,7 +20829,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 935,
+  "id": 933,
   "name": "代官山Hillside Terrace（代官山ヒルサイドテラス）",
   "architect": "槇文彥",
   "architects": [
@@ -20895,7 +20851,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 936,
+  "id": 934,
   "name": "佐川美術館（佐川美術館 Sagawa Art Museum）",
   "architect": "竹中工務店",
   "architects": [
@@ -20917,7 +20873,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 937,
+  "id": 935,
   "name": "元智大學圖書館與行政教學大樓",
   "architect": "姚仁喜｜大元建築工場",
   "architects": [
@@ -20939,7 +20895,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 938,
+  "id": 936,
   "name": "國立臺灣大學總圖書館",
   "architect": "沈祖海建築師事務所（後更名沈祖海聯合建築師事務所；細部設計關鍵建築師王夏維）",
   "architects": [
@@ -20961,7 +20917,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 939,
+  "id": 937,
   "name": "MIHO美術館（MIHO MUSEUM）",
   "architect": "貝聿銘（I.M. Pei）＋紀萌館設計室",
   "architects": [
@@ -20984,7 +20940,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 940,
+  "id": 938,
   "name": "京瓷巨蛋大阪（京セラドーム大阪 Kyocera Dome Osaka）",
   "architect": "日建設計（協力：竹中工務店、大林組）",
   "architects": [
@@ -21006,7 +20962,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 941,
+  "id": 939,
   "name": "京都站（京都駅）",
   "architect": "原廣司",
   "architects": [
@@ -21028,7 +20984,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 942,
+  "id": 940,
   "name": "墨爾本運動與水上中心（Melbourne Sports and Aquatic Centre, MSAC）",
   "architect": "Peddle Thorp Architects",
   "architects": [
@@ -21050,7 +21006,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 943,
+  "id": 941,
   "name": "大象大樓（Elephant Building）",
   "architect": "Ong-ard Satrabhandhu",
   "architects": [
@@ -21072,7 +21028,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 944,
+  "id": 942,
   "name": "安曇野千尋美術館（安曇野ちひろ美術館）",
   "architect": "內藤廣（内藤廣建築設計事務所）",
   "architects": [
@@ -21094,7 +21050,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 945,
+  "id": 943,
   "name": "彩虹雲霄塔（Baiyoke Tower II）",
   "architect": "Plan Architects",
   "architects": [
@@ -21116,7 +21072,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 946,
+  "id": 944,
   "name": "東京國際論壇（東京国際フォーラム）",
   "architect": "Rafael Viñoly（拉斐爾・維諾利）",
   "architects": [
@@ -21138,7 +21094,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 947,
+  "id": 945,
   "name": "風之丘葬齋場（風の丘葬斎場）",
   "architect": "槇文彥",
   "architects": [
@@ -21160,7 +21116,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 948,
+  "id": 946,
   "name": "博多運河城（キャナルシティ博多 Canal City Hakata）",
   "architect": "The Jerde Partnership（Jon Jerde）；基本・實施設計：日本設計／竹中工務店",
   "architects": [
@@ -21183,7 +21139,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 949,
+  "id": 947,
   "name": "富士電視台總部大樓（フジテレビ本社ビル）",
   "architect": "丹下健三（丹下健三・都市・建築設計研究所）",
   "architects": [
@@ -21205,7 +21161,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 950,
+  "id": 948,
   "name": "滋賀縣立琵琶湖博物館（滋賀県立琵琶湖博物館 Lake Biwa Museum）",
   "architect": "日建設計",
   "architects": [
@@ -21227,7 +21183,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 951,
+  "id": 949,
   "name": "長崎原爆資料館（長崎原爆資料館）",
   "architect": "栗生明＋環境設計研究所",
   "architects": [
@@ -21249,7 +21205,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 952,
+  "id": 950,
   "name": "ACROS 福岡（アクロス福岡 ACROS Fukuoka）",
   "architect": "Emilio Ambasz＋日本設計",
   "architects": [
@@ -21272,7 +21228,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 953,
+  "id": 951,
   "name": "大法院（대법원 Supreme Court of Korea）",
   "architect": "종합건축사사무소 원도시건축（原都市建築）",
   "architects": [
@@ -21294,7 +21250,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 954,
+  "id": 952,
   "name": "大阪府咲洲廳舍（大阪府咲洲庁舎 Cosmo Tower）",
   "architect": "日建設計＋マンシーニ・ダッフィ・アソシエイツ",
   "architects": [
@@ -21317,7 +21273,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 955,
+  "id": 953,
   "name": "東京都現代美術館（東京都現代美術館 Museum of Contemporary Art Tokyo）",
   "architect": "柳澤孝彥＋TAK建築・都市計劃研究所",
   "architects": [
@@ -21339,7 +21295,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 956,
+  "id": 954,
   "name": "豐田市美術館（豊田市美術館 Toyota Municipal Museum of Art）",
   "architect": "谷口吉生（谷口建築設計研究所）",
   "architects": [
@@ -21361,7 +21317,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 957,
+  "id": 955,
   "name": "養老天命反轉地（養老天命反転地）",
   "architect": "荒川修作＋マドリン・ギンズ",
   "architects": [
@@ -21383,7 +21339,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 958,
+  "id": 956,
   "name": "京都府立陶板名畫庭園（京都府立陶板名画の庭）",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
@@ -21405,7 +21361,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 959,
+  "id": 957,
   "name": "奈義町現代美術館（奈義町現代美術館 Nagi MOCA）",
   "architect": "磯崎新アトリエ",
   "architects": [
@@ -21427,7 +21383,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 960,
+  "id": 958,
   "name": "戰爭紀念館（전쟁기념관 War Memorial of Korea）",
   "architect": "李星觀（이성관 Lee Sung-gwan，한울건축 Hanul Architects）＋곽홍길（건원건축）",
   "architects": [
@@ -21450,7 +21406,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 961,
+  "id": 959,
   "name": "龜老山展望台（亀老山展望台）",
   "architect": "隈研吾建築都市設計事務所",
   "architects": [
@@ -21472,7 +21428,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 962,
+  "id": 960,
   "name": "國立臺灣大學管理學院一號館",
   "architect": "許坤南建築師事務所",
   "architects": [
@@ -21494,7 +21450,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 963,
+  "id": 961,
   "name": "梅田藍天大廈（梅田スカイビル Umeda Sky Building）",
   "architect": "原廣司＋Atelier Phi 建築研究所（アトリエ・ファイ建築研究所）",
   "architects": [
@@ -21517,7 +21473,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 964,
+  "id": 962,
   "name": "江戶東京博物館（江戸東京博物館）",
   "architect": "菊竹清訓（菊竹清訓建築設計事務所）",
   "architects": [
@@ -21539,7 +21495,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 965,
+  "id": 963,
   "name": "首爾藝術殿堂（예술의전당 Seoul Arts Center）",
   "architect": "金錫澈 김석철（아키반 Archiban）",
   "architects": [
@@ -21561,7 +21517,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 966,
+  "id": 964,
   "name": "Benesse House Museum（ベネッセハウス ミュージアム）",
   "architect": "安藤忠雄建築研究所",
   "architects": [
@@ -21583,7 +21539,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 967,
+  "id": 965,
   "name": "熊本縣立裝飾古墳館（熊本県立装飾古墳館）",
   "architect": "安藤忠雄建築研究所",
   "architects": [
@@ -21605,7 +21561,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 968,
+  "id": 966,
   "name": "Nexus World 集合住宅（ネクサスワールド）",
   "architect": "磯崎新統籌；Oscar Tusquets、Christian de Portzamparc、石山修武、Mark Mack、Rem Koolhaas/OMA、Steven Holl 各設計一棟",
   "architects": [
@@ -21633,7 +21589,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 969,
+  "id": 967,
   "name": "丸龜市豬熊弦一郎現代美術館（丸亀市猪熊弦一郎現代美術館 MIMOCA）",
   "architect": "谷口吉生",
   "architects": [
@@ -21655,7 +21611,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 970,
+  "id": 968,
   "name": "八代市立博物館・未來之森博物館（八代市立博物館未来の森ミュージアム Yatsushiro Municipal Museum）",
   "architect": "伊東豊雄建築設計事務所（伊東豊雄）",
   "architects": [
@@ -21677,7 +21633,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 971,
+  "id": 969,
   "name": "東京都廳舍（東京都庁）",
   "architect": "丹下健三（丹下健三都市・建築設計研究所）",
   "architects": [
@@ -21699,7 +21655,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 972,
+  "id": 970,
   "name": "神長官守矢史料館（神長官守矢史料館 Jinchokan Moriya Historical Museum）",
   "architect": "藤森照信＋内田祥士（習作舎）",
   "architects": [
@@ -21722,7 +21678,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 973,
+  "id": 971,
   "name": "水戶藝術館（水戸芸術館 Art Tower Mito）",
   "architect": "磯崎新",
   "architects": [
@@ -21744,7 +21700,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 974,
+  "id": 972,
   "name": "海遊館（海遊館 Osaka Aquarium Kaiyukan）",
   "architect": "Peter Chermayeff（Cambridge Seven Associates）",
   "architects": [
@@ -21766,7 +21722,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 975,
+  "id": 973,
   "name": "由布院車站（由布院駅）",
   "architect": "磯崎新アトリエ",
   "architects": [
@@ -21788,7 +21744,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 976,
+  "id": 974,
   "name": "福岡市博物館（福岡市博物館 Fukuoka City Museum）",
   "architect": "佐藤総合計画（AXS Satow）",
   "architects": [
@@ -21810,7 +21766,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 977,
+  "id": 975,
   "name": "光之教堂（光の教会・日本基督教団茨木春日丘教会 Church of the Light）",
   "architect": "安藤忠雄（安藤忠雄建築研究所）",
   "architects": [
@@ -21832,7 +21788,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 978,
+  "id": 976,
   "name": "大阪市立科學館（大阪市立科学館 Osaka Science Museum）",
   "architect": "環境開發研究所＋竹中工務店（設計・施工）",
   "architects": [
@@ -21855,7 +21811,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 979,
+  "id": 977,
   "name": "廣島市現代美術館（広島市現代美術館）",
   "architect": "黑川紀章",
   "architects": [
@@ -21877,7 +21833,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 980,
+  "id": 978,
   "name": "福岡塔（福岡タワー Fukuoka Tower）",
   "architect": "日建設計",
   "architects": [
@@ -21899,7 +21855,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 981,
+  "id": 979,
   "name": "名古屋市美術館（名古屋市美術館）",
   "architect": "黑川紀章",
   "architects": [
@@ -21921,7 +21877,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 982,
+  "id": 980,
   "name": "國立中央圖書館（국립중앙도서관 National Library of Korea）",
   "architect": "연희건축 Yeonhee Architects & Engineers（위형복 設計）",
   "architects": [
@@ -21943,7 +21899,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 983,
+  "id": 981,
   "name": "奧林匹克公園世界和平之門（세계평화의문／평화의 문 World Peace Gate）",
   "architect": "金重業（김중업，Kim Chung-up）",
   "architects": [
@@ -21965,7 +21921,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 984,
+  "id": 982,
   "name": "羅德拉沃競技場（Rod Laver Arena）",
   "architect": "COX Architecture、Peddle Thorp Learmonth（2018改建：COX Architecture）",
   "architects": [
@@ -21988,7 +21944,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 985,
+  "id": 983,
   "name": "神戶海洋博物館（神戸海洋博物館 Kobe Maritime Museum）",
   "architect": "神戶市港灣整備局",
   "architects": [
@@ -22010,7 +21966,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 986,
+  "id": 984,
   "name": "KSPO Dome 奧林匹克體操競技場（올림픽체조경기장 Olympic Gymnastics Arena）",
   "architect": "金壽根（김수근，Kim Swoo-geun）空間綜合建築師事務所（Space Group of Korea）；索穹頂結構 David H. Geiger",
   "architects": [
@@ -22032,7 +21988,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 987,
+  "id": 985,
   "name": "機器人銀行大樓（Robot Building）",
   "architect": "Sumet Jumsai",
   "architects": [
@@ -22054,7 +22010,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 988,
+  "id": 986,
   "name": "中原大學張靜愚紀念圖書館",
   "architect": "潘冀建築師事務所＋王秋華建築師事務所",
   "architects": [
@@ -22077,7 +22033,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 989,
+  "id": 987,
   "name": "新潟市美術館（新潟市美術館）",
   "architect": "前川國男",
   "architects": [
@@ -22099,7 +22055,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 990,
+  "id": 988,
   "name": "國立臺灣大學共同教學館",
   "architect": "李俊仁王立甫建築師事務所（王立甫、李俊仁建築師）",
   "architects": [
@@ -22121,7 +22077,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 991,
+  "id": 989,
   "name": "墨爾本藝術中心（Arts Centre Melbourne）",
   "architect": "Roy Grounds and Company（室內：John Truscott）",
   "architects": [
@@ -22143,7 +22099,7 @@
   "source_confidence": "specific"
  },
  {
-  "id": 992,
+  "id": 990,
   "name": "MOA美術館（MOA美術館 MOA Museum of Art）",
   "architect": "竹中工務店＋鹿島建設",
   "architects": [
@@ -22166,7 +22122,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 993,
+  "id": 991,
   "name": "名護市役所（名護市役所）",
   "architect": "象設計集団＋アトリエ・モビル",
   "architects": [
@@ -22189,7 +22145,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 994,
+  "id": 992,
   "name": "ARKO美術館（아르코미술관／ARKO Art Center）",
   "architect": "金壽根 Kim Swoo-geun（空間社）",
   "architects": [
@@ -22211,7 +22167,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 995,
+  "id": 993,
   "name": "世宗文化會館（세종문화회관／Sejong Center for the Performing Arts）",
   "architect": "嚴德紋（엄덕문，Um Deok-mun）",
   "architects": [
@@ -22233,7 +22189,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 996,
+  "id": 994,
   "name": "住吉長屋（住吉の長屋・東邸 Azuma House）",
   "architect": "安藤忠雄",
   "architects": [
@@ -22255,7 +22211,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 997,
+  "id": 995,
   "name": "北九州市立中央圖書館（北九州市立中央図書館）",
   "architect": "磯崎新",
   "architects": [
@@ -22277,7 +22233,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 998,
+  "id": 996,
   "name": "東京都美術館（東京都美術館 Tokyo Metropolitan Art Museum）",
   "architect": "前川國男建築設計事務所",
   "architects": [
@@ -22299,7 +22255,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 999,
+  "id": 997,
   "name": "國立劇場（국립극장 National Theater of Korea）",
   "architect": "李喜泰（이희태 Lee Hee-tae）",
   "architects": [
@@ -22321,7 +22277,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1000,
+  "id": 998,
   "name": "空間社屋（공간 사옥 Space Group Building，現 Arario Museum in Space）",
   "architect": "金壽根（김수근 Kim Swoo-geun，空間集團）；玻璃新館 장세양（Jang Se-yang）",
   "architects": [
@@ -22344,7 +22300,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1001,
+  "id": 999,
   "name": "太陽之塔（太陽の塔 Tower of the Sun）",
   "architect": "岡本太郎",
   "architects": [
@@ -22366,7 +22322,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1002,
+  "id": 1000,
   "name": "維多利亞國家美術館 National Gallery of Victoria（NGV International）",
   "architect": "Sir Roy Grounds（Roy Grounds & Company）",
   "architects": [
@@ -22388,7 +22344,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1003,
+  "id": 1001,
   "name": "聖心女中丹下校舍（船屋）",
   "architect": "丹下健三＋和睦建築師事務所（楊卓成監造）",
   "architects": [
@@ -22411,7 +22367,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1004,
+  "id": 1002,
   "name": "國立京都國際會館（国立京都国際会館 ICC Kyoto）",
   "architect": "大谷幸夫",
   "architects": [
@@ -22433,7 +22389,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1005,
+  "id": 1003,
   "name": "山梨文化會館（山梨文化会館）",
   "architect": "丹下健三",
   "architects": [
@@ -22455,7 +22411,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1006,
+  "id": 1004,
   "name": "白之家（白の家 House in White）",
   "architect": "篠原一男",
   "architects": [
@@ -22477,7 +22433,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1007,
+  "id": 1005,
   "name": "京都塔（京都タワー Kyoto Tower）",
   "architect": "山田守（山田守建築事務所），構造棚橋諒",
   "architects": [
@@ -22499,7 +22455,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1008,
+  "id": 1006,
   "name": "國立代代木競技場（国立代々木競技場）",
   "architect": "丹下健三（丹下健三都市・建築設計研究所）",
   "architects": [
@@ -22521,7 +22477,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1009,
+  "id": 1007,
   "name": "東京聖瑪利亞大教堂（東京カテドラル聖マリア大聖堂）",
   "architect": "丹下健三",
   "architects": [
@@ -22543,7 +22499,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1010,
+  "id": 1008,
   "name": "皆生溫泉東光園（東光園）",
   "architect": "菊竹清訓",
   "architects": [
@@ -22565,7 +22521,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1011,
+  "id": 1009,
   "name": "國立臺灣大學第一學生活動中心（活大）",
   "architect": "王大閎（大洪建築師事務所）",
   "architects": [
@@ -22587,7 +22543,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1012,
+  "id": 1010,
   "name": "國立臺灣大學農業陳列館（洞洞館）",
   "architect": "張肇康（有巢建築師事務所委託設計）",
   "architects": [
@@ -22609,7 +22565,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1013,
+  "id": 1011,
   "name": "神戶港塔（神戸ポートタワー Kobe Port Tower）",
   "architect": "伊藤紘一＋仲威雄（日建設計）",
   "architects": [
@@ -22631,7 +22587,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1014,
+  "id": 1012,
   "name": "輕井澤山莊・森中之家（軽井沢の山荘／森の中の家）",
   "architect": "吉村順三",
   "architects": [
@@ -22653,7 +22609,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1015,
+  "id": 1013,
   "name": "國立國會圖書館東京本館（国立国会図書館東京本館）",
   "architect": "前川國男建築設計事務所（田中誠、大高正人等MID同人）",
   "architects": [
@@ -22675,7 +22631,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1016,
+  "id": 1014,
   "name": "東京文化會館（東京文化会館 Tokyo Bunka Kaikan）",
   "architect": "前川國男建築設計事務所",
   "architects": [
@@ -22697,7 +22653,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1017,
+  "id": 1015,
   "name": "熊本城天守閣（熊本城天守閣）",
   "architect": "藤岡通夫（建築史學者監修設計）",
   "architects": [
@@ -22719,7 +22675,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1018,
+  "id": 1016,
   "name": "吉姆・湯普森之家（Jim Thompson House）",
   "architect": "Jim Thompson（重組六棟傳統泰式柚木屋）",
   "architects": [
@@ -22741,7 +22697,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1019,
+  "id": 1017,
   "name": "國立西洋美術館（国立西洋美術館）",
   "architect": "Le Corbusier（柯比意），坂倉準三、前川國男、吉阪隆正監理",
   "architects": [
@@ -22763,7 +22719,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1020,
+  "id": 1018,
   "name": "天空之家（スカイハウス Sky House）",
   "architect": "菊竹清訓",
   "architects": [
@@ -22785,7 +22741,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1021,
+  "id": 1019,
   "name": "東京鐵塔（東京タワー）",
   "architect": "內藤多仲＋日建設計",
   "architects": [
@@ -22808,7 +22764,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1022,
+  "id": 1020,
   "name": "香川縣廳舍東館（香川県庁舎東館）",
   "architect": "丹下健三研究室",
   "architects": [
@@ -22830,7 +22786,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1023,
+  "id": 1021,
   "name": "通天閣（通天閣 Tsutenkaku）",
   "architect": "內藤多仲＋竹中工務店",
   "architects": [
@@ -22853,7 +22809,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1024,
+  "id": 1022,
   "name": "廣島和平紀念資料館（広島平和記念資料館）",
   "architect": "丹下健三（丹下都市建築設計）",
   "architects": [
@@ -22875,7 +22831,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1025,
+  "id": 1023,
   "name": "世界和平紀念聖堂（世界平和記念聖堂 Memorial Cathedral for World Peace）",
   "architect": "村野藤吾（村野・森建築事務所）",
   "architects": [
@@ -22897,7 +22853,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1026,
+  "id": 1024,
   "name": "傅鐘",
   "architect": "尹永生（臺大總務處工務組設計）",
   "architects": [
@@ -22919,7 +22875,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1027,
+  "id": 1025,
   "name": "民主紀念碑（Democracy Monument）",
   "architect": "Mom Luang Phum Malakul（雕塑 Silpa Bhirasri）",
   "architects": [
@@ -22941,7 +22897,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1028,
+  "id": 1026,
   "name": "臺灣銀行總行（原臺灣銀行本店）",
   "architect": "西村好時",
   "architects": [
@@ -22963,7 +22919,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1029,
+  "id": 1027,
   "name": "東京國立博物館本館（東京国立博物館本館 Tokyo National Museum Honkan）",
   "architect": "渡邊仁",
   "architects": [
@@ -22985,7 +22941,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1030,
+  "id": 1028,
   "name": "國立臺灣大學地質標本館",
   "architect": "待確認",
   "architects": [],
@@ -23005,7 +22961,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1031,
+  "id": 1029,
   "name": "臺北市中山堂（原臺北公會堂）",
   "architect": "井手薰",
   "architects": [
@@ -23027,7 +22983,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1032,
+  "id": 1030,
   "name": "國立臺灣大學五號館",
   "architect": "井手薰（臺灣總督府營繕課，臺北帝大校舍群）",
   "architects": [
@@ -23049,7 +23005,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1033,
+  "id": 1031,
   "name": "司法大廈（原臺灣總督府高等法院）",
   "architect": "井手薰",
   "architects": [
@@ -23071,7 +23027,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1034,
+  "id": 1032,
   "name": "國立臺灣博物館古生物館（原日本勸業銀行臺北支店）",
   "architect": "日本勸業銀行建築課",
   "architects": [
@@ -23093,7 +23049,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1035,
+  "id": 1033,
   "name": "東京都庭園美術館（東京都庭園美術館／舊朝香宮邸）",
   "architect": "宮內省內匠寮（權藤要吉）",
   "architects": [
@@ -23115,7 +23071,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1036,
+  "id": 1034,
   "name": "國立科學博物館日本館（国立科学博物館日本館）",
   "architect": "糟谷謙三（文部省大臣官房建築課）",
   "architects": [
@@ -23137,7 +23093,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1037,
+  "id": 1035,
   "name": "國立臺灣大學三號館",
   "architect": "井手薰（臺灣總督府營繕課，臺北帝大校舍群）",
   "architects": [
@@ -23159,7 +23115,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1038,
+  "id": 1036,
   "name": "國立臺灣大學二號館（物理系舊館）",
   "architect": "井手薰（臺灣總督府營繕課，臺北帝大校舍群）",
   "architects": [
@@ -23181,7 +23137,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1039,
+  "id": 1037,
   "name": "國立臺灣大學校門",
   "architect": "臺灣總督府總督官房營繕課",
   "architects": [
@@ -23203,7 +23159,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1040,
+  "id": 1038,
   "name": "大阪城天守閣（大阪城天守閣 Osaka Castle Keep）",
   "architect": "大阪市土木局建築課（古川重春設計、天沼俊一意匠）",
   "architects": [
@@ -23225,7 +23181,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1041,
+  "id": 1039,
   "name": "國立臺灣大學一號館",
   "architect": "井手薰（臺灣總督府營繕課，臺北帝大校舍群）",
   "architects": [
@@ -23247,7 +23203,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1042,
+  "id": 1040,
   "name": "國立臺灣大學四號館",
   "architect": "井手薰（臺灣總督府營繕課，臺北帝大校舍群）",
   "architects": [
@@ -23269,7 +23225,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1043,
+  "id": 1041,
   "name": "大原美術館（大原美術館）",
   "architect": "藥師寺主計",
   "architects": [
@@ -23291,7 +23247,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1044,
+  "id": 1042,
   "name": "臺北郵局（北門郵局，原臺北郵便局）",
   "architect": "栗山俊一",
   "architects": [
@@ -23313,7 +23269,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1045,
+  "id": 1043,
   "name": "國立臺灣大學文學院",
   "architect": "井手薰",
   "architects": [
@@ -23335,7 +23291,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1046,
+  "id": 1044,
   "name": "國立臺灣大學舊總圖書館（今校史館）",
   "architect": "井手薰",
   "architects": [
@@ -23357,7 +23313,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1047,
+  "id": 1045,
   "name": "早稻田大學大隈講堂（早稲田大学大隈記念講堂）",
   "architect": "佐藤功一、佐藤武夫（構造：內藤多仲）",
   "architects": [
@@ -23380,7 +23336,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1048,
+  "id": 1046,
   "name": "國立臺灣大學行政大樓",
   "architect": "臺灣總督府營繕課（設計者個人待確認）",
   "architects": [
@@ -23402,7 +23358,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1049,
+  "id": 1047,
   "name": "大韓聖公會首爾主教座堂（대한성공회 서울주교좌성당）",
   "architect": "Arthur Stansfield Dixon（亞瑟·迪克森）",
   "architects": [
@@ -23424,7 +23380,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1050,
+  "id": 1048,
   "name": "京都大學百周年時計台記念館（京都大学百周年時計台記念館）",
   "architect": "武田五一（永瀬狂三、坂静雄協力）",
   "architects": [
@@ -23446,7 +23402,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1051,
+  "id": 1049,
   "name": "文化站首爾284（문화역서울 284／Culture Station Seoul 284）",
   "architect": "塚本靖 Tsukamoto Yasushi（東京帝國大學）",
   "architects": [
@@ -23468,7 +23424,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1052,
+  "id": 1050,
   "name": "東京大學安田講堂（東京大学大講堂・安田講堂）",
   "architect": "內田祥三、岸田日出刀",
   "architects": [
@@ -23491,7 +23447,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1053,
+  "id": 1051,
   "name": "磯永吉小屋（舊高等農林學校作業室）",
   "architect": "待確認",
   "architects": [],
@@ -23511,7 +23467,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1054,
+  "id": 1052,
   "name": "國史館（原臺灣總督府交通局遞信部）",
   "architect": "森山松之助",
   "architects": [
@@ -23533,7 +23489,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1055,
+  "id": 1053,
   "name": "專賣局（今臺灣菸酒公司總公司）",
   "architect": "森山松之助",
   "architects": [
@@ -23555,7 +23511,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1056,
+  "id": 1054,
   "name": "自由學園明日館（自由学園明日館）",
   "architect": "Frank Lloyd Wright（法蘭克・洛伊・萊特）＋遠藤新",
   "architects": [
@@ -23578,7 +23534,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1057,
+  "id": 1055,
   "name": "總統府（原臺灣總督府）",
   "architect": "長野宇平治（競圖原案）＋森山松之助（實施設計）",
   "architects": [
@@ -23601,7 +23557,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1058,
+  "id": 1056,
   "name": "大阪市中央公會堂（大阪市中央公会堂 Osaka City Central Public Hall）",
   "architect": "岡田信一郎（原案）＋辰野金吾、片岡安（實施設計）",
   "architects": [
@@ -23625,7 +23581,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1059,
+  "id": 1057,
   "name": "國立臺灣文學館（原臺南州廳）",
   "architect": "森山松之助",
   "architects": [
@@ -23647,7 +23603,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1060,
+  "id": 1058,
   "name": "華藍蓬車站（Hua Lamphong Railway Station）",
   "architect": "Mario Tamagno、Annibale Rigotti",
   "architects": [
@@ -23670,7 +23626,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1061,
+  "id": 1059,
   "name": "國立臺灣博物館本館（原臺灣總督府博物館）",
   "architect": "野村一郎＋荒木榮一",
   "architects": [
@@ -23693,7 +23649,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1062,
+  "id": 1060,
   "name": "監察院（原臺北州廳）",
   "architect": "森山松之助",
   "architects": [
@@ -23715,7 +23671,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1063,
+  "id": 1061,
   "name": "阿南達沙瑪空皇家御會館（Ananta Samakhom Throne Hall）",
   "architect": "Mario Tamagno、Annibale Rigotti",
   "architects": [
@@ -23738,7 +23694,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1064,
+  "id": 1062,
   "name": "東京車站丸之內站舍（東京駅丸ノ内本屋）",
   "architect": "辰野金吾（辰野葛西事務所）",
   "architects": [
@@ -23760,7 +23716,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1065,
+  "id": 1063,
   "name": "臺中州廳",
   "architect": "森山松之助",
   "architects": [
@@ -23782,7 +23738,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1066,
+  "id": 1064,
   "name": "臺南地方法院（司法博物館）",
   "architect": "森山松之助",
   "architects": [
@@ -23804,7 +23760,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1067,
+  "id": 1065,
   "name": "六華苑（六華苑 旧諸戸清六邸）",
   "architect": "ジョサイア・コンドル（洋館）＋伊藤末次郎（和館）",
   "architects": [
@@ -23827,7 +23783,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1068,
+  "id": 1066,
   "name": "臺北賓館（原臺灣總督官邸）",
   "architect": "森山松之助（改築）＋福田東吾、野村一郎（初建）",
   "architects": [
@@ -23851,7 +23807,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1069,
+  "id": 1067,
   "name": "臺大醫學院舊館（醫學人文博物館）",
   "architect": "近藤十郎",
   "architects": [
@@ -23873,7 +23829,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1070,
+  "id": 1068,
   "name": "雲石寺（Wat Benchamabophit）",
   "architect": "納里薩拉親王（Prince Narisara Nuwattiwong）",
   "architects": [
@@ -23895,7 +23851,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1071,
+  "id": 1069,
   "name": "弗林德斯街車站 Flinders Street Station",
   "architect": "James W. Fawcett＋H. P. C. Ashworth（Fawcett and Ashworth）",
   "architects": [
@@ -23917,7 +23873,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1072,
+  "id": 1070,
   "name": "舊函館區公會堂（旧函館区公会堂）",
   "architect": "小西朝次郎",
   "architects": [
@@ -23939,7 +23895,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1073,
+  "id": 1071,
   "name": "舊福岡縣公會堂貴賓館（旧福岡県公会堂貴賓館）",
   "architect": "三條栄三郎（福岡縣土木部技師）",
   "architects": [
@@ -23961,7 +23917,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1074,
+  "id": 1072,
   "name": "自來水博物館（原臺北水道唧筒室）",
   "architect": "森山松之助（推斷）",
   "architects": [
@@ -23983,7 +23939,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1075,
+  "id": 1073,
   "name": "西門紅樓（原西門市場）",
   "architect": "近藤十郎",
   "architects": [
@@ -24005,7 +23961,7 @@
   "source_confidence": "medium"
  },
  {
-  "id": 1076,
+  "id": 1074,
   "name": "京都文化博物館別館・舊日本銀行京都支店（京都文化博物館別館）",
   "architect": "辰野金吾＋長野宇平治",
   "architects": [
@@ -24028,7 +23984,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1077,
+  "id": 1075,
   "name": "大阪府立中之島圖書館（大阪府立中之島図書館 Osaka Prefectural Nakanoshima Library）",
   "architect": "野口孫市、日高胖（住友本店臨時建築部）",
   "architects": [
@@ -24051,7 +24007,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1078,
+  "id": 1076,
   "name": "明洞天主教堂（명동대성당／Myeongdong Cathedral）",
   "architect": "Eugène Jean George Coste 神父（프랑스 코스트 신부）",
   "architects": [
@@ -24073,7 +24029,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1079,
+  "id": 1077,
   "name": "奈良國立博物館佛像館（奈良国立博物館なら仏像館 Nara National Museum）",
   "architect": "片山東熊（宮內省內匠寮）",
   "architects": [
@@ -24095,7 +24051,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1080,
+  "id": 1078,
   "name": "道後溫泉本館（道後温泉本館）",
   "architect": "坂本又八郎",
   "architects": [
@@ -24117,7 +24073,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1081,
+  "id": 1079,
   "name": "皇家展覽館 Royal Exhibition Building",
   "architect": "Joseph Reed（Reed and Barnes）",
   "architects": [
@@ -24139,7 +24095,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1082,
+  "id": 1080,
   "name": "札幌市時計台（札幌市時計台 Sapporo Clock Tower）",
   "architect": "開拓使（設計：安達喜幸）",
   "architects": [
@@ -24161,7 +24117,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1083,
+  "id": 1081,
   "name": "嚴島神社大鳥居（嚴島神社大鳥居）",
   "architect": "傳統宮大工（第九代重建）",
   "architects": [
@@ -24183,7 +24139,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1084,
+  "id": 1082,
   "name": "鄭王廟（Wat Arun）",
   "architect": "拉瑪二世／拉瑪三世時期宮廷工匠",
   "architects": [
@@ -24205,7 +24161,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1085,
+  "id": 1083,
   "name": "曼谷大皇宮（Grand Palace）",
   "architect": "拉瑪一世時期宮廷工匠（歷代擴建，節基皇殿由 John Clunich 設計）",
   "architects": [
@@ -24227,7 +24183,7 @@
   "source_confidence": "high"
  },
  {
-  "id": 1086,
+  "id": 1084,
   "name": "東大寺大佛殿（東大寺大仏殿 Daibutsuden）",
   "architect": "公慶上人主持再建（江戶時代工匠）",
   "architects": [
