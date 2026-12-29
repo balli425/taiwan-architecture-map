@@ -81,7 +81,7 @@ body.popup-open .topbtns,body.popup-open #filterPanel{display:none!important}
  .leaflet-top{top:104px}
 }
 </style>
-<script>var BUILD_V="1798586663";(function(){try{if(sessionStorage.getItem("cta-reloaded")==BUILD_V)return;fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(j.v&&j.v!==BUILD_V){sessionStorage.setItem("cta-reloaded",j.v);location.replace(location.pathname+"?v="+j.v);}}).catch(function(){});}catch(e){}})();</script>
+<script>var BUILD_V="1798587110";(function(){try{if(sessionStorage.getItem("cta-reloaded")==BUILD_V)return;fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(j.v&&j.v!==BUILD_V){sessionStorage.setItem("cta-reloaded",j.v);location.replace(location.pathname+"?v="+j.v);}}).catch(function(){});}catch(e){}})();</script>
 </head>
 <body>
 <div id="gate"><div class="box"><h1>築匠建築地圖</h1><p>請輸入入口密碼</p><input id="pw" type="password" placeholder="入口密碼" autocomplete="off"><div class="err" id="err"></div><button onclick="unlock()">進入地圖</button></div><div id="counter">訪客計次　今日 <b id="c-day">–</b>｜本月 <b id="c-month">–</b>｜本年 <b id="c-year">–</b>｜總計 <b id="c-total">–</b></div></div>
@@ -279,7 +279,7 @@ function render(){
   m.bindPopup('<h3>'+d.year+'年｜'+d.name+'</h3>'+photo+'<p>'+d.architect+'</p><p>'+d.address+'</p><p>'+[d.county,(d.category||'其他'),d.type].filter(Boolean).join('・')+((d.year_note)?'｜'+d.year_note:'')+'</p>'+(d.award?'<p style="color:#b45309;font-weight:700">'+d.award+'</p>':'')+'<div class="btns"><a href="'+d.maps_url+'" target="_blank" rel="noopener">Google Maps 開啟</a><a class="alt" href="'+d.source_url+'" target="_blank" rel="noopener">來源文章</a></div>');
   markers.push(m);
   const div=document.createElement('div'); div.className='item';
-  div.innerHTML=(d.photo_url?'<img src="'+d.photo_url+'" alt="'+d.name+'">':'')+'<span class="y">'+d.year+' 年</span> <span style="color:#888">'+[d.county,(d.category||'其他'),d.type].filter(Boolean).join('・')+'</span><h3>'+idx+'. '+d.name+'</h3><p>'+d.architect+'</p><p>'+d.address+'</p>';
+  div.innerHTML=(d.photo_url?'<img loading="lazy" decoding="async" src="'+d.photo_url+'" alt="'+d.name+'">':'')+'<span class="y">'+d.year+' 年</span> <span style="color:#888">'+[d.county,(d.category||'其他'),d.type].filter(Boolean).join('・')+'</span><h3>'+idx+'. '+d.name+'</h3><p>'+d.architect+'</p><p>'+d.address+'</p>';
   div.onclick=()=>{map.setView([d.lat,d.lng],15); m.openPopup(); document.querySelectorAll('.item').forEach(e=>e.classList.remove('active')); div.classList.add('active');};
   box.appendChild(div);
  });
